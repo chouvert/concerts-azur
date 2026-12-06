@@ -1,0 +1,77 @@
+{
+ "_lisezmoi": "Liste des sources que la mise à jour du mercredi consulte. Ajoute, retire ou corrige une ligne ici : la tâche lira la nouvelle version au passage suivant. site = null : site officiel pas encore vérifié, la tâche cherche le festival par son nom. note : précision libre, lue par la tâche.",
+
+ "cote_azur": {
+  "agendas": [
+   {"nom": "Songkick – zone Nice", "url": "https://www.songkick.com/metro-areas/28903-france-nice", "note": "Paginé : ajouter ?page=2, ?page=3… jusqu'à la dernière page"},
+   {"nom": "Songkick – zone Cannes", "url": "https://www.songkick.com/metro-areas/28857-france-cannes", "note": "Couvre Cannes, Le Cannet, Antibes, Grasse, Mandelieu"},
+   {"nom": "Côte d'Azur France (office de tourisme)", "url": "https://cotedazurfrance.fr", "note": "Fiches des grands événements et des festivals"},
+   {"nom": "Antibes Juan-les-Pins (office de tourisme)", "url": "https://www.antibesjuanlespins.com", "note": "Agenda des événements d'Antibes"},
+   {"nom": "JDS Alpes-Maritimes", "url": "https://www.jds.fr/alpes-maritimes/agenda/concerts-6_B", "note": "Souvent inaccessible en lecture directe : passer par la recherche web"}
+  ],
+  "salles": [
+   {"nom": "Palais Nikaïa", "ville": "Nice", "url": "https://www.nikaia.fr"},
+   {"nom": "Allianz Riviera", "ville": "Nice", "url": "https://www.allianz-riviera.fr"},
+   {"nom": "Théâtre Lino Ventura", "ville": "Nice", "url": "https://www.nicemusiclive.fr"},
+   {"nom": "Palais des Festivals (billetterie)", "ville": "Cannes", "url": "https://www.cannesticket.com"},
+   {"nom": "Anthéa", "ville": "Antibes", "url": "https://www.anthea-antibes.fr", "note": "Calendrier : /fr/calendrier ; surtout théâtre, garder seulement les concerts"},
+   {"nom": "Théâtre de Grasse", "ville": "Grasse", "url": null},
+   {"nom": "La Palestre", "ville": "Le Cannet", "url": null},
+   {"nom": "Théâtre de Verdure", "ville": "Nice", "url": null}
+  ],
+  "festivals": [
+   {"nom": "Nuits Carrées", "ville": "Antibes", "periode_habituelle": "mi-juin", "site": "https://nuitscarrees.com"},
+   {"nom": "Nice Jazz Festival", "ville": "Nice", "periode_habituelle": "juillet", "site": "https://www.nicejazzfestival.fr"},
+   {"nom": "Jazz à Juan", "ville": "Antibes Juan-les-Pins", "periode_habituelle": "juillet", "site": "https://www.jazzajuan.com"},
+   {"nom": "Big Reggae Festival", "ville": "Antibes Juan-les-Pins", "periode_habituelle": "début juillet", "site": null, "note": "Pas d'édition en 2026, retour annoncé en 2027"},
+   {"nom": "La Kermesse Festival", "ville": "Nice", "periode_habituelle": "début juillet", "site": null},
+   {"nom": "Les Nuits du Sud", "ville": "Vence", "periode_habituelle": "juillet-août", "site": "https://www.nuitsdusud.com"},
+   {"nom": "Les Plages Électroniques", "ville": "Cannes", "periode_habituelle": "été", "site": "https://www.plages-electroniques.com"}
+  ]
+ },
+
+ "ete_france": {
+  "periode": {"debut": "21 juin", "fin": "21 septembre"},
+  "genres": ["Rock", "Metal", "Électro", "Reggae"],
+  "festivals": [
+   {"nom": "Hellfest", "ville": "Clisson", "dept": "44", "periode_habituelle": "mi-juin", "genres": ["Metal", "Rock"], "site": "https://www.hellfest.fr", "note": "Souvent avant le 21 juin : ne garder que les jours compris dans la période"},
+   {"nom": "Solidays", "ville": "Paris", "dept": "75", "periode_habituelle": "fin juin", "genres": ["Rock", "Électro"], "site": "https://www.solidays.org"},
+   {"nom": "Garorock", "ville": "Marmande", "dept": "47", "periode_habituelle": "fin juin", "genres": ["Rock", "Électro"], "site": "https://www.garorock.com"},
+   {"nom": "Festival de Nîmes", "ville": "Nîmes", "dept": "30", "periode_habituelle": "mi-juin à mi-juillet", "genres": ["Rock", "Metal"], "site": "https://www.festivaldenimes.com"},
+   {"nom": "Festival Beauregard", "ville": "Hérouville-Saint-Clair", "dept": "14", "periode_habituelle": "début juillet", "genres": ["Rock", "Électro"], "site": "https://www.festivalbeauregard.com"},
+   {"nom": "Main Square Festival", "ville": "Arras", "dept": "62", "periode_habituelle": "début juillet", "genres": ["Rock", "Électro"], "site": "https://www.mainsquarefestival.fr"},
+   {"nom": "Eurockéennes", "ville": "Belfort", "dept": "90", "periode_habituelle": "début juillet", "genres": ["Rock", "Électro"], "site": "https://www.eurockeennes.fr"},
+   {"nom": "Terres du Son", "ville": "Monts", "dept": "37", "periode_habituelle": "début juillet", "genres": ["Rock", "Reggae"], "site": "https://www.terresduson.com"},
+   {"nom": "Les Déferlantes", "ville": "Le Barcarès", "dept": "66", "periode_habituelle": "juillet", "genres": ["Rock", "Électro"], "site": "https://www.festival-lesdeferlantes.com"},
+   {"nom": "Electrobeach", "ville": "Le Barcarès", "dept": "66", "periode_habituelle": "juillet", "genres": ["Électro"], "site": null},
+   {"nom": "Musilac", "ville": "Aix-les-Bains", "dept": "73", "periode_habituelle": "mi-juillet", "genres": ["Rock", "Électro"], "site": "https://www.musilac.com"},
+   {"nom": "Les Nuits de Fourvière", "ville": "Lyon", "dept": "69", "periode_habituelle": "juin-juillet", "genres": ["Rock"], "site": "https://www.nuitsdefourviere.com"},
+   {"nom": "Vieilles Charrues", "ville": "Carhaix", "dept": "29", "periode_habituelle": "mi-juillet", "genres": ["Rock", "Électro", "Reggae"], "site": "https://www.vieillescharrues.asso.fr"},
+   {"nom": "Lollapalooza Paris", "ville": "Paris", "dept": "75", "periode_habituelle": "juillet", "genres": ["Rock", "Électro"], "site": "https://www.lollaparis.com"},
+   {"nom": "Calvi on the Rocks", "ville": "Calvi", "dept": "2B", "periode_habituelle": "juillet", "genres": ["Électro"], "site": "https://www.calviontherocks.com"},
+   {"nom": "Pause Guitare", "ville": "Albi", "dept": "81", "periode_habituelle": "juillet", "genres": ["Rock"], "site": "https://www.pauseguitare.net"},
+   {"nom": "Garance Reggae Festival", "ville": "Bagnols-sur-Cèze", "dept": "30", "periode_habituelle": "juillet", "genres": ["Reggae"], "site": null},
+   {"nom": "Écaussystème", "ville": "Gignac", "dept": "46", "periode_habituelle": "fin juillet", "genres": ["Reggae", "Rock", "Électro"], "site": "https://www.ecaussysteme.com"},
+   {"nom": "Musicalarue", "ville": "Luxey", "dept": "40", "periode_habituelle": "fin juillet - début août", "genres": ["Rock", "Reggae"], "site": "https://www.musicalarue.com"},
+   {"nom": "Nomade Reggae Festival", "ville": "Anglefort", "dept": "01", "periode_habituelle": "début août", "genres": ["Reggae"], "site": null},
+   {"nom": "No Logo Festival", "ville": "Pont-sur-l'Ognon", "dept": "70", "periode_habituelle": "début août", "genres": ["Reggae"], "site": null, "note": "A quitté Fraisans (39) en 2026"},
+   {"nom": "Reggae Sun Ska", "ville": "Gironde", "dept": "33", "periode_habituelle": "août", "genres": ["Reggae"], "site": "https://www.reggaesunska.com"},
+   {"nom": "Motocultor", "ville": "Carhaix", "dept": "29", "periode_habituelle": "mi-août", "genres": ["Metal", "Rock"], "site": "https://www.motocultor-festival.com"},
+   {"nom": "Cabaret Vert", "ville": "Charleville-Mézières", "dept": "08", "periode_habituelle": "mi-août", "genres": ["Rock", "Électro"], "site": "https://www.cabaretvert.com"},
+   {"nom": "Rock en Seine", "ville": "Saint-Cloud", "dept": "92", "periode_habituelle": "fin août", "genres": ["Rock", "Électro"], "site": "https://www.rockenseine.com", "note": "Pas d'édition en 2027 (travaux)"},
+   {"nom": "Delta Festival", "ville": "Marseille", "dept": "13", "periode_habituelle": "fin août", "genres": ["Électro"], "site": null},
+   {"nom": "Chambord Live", "ville": "Chambord", "dept": "41", "periode_habituelle": "juin-juillet", "genres": ["Électro", "Rock"], "site": null}
+  ],
+  "grandes_salles": [
+   {"nom": "Stade de France", "ville": "Saint-Denis", "dept": "93", "url": "https://www.stadefrance.com"},
+   {"nom": "Paris La Défense Arena", "ville": "Nanterre", "dept": "92", "url": "https://www.parisladefensearena.com"},
+   {"nom": "Groupama Stadium", "ville": "Décines-Charpieu", "dept": "69", "url": null},
+   {"nom": "Orange Vélodrome", "ville": "Marseille", "dept": "13", "url": null}
+  ],
+  "agendas": [
+   {"nom": "Festivals en France", "url": "https://www.festivalenfrance.com", "note": "Fiches par festival : dates, statut, programmation"},
+   {"nom": "FEST – blog", "url": "https://festapp.io/fr/blog", "note": "Récapitulatifs des festivals de l'été avec la programmation jour par jour"},
+   {"nom": "Sortir à Paris – festivals", "url": "https://www.sortiraparis.com", "note": "Articles par festival, mis à jour à chaque annonce"}
+  ]
+ }
+}
