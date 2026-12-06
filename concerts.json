@@ -1,0 +1,3292 @@
+{
+ "derniere_maj": "2026-12-06T10:00:00+01:00",
+ "lot_initial": "2026-12-06",
+ "concerts": [
+  {
+   "id": "2026-12-06-plk-nice",
+   "date": "2026-12-06",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "plk"
+   ],
+   "salle": "palais-nikaia",
+   "genres": [
+    "Rap"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/42857067-plk-at-palais-nikaia",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2026-12-06-christophe-mae-toulon",
+   "date": "2026-12-06",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "christophe-mae"
+   ],
+   "salle": "zenith-toulon",
+   "genres": [
+    "Pop",
+    "Variété française"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/42845674-christophe-mae-at-zenith-toulon",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2026-12-07-florent-pagny-nice",
+   "date": "2026-12-07",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "florent-pagny"
+   ],
+   "salle": "palais-nikaia",
+   "genres": [
+    "Variété française"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43095146-florent-pagny-at-palais-nikaia",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2026-12-07-veronique-sanson-toulon",
+   "date": "2026-12-07",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "veronique-sanson"
+   ],
+   "salle": "zenith-toulon",
+   "genres": [
+    "Chanson française"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43152310-veronique-sanson-at-zenith-toulon",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2026-12-08-florent-pagny-toulon",
+   "date": "2026-12-08",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "florent-pagny"
+   ],
+   "salle": "zenith-toulon",
+   "genres": [
+    "Variété française"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43095147-florent-pagny-at-zenith-toulon",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2026-12-08-cur-de-pirate-le-cannet",
+   "date": "2026-12-08",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "cur-de-pirate"
+   ],
+   "salle": "la-palestre",
+   "genres": [
+    "Pop"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/42908449-coeur-de-pirate-at-la-palestre",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2026-12-09-marine-frejus",
+   "date": "2026-12-09",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "marine"
+   ],
+   "salle": "le-forum-salle-gounod",
+   "genres": [
+    "Pop"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43268803-marine-at-salle-gounod-le-forum",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2026-12-10-pony-pony-run-run-nice",
+   "date": "2026-12-10",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "pony-pony-run-run"
+   ],
+   "salle": "stockfish",
+   "genres": [
+    "Pop",
+    "Électro"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43337945-pony-pony-run-run-at-stockfish",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2026-12-10-louis-winsberg-nice",
+   "date": "2026-12-10",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "louis-winsberg"
+   ],
+   "salle": "le-dix-huit",
+   "genres": [
+    "Jazz"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43527053-louis-winsberg-at-le-dixhuit",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2026-12-10-the-music-of-hans-zimmer-the-others-toulon",
+   "date": "2026-12-10",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "the-music-of-hans-zimmer-the-others"
+   ],
+   "salle": "palais-des-congres-neptune",
+   "genres": [
+    "Musique de film",
+    "Classique"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/42677448-music-of-hans-zimmer-at-palais-des-congres-neptune",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2026-12-11-brodinski-nice",
+   "date": "2026-12-11",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "brodinski"
+   ],
+   "salle": "frigo-16",
+   "genres": [
+    "Électro"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43475024-brodinski-at-frigo-16-le-109",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2026-12-11-nicole-slack-jones-cannes",
+   "date": "2026-12-11",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "nicole-slack-jones"
+   ],
+   "salle": "eglise-notre-dame-de-bon-voyage",
+   "genres": [
+    "Gospel",
+    "Soul"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/42996288-nicole-slack-jones-at-eglise-notredamedebonvoyage",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2026-12-12-mungo-s-hi-fi-nice",
+   "date": "2026-12-12",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "mungo-s-hi-fi"
+   ],
+   "salle": "frigo-16",
+   "genres": [
+    "Reggae"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43441948-mungos-hi-fi-at-frigo-16-le-109",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2026-12-12-dire-straits-experience-toulon",
+   "date": "2026-12-12",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "dire-straits-experience"
+   ],
+   "salle": "zenith-toulon",
+   "genres": [
+    "Rock",
+    "Hommage"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/42956443-dire-straits-experience-at-zenith-toulon",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2026-12-12-venin-carmin-cannes",
+   "date": "2026-12-12",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "venin-carmin"
+   ],
+   "salle": "c-picaud",
+   "genres": [
+    "Rock"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43522062-venin-carmin-at-cpicaud",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2026-12-16-ensemble-musicame-nice",
+   "date": "2026-12-16",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "ensemble-musicame"
+   ],
+   "salle": "theatre-francis-gag",
+   "genres": [
+    "Classique"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43487570-ensemble-musicame-france-at-theatre-francis-gag",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-01-02-orchestre-national-de-cannes-cannes",
+   "date": "2027-01-02",
+   "heure": "19:30",
+   "titre": "Concert du Nouvel An",
+   "artistes": [
+    "orchestre-national-de-cannes"
+   ],
+   "salle": "palais-des-festivals-theatre-debussy",
+   "genres": [
+    "Classique"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43194428-orchestre-national-de-cannes-at-theatre-claude-debussy-palais-des-festivals",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-01-03-orchestre-national-de-cannes-frejus",
+   "date": "2027-01-03",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "orchestre-national-de-cannes"
+   ],
+   "salle": "le-forum-salle-gounod",
+   "genres": [
+    "Classique"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43312024-orchestre-national-de-cannes-at-salle-gounod-le-forum",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-01-07-rfm-party-80-toulon",
+   "date": "2027-01-07",
+   "heure": "20:00",
+   "titre": "20 ans de RFM Party 80",
+   "artistes": [
+    "rfm-party-80"
+   ],
+   "salle": "zenith-toulon",
+   "genres": [
+    "Variété française",
+    "Pop"
+   ],
+   "billetterie": "https://zenith-toulon.com",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-01-09-raphael-ollioules",
+   "date": "2027-01-09",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "raphael"
+   ],
+   "salle": "chateauvallon-scene-nationale",
+   "genres": [
+    "Chanson française",
+    "Rock"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43457968-raphael-fr-at-chateauvallon-scene-nationale",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-01-09-luz-casal-cannes",
+   "date": "2027-01-09",
+   "heure": "20:30",
+   "titre": null,
+   "artistes": [
+    "luz-casal"
+   ],
+   "salle": "palais-des-festivals-grand-auditorium",
+   "genres": [
+    "Pop",
+    "Musiques du monde"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43189536-luz-casal-at-grand-auditorium-palais-des-festivals",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-01-09-one-night-of-queen-nice",
+   "date": "2027-01-09",
+   "heure": "20:30",
+   "titre": "Wembley Show",
+   "artistes": [
+    "one-night-of-queen"
+   ],
+   "salle": "palais-nikaia",
+   "genres": [
+    "Rock",
+    "Hommage"
+   ],
+   "billetterie": "https://www.nikaia.fr",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-01-10-goldmen-le-cannet",
+   "date": "2027-01-10",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "goldmen"
+   ],
+   "salle": "la-palestre",
+   "genres": [
+    "Hommage",
+    "Variété française"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43272396-goldmen-at-la-palestre",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-01-10-ennio-morricone-nino-rota-nice",
+   "date": "2027-01-10",
+   "heure": "15:00",
+   "titre": "Il était une fois… Ennio Morricone & Nino Rota",
+   "artistes": [
+    "ennio-morricone-nino-rota"
+   ],
+   "salle": "palais-nikaia",
+   "genres": [
+    "Musique de film",
+    "Classique"
+   ],
+   "billetterie": "https://www.nikaia.fr",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-01-16-bertrand-belin-grasse",
+   "date": "2027-01-16",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "bertrand-belin"
+   ],
+   "salle": "theatre-de-grasse",
+   "genres": [
+    "Chanson française",
+    "Rock"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43339591-bertrand-belin-at-theatre-de-grasse",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-01-17-suzane-cannes",
+   "date": "2027-01-17",
+   "heure": "19:00",
+   "titre": null,
+   "artistes": [
+    "suzane"
+   ],
+   "salle": "palais-des-festivals-grand-auditorium",
+   "genres": [
+    "Électro",
+    "Chanson française"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43189522-suzane-at-grand-auditorium-palais-des-festivals",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-01-19-etienne-daho-cannes",
+   "date": "2027-01-19",
+   "heure": null,
+   "titre": "Pop Satori & Eden symphoniques",
+   "artistes": [
+    "etienne-daho"
+   ],
+   "salle": "palais-des-festivals-grand-auditorium",
+   "genres": [
+    "Pop"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43525723-etienne-daho-at-grand-auditorium-palais-des-festivals",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-01-21-mother-s-cake-nice",
+   "date": "2027-01-21",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "mother-s-cake"
+   ],
+   "salle": "altherax-music",
+   "genres": [
+    "Rock"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43547471-mothers-cake-at-altherax",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-01-23-carmen-concert-cannes",
+   "date": "2027-01-23",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "carmen-concert"
+   ],
+   "salle": "holy-trinity-church-cannes",
+   "genres": [
+    "Classique",
+    "Lyrique"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43383494-carmen-at-holy-trinity-church-cannes",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-01-23-electric-pyramid-toulon",
+   "date": "2027-01-23",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "electric-pyramid"
+   ],
+   "salle": "le-live",
+   "genres": [
+    "Rock"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43472012-electric-pyramid-at-le-live",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-01-24-carmen-concert-nice",
+   "date": "2027-01-24",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "carmen-concert"
+   ],
+   "salle": "holy-trinity-church",
+   "genres": [
+    "Classique",
+    "Lyrique"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43383495-carmen-at-holy-trinity-churchnohol",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-01-24-orchestre-national-de-cannes-cannes",
+   "date": "2027-01-24",
+   "heure": "17:00",
+   "titre": "Cycle Beethoven – Jeunesse",
+   "artistes": [
+    "orchestre-national-de-cannes"
+   ],
+   "salle": "palais-des-festivals-theatre-debussy",
+   "genres": [
+    "Classique"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43194427-orchestre-national-de-cannes-at-theatre-claude-debussy-palais-des-festivals",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-01-27-violons-de-prague-cannes",
+   "date": "2027-01-27",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "violons-de-prague"
+   ],
+   "salle": "eglise-notre-dame-de-bon-voyage",
+   "genres": [
+    "Classique"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43467658-violons-de-prague-at-eglise-notredamedebonvoyage",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-01-27-the-music-of-hans-zimmer-the-others-la-seyne-sur-mer",
+   "date": "2027-01-27",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "the-music-of-hans-zimmer-the-others"
+   ],
+   "salle": "casino-joa",
+   "genres": [
+    "Musique de film",
+    "Classique"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/42986964-music-of-hans-zimmer-at-casino-joa-de-la-seynesurmer",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-01-28-pierre-marcus-nice",
+   "date": "2027-01-28",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "pierre-marcus"
+   ],
+   "salle": "le-dix-huit",
+   "genres": [
+    "Jazz"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43527052-pierre-marcus-at-le-dixhuit",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-01-28-violons-de-prague-frejus",
+   "date": "2027-01-28",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "violons-de-prague"
+   ],
+   "salle": "eglise-de-saint-aygulf",
+   "genres": [
+    "Classique"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43520322-violons-de-prague-at-eglise-saintaygulf",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-01-29-fakear-nice",
+   "date": "2027-01-29",
+   "heure": null,
+   "titre": "Crossover Club",
+   "artistes": [
+    "fakear"
+   ],
+   "salle": "frigo-16",
+   "genres": [
+    "Électro"
+   ],
+   "billetterie": "https://www.songkick.com/festivals/3814722-fakear-crossover-club/id/43525849-fakear--crossover-club-2027",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-01-30-violons-de-prague-toulon",
+   "date": "2027-01-30",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "violons-de-prague"
+   ],
+   "salle": "eglise-saint-louis",
+   "genres": [
+    "Classique"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43467660-violons-de-prague-at-eglise-saintlouis",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-01-30-so-floyd-nice",
+   "date": "2027-01-30",
+   "heure": "20:00",
+   "titre": "From Pompeii to Pulse",
+   "artistes": [
+    "so-floyd"
+   ],
+   "salle": "palais-nikaia",
+   "genres": [
+    "Rock",
+    "Hommage"
+   ],
+   "billetterie": "https://www.nikaia.fr",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-02-03-murray-head-sanary-sur-mer",
+   "date": "2027-02-03",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "murray-head"
+   ],
+   "salle": "theatre-galli",
+   "genres": [
+    "Pop",
+    "Rock"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43317043-murray-head-at-theatre-galli",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-02-05-kemmler-nice",
+   "date": "2027-02-05",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "kemmler"
+   ],
+   "salle": "theatre-lino-ventura",
+   "genres": [
+    "Rap"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43310697-kemmler-at-theatre-lino-ventura",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-02-06-putain-de-renaud-toulon",
+   "date": "2027-02-06",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "putain-de-renaud"
+   ],
+   "salle": "zenith-toulon",
+   "genres": [
+    "Hommage",
+    "Chanson française"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/42809589-putain-de-renaud-at-zenith-toulon",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-02-06-stephane-belmondo-mandelieu-la-napoule",
+   "date": "2027-02-06",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "stephane-belmondo"
+   ],
+   "salle": "espace-leonard-de-vinci",
+   "genres": [
+    "Jazz"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43423340-stephane-belmondo-at-espace-leonard-de-vinci",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-02-11-garou-le-cannet",
+   "date": "2027-02-11",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "garou"
+   ],
+   "salle": "la-palestre",
+   "genres": [
+    "Variété française"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43013551-garou-at-la-palestre",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-02-12-eihwar-toulon",
+   "date": "2027-02-12",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "eihwar"
+   ],
+   "salle": "le-live",
+   "genres": [
+    "Metal"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43444469-eihwar-at-le-live",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-02-13-pauline-croze-nice",
+   "date": "2027-02-13",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "pauline-croze"
+   ],
+   "salle": "theatre-lino-ventura",
+   "genres": [
+    "Chanson française",
+    "Pop"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43481571-pauline-croze-at-theatre-lino-ventura",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-02-13-keen-v-toulon",
+   "date": "2027-02-13",
+   "heure": "20:30",
+   "titre": "À nos 20 ans",
+   "artistes": [
+    "keen-v"
+   ],
+   "salle": "zenith-toulon",
+   "genres": [
+    "Pop",
+    "Variété française"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/42827850-keenv-at-zenith-toulon",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-02-14-keen-v-nice",
+   "date": "2027-02-14",
+   "heure": "17:00",
+   "titre": "À nos 20 ans",
+   "artistes": [
+    "keen-v"
+   ],
+   "salle": "palais-nikaia",
+   "genres": [
+    "Pop",
+    "Variété française"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/42827851-keenv-at-palais-nikaia",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-02-14-orchestre-national-de-cannes-cannes",
+   "date": "2027-02-14",
+   "heure": "17:00",
+   "titre": "Fragments amoureux – Saint-Valentin",
+   "artistes": [
+    "orchestre-national-de-cannes"
+   ],
+   "salle": "palais-des-festivals-theatre-debussy",
+   "genres": [
+    "Classique"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43194425-orchestre-national-de-cannes-at-theatre-claude-debussy-palais-des-festivals",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-02-17-veronic-dicaire-toulon",
+   "date": "2027-02-17",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "veronic-dicaire"
+   ],
+   "salle": "zenith-toulon",
+   "genres": [
+    "Variété française"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/42945461-veronic-dicaire-at-zenith-toulon",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-02-17-julien-clerc-le-cannet",
+   "date": "2027-02-17",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "julien-clerc"
+   ],
+   "salle": "la-palestre",
+   "genres": [
+    "Chanson française"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43432708-julien-clerc-at-la-palestre",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-02-18-typhee-nice",
+   "date": "2027-02-18",
+   "heure": null,
+   "titre": "Crossover Club",
+   "artistes": [
+    "typhee",
+    "fakear"
+   ],
+   "salle": "frigo-16",
+   "genres": [
+    "Électro",
+    "Pop"
+   ],
+   "billetterie": "https://www.songkick.com/festivals/3814545-typhee-crossover-club/id/43523257-typhe--crossover-club-2027",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-02-20-veronic-dicaire-nice",
+   "date": "2027-02-20",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "veronic-dicaire"
+   ],
+   "salle": "palais-nikaia",
+   "genres": [
+    "Variété française"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/42945460-veronic-dicaire-at-palais-nikaia",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-02-20-le-chur-du-sud-cannes",
+   "date": "2027-02-20",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "le-chur-du-sud"
+   ],
+   "salle": "theatre-croisette",
+   "genres": [
+    "Variété française"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43555117-le-choeur-du-sud-at-theatre-croisette-palais-stephanie",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-02-20-john-williams-hans-zimmer-en-concert-toulon",
+   "date": "2027-02-20",
+   "heure": "20:00",
+   "titre": null,
+   "artistes": [
+    "john-williams-hans-zimmer-en-concert"
+   ],
+   "salle": "zenith-toulon",
+   "genres": [
+    "Musique de film",
+    "Classique"
+   ],
+   "billetterie": "https://www.fnacspectacles.com/cityd/draguignan-2004/concerts-festivals-93/",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-02-27-jeanjass-nice",
+   "date": "2027-02-27",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "jeanjass"
+   ],
+   "salle": "theatre-lino-ventura",
+   "genres": [
+    "Rap"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43398330-jeanjass-at-theatre-lino-ventura",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-02-27-chimene-badi-le-cannet",
+   "date": "2027-02-27",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "chimene-badi"
+   ],
+   "salle": "la-palestre",
+   "genres": [
+    "Variété française"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43083726-chimene-badi-at-la-palestre",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-03-06-the-australian-pink-floyd-show-toulon",
+   "date": "2027-03-06",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "the-australian-pink-floyd-show"
+   ],
+   "salle": "zenith-toulon",
+   "genres": [
+    "Rock",
+    "Hommage"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43262999-australian-pink-floyd-show-at-zenith-toulon",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-03-06-minino-garay-bandol",
+   "date": "2027-03-06",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "minino-garay"
+   ],
+   "salle": "theatre-jules-verne",
+   "genres": [
+    "Jazz",
+    "Musiques du monde"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43312252-minino-garay-at-theatre-jules-verne",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-03-07-the-australian-pink-floyd-show-nice",
+   "date": "2027-03-07",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "the-australian-pink-floyd-show"
+   ],
+   "salle": "palais-nikaia",
+   "genres": [
+    "Rock",
+    "Hommage"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43263047-australian-pink-floyd-show-at-palais-nikaia",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-03-12-trois-cafes-gourmands-toulon",
+   "date": "2027-03-12",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "trois-cafes-gourmands"
+   ],
+   "salle": "palais-des-congres-neptune",
+   "genres": [
+    "Chanson française",
+    "Pop"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43358766-trois-cafes-gourmands-at-palais-des-congres-neptune",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-03-12-yarol-poupaud-la-seyne-sur-mer",
+   "date": "2027-03-12",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "yarol-poupaud"
+   ],
+   "salle": "centre-culturel-tisot",
+   "genres": [
+    "Rock"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43337233-yarol-poupaud-at-centre-culturel-tisot",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-03-13-the-locos-le-broc",
+   "date": "2027-03-13",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "the-locos"
+   ],
+   "salle": "salle-des-arts-d-azur",
+   "genres": [
+    "Rock",
+    "Ska"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43381747-locos-at-salle-des-arts-dazur",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-03-13-christine-plays-viola-nice",
+   "date": "2027-03-13",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "christine-plays-viola"
+   ],
+   "salle": "altherax-music",
+   "genres": [
+    "Rock"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43541270-christine-plays-viola-at-altherax-music",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-03-14-celtic-legends-nice",
+   "date": "2027-03-14",
+   "heure": "15:00",
+   "titre": null,
+   "artistes": [
+    "celtic-legends"
+   ],
+   "salle": "palais-nikaia",
+   "genres": [
+    "Musiques du monde"
+   ],
+   "billetterie": "https://www.nikaia.fr",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-03-16-u2-experience-toulon",
+   "date": "2027-03-16",
+   "heure": "20:00",
+   "titre": null,
+   "artistes": [
+    "u2-experience"
+   ],
+   "salle": "zenith-toulon",
+   "genres": [
+    "Rock",
+    "Hommage"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43150083-u2-experience-at-zenith-toulon",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-03-17-beth-hart-nice",
+   "date": "2027-03-17",
+   "heure": "20:00",
+   "titre": null,
+   "artistes": [
+    "beth-hart"
+   ],
+   "salle": "palais-nikaia",
+   "genres": [
+    "Blues",
+    "Rock"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43300626-beth-hart-at-palais-nikaia",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-03-18-ninho-nice",
+   "date": "2027-03-18",
+   "heure": "20:00",
+   "titre": "Quattro Tour",
+   "artistes": [
+    "ninho"
+   ],
+   "salle": "palais-nikaia",
+   "genres": [
+    "Rap"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43296870-ninho-at-palais-nikaia",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-03-20-tete-la-garde",
+   "date": "2027-03-20",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "tete"
+   ],
+   "salle": "theatre-l-escale",
+   "genres": [
+    "Chanson française",
+    "Folk"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43386718-tete-at-theatre-lescale",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-03-20-jeane-manson-la-garde",
+   "date": "2027-03-20",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "jeane-manson"
+   ],
+   "salle": "eglise-notre-dame-de-la-nativite",
+   "genres": [
+    "Variété française"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43456855-jeane-manson-at-eglise-notredame-de-la-nativite",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-03-20-dominique-a-nice",
+   "date": "2027-03-20",
+   "heure": "20:30",
+   "titre": null,
+   "artistes": [
+    "dominique-a"
+   ],
+   "salle": "theatre-lino-ventura",
+   "genres": [
+    "Chanson française",
+    "Rock"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43312748-dominique-a-at-theatre-lino-ventura",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-03-20-jimmy-sax-cannes",
+   "date": "2027-03-20",
+   "heure": "20:30",
+   "titre": "Toi & Moi",
+   "artistes": [
+    "jimmy-sax"
+   ],
+   "salle": "palais-des-festivals-grand-auditorium",
+   "genres": [
+    "Électro",
+    "Jazz"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43179747-jimmy-sax-at-grand-auditorium-palais-des-festivals",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-03-21-magma-la-seyne-sur-mer",
+   "date": "2027-03-21",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "magma"
+   ],
+   "salle": "centre-culturel-tisot",
+   "genres": [
+    "Rock"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43337203-magma-at-centre-culturel-tisot",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-03-21-jeane-manson-six-fours-les-plages",
+   "date": "2027-03-21",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "jeane-manson"
+   ],
+   "salle": "eglise-sainte-anne",
+   "genres": [
+    "Variété française"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43465831-jeane-manson-at-eglise-saint-anne",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-03-24-brooklyn-funk-essentials-nice",
+   "date": "2027-03-24",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "brooklyn-funk-essentials"
+   ],
+   "salle": "le-dix-huit",
+   "genres": [
+    "Funk",
+    "Soul"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43527623-brooklyn-funk-essentials-at-le-dixhuit",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-03-25-manu-lanvin-nice",
+   "date": "2027-03-25",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "manu-lanvin"
+   ],
+   "salle": "le-dix-huit",
+   "genres": [
+    "Blues",
+    "Rock"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43527626-manu-lanvin-at-le-dixhuit",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-03-26-rabih-abou-khalil-nice",
+   "date": "2027-03-26",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "rabih-abou-khalil"
+   ],
+   "salle": "theatre-lino-ventura",
+   "genres": [
+    "Jazz",
+    "Musiques du monde"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43557361-rabih-aboukhalil-at-theatre-lino-ventura",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-03-27-jean-baptiste-guegan-le-cannet",
+   "date": "2027-03-27",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "jean-baptiste-guegan"
+   ],
+   "salle": "la-palestre",
+   "genres": [
+    "Variété française",
+    "Hommage"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43187520-jeanbaptiste-guegan-at-la-palestre",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-04-02-christophe-willem-le-cannet",
+   "date": "2027-04-02",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "christophe-willem"
+   ],
+   "salle": "la-palestre",
+   "genres": [
+    "Pop"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43428867-christophe-willem-at-la-palestre",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-04-08-keziah-jones-la-seyne-sur-mer",
+   "date": "2027-04-08",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "keziah-jones"
+   ],
+   "salle": "centre-culturel-tisot",
+   "genres": [
+    "Soul",
+    "Funk"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43452615-keziah-jones-at-centre-culturel-tisot",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-04-08-cock-robin-sanary-sur-mer",
+   "date": "2027-04-08",
+   "heure": "20:30",
+   "titre": "85-89 Live 2027",
+   "artistes": [
+    "cock-robin"
+   ],
+   "salle": "theatre-galli",
+   "genres": [
+    "Pop",
+    "Rock"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43317038-cock-robin-at-theatre-galli",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-04-09-guillaume-perret-nice",
+   "date": "2027-04-09",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "guillaume-perret"
+   ],
+   "salle": "theatre-lino-ventura",
+   "genres": [
+    "Jazz"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43521715-guillaume-perret-at-theatre-lino-ventura",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-04-10-lesram-nice",
+   "date": "2027-04-10",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "lesram"
+   ],
+   "salle": "frigo-16",
+   "genres": [
+    "Rap"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43552940-lesram-at-frigo-16",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-04-10-louis-winsberg-bandol",
+   "date": "2027-04-10",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "louis-winsberg"
+   ],
+   "salle": "theatre-jules-verne",
+   "genres": [
+    "Jazz"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43316601-louis-winsberg-at-theatre-jules-verne",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-04-15-electro-symphony-nice",
+   "date": "2027-04-15",
+   "heure": "20:00",
+   "titre": "Orchestra Dance Party",
+   "artistes": [
+    "electro-symphony"
+   ],
+   "salle": "palais-nikaia",
+   "genres": [
+    "Électro",
+    "Classique"
+   ],
+   "billetterie": "https://www.nikaia.fr",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-04-16-orchestre-national-de-cannes-cannes",
+   "date": "2027-04-16",
+   "heure": "19:30",
+   "titre": "Cycle Beethoven – Empereur",
+   "artistes": [
+    "orchestre-national-de-cannes"
+   ],
+   "salle": "palais-des-festivals-theatre-debussy",
+   "genres": [
+    "Classique"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43194424-orchestre-national-de-cannes-at-theatre-claude-debussy-palais-des-festivals",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-04-16-electro-symphony-toulon",
+   "date": "2027-04-16",
+   "heure": "20:00",
+   "titre": "Orchestra Dance Party",
+   "artistes": [
+    "electro-symphony"
+   ],
+   "salle": "zenith-toulon",
+   "genres": [
+    "Électro",
+    "Classique"
+   ],
+   "billetterie": "https://zenith-toulon.com",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-04-17-orange-blossom-mandelieu-la-napoule",
+   "date": "2027-04-17",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "orange-blossom"
+   ],
+   "salle": "espace-leonard-de-vinci",
+   "genres": [
+    "Musiques du monde",
+    "Électro"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43267385-orange-blossom-at-espace-leonard-de-vinci",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-04-21-tayc-nice",
+   "date": "2027-04-21",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "tayc"
+   ],
+   "salle": "palais-nikaia",
+   "genres": [
+    "R&B"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43219737-tayc-at-palais-nikaia",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-04-23-julien-clerc-sanary-sur-mer",
+   "date": "2027-04-23",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "julien-clerc"
+   ],
+   "salle": "theatre-galli",
+   "genres": [
+    "Chanson française"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43317037-julien-clerc-at-theatre-galli",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-04-24-bernard-lavilliers-toulon",
+   "date": "2027-04-24",
+   "heure": "20:00",
+   "titre": "Tournée 2027",
+   "artistes": [
+    "bernard-lavilliers"
+   ],
+   "salle": "zenith-toulon",
+   "genres": [
+    "Chanson française",
+    "Rock"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43059213-bernard-lavilliers-at-zenith-toulon",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-04-29-rodrigue-nice",
+   "date": "2027-04-29",
+   "heure": "20:00",
+   "titre": null,
+   "artistes": [
+    "rodrigue"
+   ],
+   "salle": "theatre-lino-ventura",
+   "genres": [
+    "Chanson française"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43159965-rodrigue-at-theatre-lino-ventura",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-04-30-fatoumata-diawara-la-seyne-sur-mer",
+   "date": "2027-04-30",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "fatoumata-diawara"
+   ],
+   "salle": "centre-culturel-tisot",
+   "genres": [
+    "Musiques du monde"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43452662-fatoumata-diawara-at-centre-culturel-tisot",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-04-30-rodrigue-toulon",
+   "date": "2027-04-30",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "rodrigue"
+   ],
+   "salle": "palais-des-congres-neptune",
+   "genres": [
+    "Chanson française"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43159965-rodrigue-at-theatre-lino-ventura",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-05-14-michel-fugain-toulon",
+   "date": "2027-05-14",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "michel-fugain"
+   ],
+   "salle": "palais-des-congres-neptune",
+   "genres": [
+    "Chanson française"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43311711-michel-fugain-at-auditorium-francois-trucy-palais-neptune",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-05-14-weepers-circus-bandol",
+   "date": "2027-05-14",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "weepers-circus"
+   ],
+   "salle": "theatre-jules-verne",
+   "genres": [
+    "Chanson française",
+    "Rock"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43333360-weepers-circus-at-theatre-jules-verne",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-05-20-simon-chivallon-nice",
+   "date": "2027-05-20",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "simon-chivallon"
+   ],
+   "salle": "le-dix-huit",
+   "genres": [
+    "Jazz"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43532346-simon-chivallon-at-le-dixhuit",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-05-21-star-academy-nice",
+   "date": "2027-05-21",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "star-academy"
+   ],
+   "salle": "palais-nikaia",
+   "genres": [
+    "Pop"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43452556-star-academy-at-palais-nikaia",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-05-21-oldelaf-le-broc",
+   "date": "2027-05-21",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "oldelaf"
+   ],
+   "salle": "salle-des-arts-d-azur",
+   "genres": [
+    "Chanson française"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43121224-oldelaf-at-salle-des-arts-dazur",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-05-21-shai-maestro-la-seyne-sur-mer",
+   "date": "2027-05-21",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "shai-maestro"
+   ],
+   "salle": "centre-culturel-tisot",
+   "genres": [
+    "Jazz"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43358834-shai-maestro-at-centre-culturel-tisot",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-05-21-marc-lavoine-toulon",
+   "date": "2027-05-21",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "marc-lavoine"
+   ],
+   "salle": "palais-des-congres-neptune",
+   "genres": [
+    "Chanson française",
+    "Pop"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43400173-marc-lavoine-at-auditorium-francois-trucy-palais-neptune",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-05-22-star-academy-toulon",
+   "date": "2027-05-22",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "star-academy"
+   ],
+   "salle": "zenith-toulon",
+   "genres": [
+    "Pop"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43452553-star-academy-at-zenith-toulon",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-05-28-couperin-concert-baroque-nice",
+   "date": "2027-05-28",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "couperin-concert-baroque"
+   ],
+   "salle": "eglise-saint-francois-de-paule",
+   "genres": [
+    "Classique"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43414792-couperin-at-eglise-saintfrancoisdepaule",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-05-29-zazie-sanary-sur-mer",
+   "date": "2027-05-29",
+   "heure": "20:30",
+   "titre": null,
+   "artistes": [
+    "zazie"
+   ],
+   "salle": "theatre-galli",
+   "genres": [
+    "Pop",
+    "Chanson française"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43317039-zazie-at-theatre-galli",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-06-04-festival-couleurs-urbaines-la-seyne-sur-mer",
+   "date": "2027-06-04",
+   "heure": null,
+   "titre": "Festival Couleurs Urbaines (4–6 juin)",
+   "artistes": [
+    "festival-couleurs-urbaines"
+   ],
+   "salle": "parc-de-la-navale",
+   "genres": [
+    "Rap",
+    "Musiques urbaines"
+   ],
+   "billetterie": "https://www.songkick.com/festivals/622804-couleurs-urbaines/id/43489871-festival-couleurs-urbaines-2027",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-06-05-le-chur-du-sud-toulon",
+   "date": "2027-06-05",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "le-chur-du-sud"
+   ],
+   "salle": "zenith-toulon",
+   "genres": [
+    "Variété française"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43491586-le-choeur-du-sud-at-zenith-toulon",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-06-06-orchestre-national-de-cannes-cannes",
+   "date": "2027-06-06",
+   "heure": "17:00",
+   "titre": "Cycle Beethoven – Idylle",
+   "artistes": [
+    "orchestre-national-de-cannes"
+   ],
+   "salle": "palais-des-festivals-theatre-debussy",
+   "genres": [
+    "Classique"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43194426-orchestre-national-de-cannes-at-theatre-claude-debussy-palais-des-festivals",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-06-12-le-chur-du-sud-nice",
+   "date": "2027-06-12",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "le-chur-du-sud"
+   ],
+   "salle": "palais-nikaia",
+   "genres": [
+    "Variété française"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43484945-le-choeur-du-sud-at-palais-nikaia",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-06-20-eva-nice",
+   "date": "2027-06-20",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "eva"
+   ],
+   "salle": "theatre-de-verdure",
+   "genres": [
+    "Pop"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43527585-eva-at-theatre-de-verdure",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-06-27-orchestre-national-de-cannes-cannes",
+   "date": "2027-06-27",
+   "heure": "17:00",
+   "titre": "Cycle Beethoven",
+   "artistes": [
+    "orchestre-national-de-cannes"
+   ],
+   "salle": "palais-des-festivals-theatre-debussy",
+   "genres": [
+    "Classique"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43194430-orchestre-national-de-cannes-at-theatre-claude-debussy-palais-des-festivals",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-07-02-shy-m-nice",
+   "date": "2027-07-02",
+   "heure": null,
+   "titre": "La Kermesse Festival (2–4 juillet)",
+   "artistes": [
+    "shy-m",
+    "zaho",
+    "lucenzo",
+    "k-maro",
+    "jessy-matador",
+    "keen-v"
+   ],
+   "salle": "theatre-de-verdure",
+   "genres": [
+    "Pop",
+    "R&B",
+    "Variété française"
+   ],
+   "billetterie": "https://www.songkick.com/festivals/3524674-la-kermesse/id/43496276-la-kermesse-festival-2027",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-07-03-gims-nice",
+   "date": "2027-07-03",
+   "heure": "20:00",
+   "titre": "Carpe Diem Tour",
+   "artistes": [
+    "gims"
+   ],
+   "salle": "allianz-riviera",
+   "genres": [
+    "Rap",
+    "Pop"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43257609-maitre-gims-at-allianz-riviera",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-07-18-mc-solaar-toulon",
+   "date": "2027-07-18",
+   "heure": null,
+   "titre": "Le Son by Toulon",
+   "artistes": [
+    "mc-solaar",
+    "youssoupha",
+    "suzane",
+    "juste-shani",
+    "zelie"
+   ],
+   "salle": "parvis-du-zenith",
+   "genres": [
+    "Rap",
+    "Électro",
+    "Chanson française",
+    "Pop",
+    "R&B"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43525707-mc-solaar-at-parvis-du-zenith",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-07-21-kool-the-gang-toulon",
+   "date": "2027-07-21",
+   "heure": null,
+   "titre": "Le Son by Toulon",
+   "artistes": [
+    "kool-the-gang",
+    "ub40"
+   ],
+   "salle": "parvis-du-zenith",
+   "genres": [
+    "Funk",
+    "Soul",
+    "Reggae"
+   ],
+   "billetterie": "https://www.songkick.com/festivals/3814347-kool-and-the-gang-ub40-1ere-partie-son-by-toulon/id/43520485-kool-and-the-gang--ub40--1re-partie--son-by-toulon-2027",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-07-30-shy-m-la-seyne-sur-mer",
+   "date": "2027-07-30",
+   "heure": null,
+   "titre": "La Kermesse Festival (30 juil.–1er août)",
+   "artistes": [
+    "shy-m",
+    "lucenzo",
+    "k-maro",
+    "jessy-matador"
+   ],
+   "salle": "parc-de-la-navale",
+   "genres": [
+    "Pop",
+    "R&B"
+   ],
+   "billetterie": "https://www.songkick.com/festivals/3524674-la-kermesse/id/43497248-la-kermesse-festival-2027",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-09-24-generation-celine-nice",
+   "date": "2027-09-24",
+   "heure": "20:30",
+   "titre": null,
+   "artistes": [
+    "generation-celine"
+   ],
+   "salle": "palais-nikaia",
+   "genres": [
+    "Variété française",
+    "Hommage"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/42991044-generation-celine-at-palais-nikaia",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-09-25-camille-lellouche-cannes",
+   "date": "2027-09-25",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "camille-lellouche"
+   ],
+   "salle": "palais-des-festivals-grand-auditorium",
+   "genres": [
+    "Pop"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43519230-camille-lellouche-at-grand-auditorium-palais-des-festivals",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-10-07-ninho-nice",
+   "date": "2027-10-07",
+   "heure": "20:00",
+   "titre": null,
+   "artistes": [
+    "ninho"
+   ],
+   "salle": "palais-nikaia",
+   "genres": [
+    "Rap"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43493323-ninho-at-palais-nikaia",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-10-16-bernard-lavilliers-nice",
+   "date": "2027-10-16",
+   "heure": null,
+   "titre": "Tournée 2027",
+   "artistes": [
+    "bernard-lavilliers"
+   ],
+   "salle": "palais-nikaia",
+   "genres": [
+    "Chanson française",
+    "Rock"
+   ],
+   "billetterie": "https://cotedazurfrance.fr/offres/bernard-lavilliers-nice-fr-6940492/",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-10-16-gilbert-montagne-le-cannet",
+   "date": "2027-10-16",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "gilbert-montagne"
+   ],
+   "salle": "la-palestre",
+   "genres": [
+    "Variété française"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43050898-gilbert-montagne-at-la-palestre",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-10-29-helene-segara-le-cannet",
+   "date": "2027-10-29",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "helene-segara"
+   ],
+   "salle": "la-palestre",
+   "genres": [
+    "Variété française"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43501304-helene-segara-at-la-palestre",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-11-05-jok-air-nice",
+   "date": "2027-11-05",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "jok-air"
+   ],
+   "salle": "palais-nikaia",
+   "genres": [
+    "Rap"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43429727-jokair-at-palais-nikaia",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-11-06-marine-le-cannet",
+   "date": "2027-11-06",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "marine"
+   ],
+   "salle": "la-palestre",
+   "genres": [
+    "Pop"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43547759-marine-at-la-palestre",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-11-06-jenifer-nice",
+   "date": "2027-11-06",
+   "heure": "20:00",
+   "titre": "DJ Tour",
+   "artistes": [
+    "jenifer"
+   ],
+   "salle": "palais-nikaia",
+   "genres": [
+    "Pop"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43280856-jenifer-at-palais-nikaia",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-11-10-patrick-fiori-toulon",
+   "date": "2027-11-10",
+   "heure": "20:00",
+   "titre": null,
+   "artistes": [
+    "patrick-fiori"
+   ],
+   "salle": "zenith-toulon",
+   "genres": [
+    "Variété française"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/42911315-patrick-fiori-at-zenith-toulon",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-11-12-patrick-fiori-nice",
+   "date": "2027-11-12",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "patrick-fiori"
+   ],
+   "salle": "palais-nikaia",
+   "genres": [
+    "Variété française"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/42912260-patrick-fiori-at-palais-nikaia",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-11-18-eddy-de-pretto-nice",
+   "date": "2027-11-18",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "eddy-de-pretto"
+   ],
+   "salle": "palais-nikaia",
+   "genres": [
+    "Chanson française",
+    "Pop"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43446703-eddy-de-pretto-at-palais-nikaia",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-11-26-claudio-capeo-toulon",
+   "date": "2027-11-26",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "claudio-capeo"
+   ],
+   "salle": "zenith-toulon",
+   "genres": [
+    "Chanson française",
+    "Variété française"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43430065-claudio-capeo-at-zenith-toulon",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-11-27-covertramp-nice",
+   "date": "2027-11-27",
+   "heure": "20:30",
+   "titre": null,
+   "artistes": [
+    "covertramp"
+   ],
+   "salle": "palais-nikaia",
+   "genres": [
+    "Rock",
+    "Hommage"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43358734-covertramp-at-palais-nikaia",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-12-02-grand-corps-malade-toulon",
+   "date": "2027-12-02",
+   "heure": "20:00",
+   "titre": null,
+   "artistes": [
+    "grand-corps-malade"
+   ],
+   "salle": "zenith-toulon",
+   "genres": [
+    "Chanson française",
+    "Slam"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/42931886-grand-corps-malade-at-zenith-toulon",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2028-01-07-generation-celine-le-cannet",
+   "date": "2028-01-07",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "generation-celine"
+   ],
+   "salle": "la-palestre",
+   "genres": [
+    "Variété française",
+    "Hommage"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/42537311-generation-celine-at-la-palestre",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2028-01-30-nathalie-lermitte-le-cannet",
+   "date": "2028-01-30",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "nathalie-lermitte"
+   ],
+   "salle": "la-palestre",
+   "genres": [
+    "Variété française"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43171607-nathalie-lermitte-at-la-palestre",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2028-02-13-roberto-alagna-toulon",
+   "date": "2028-02-13",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "roberto-alagna"
+   ],
+   "salle": "zenith-toulon",
+   "genres": [
+    "Classique",
+    "Lyrique"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43527620-roberto-alagna-at-zenith-toulon",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2028-02-20-era-nice",
+   "date": "2028-02-20",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "era"
+   ],
+   "salle": "palais-nikaia",
+   "genres": [
+    "Pop"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43252470-era-at-palais-nikaia",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2028-03-04-goldmen-nice",
+   "date": "2028-03-04",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "goldmen"
+   ],
+   "salle": "palais-nikaia",
+   "genres": [
+    "Hommage",
+    "Variété française"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43073907-goldmen-at-palais-nikaia",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2028-03-10-vianney-nice",
+   "date": "2028-03-10",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "vianney"
+   ],
+   "salle": "palais-nikaia",
+   "genres": [
+    "Chanson française",
+    "Pop"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43237845-vianney-at-palais-nikaia",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2028-03-11-vianney-toulon",
+   "date": "2028-03-11",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "vianney"
+   ],
+   "salle": "zenith-toulon",
+   "genres": [
+    "Chanson française",
+    "Pop"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43238115-vianney-at-zenith-toulon",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2028-03-25-gospel-pour-100-voix-toulon",
+   "date": "2028-03-25",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "gospel-pour-100-voix"
+   ],
+   "salle": "zenith-toulon",
+   "genres": [
+    "Gospel"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43544496-gospel-pour-100-voix-at-zenith-toulon",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2028-11-18-goldmen-toulon",
+   "date": "2028-11-18",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "goldmen"
+   ],
+   "salle": "zenith-toulon",
+   "genres": [
+    "Hommage",
+    "Variété française"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43090121-goldmen-at-zenith-toulon",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2028-12-01-the-world-of-queen-toulon",
+   "date": "2028-12-01",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "the-world-of-queen"
+   ],
+   "salle": "zenith-toulon",
+   "genres": [
+    "Rock",
+    "Hommage"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/42792168-world-of-queen-at-zenith-toulon",
+   "ajoute_le": "2026-12-06"
+  }
+ ],
+ "artistes": {
+  "bernard-lavilliers": {
+   "nom": "Bernard Lavilliers",
+   "genres": [
+    "Chanson française",
+    "Rock"
+   ],
+   "bio": "Chanteur bourlingueur, entre rock, reggae et musiques latines."
+  },
+  "bertrand-belin": {
+   "nom": "Bertrand Belin",
+   "genres": [
+    "Chanson française",
+    "Rock"
+   ],
+   "bio": "Chanteur et guitariste à l'écriture minimaliste."
+  },
+  "beth-hart": {
+   "nom": "Beth Hart",
+   "genres": [
+    "Blues",
+    "Rock"
+   ],
+   "bio": "Chanteuse américaine de blues-rock à la voix brute."
+  },
+  "brodinski": {
+   "nom": "Brodinski",
+   "genres": [
+    "Électro"
+   ],
+   "bio": "DJ et producteur français, entre techno et rap."
+  },
+  "brooklyn-funk-essentials": {
+   "nom": "Brooklyn Funk Essentials",
+   "genres": [
+    "Funk",
+    "Soul"
+   ],
+   "bio": "Collectif new-yorkais mêlant funk, jazz et soul."
+  },
+  "camille-lellouche": {
+   "nom": "Camille Lellouche",
+   "genres": [
+    "Pop"
+   ],
+   "bio": "Chanteuse et humoriste."
+  },
+  "carmen-concert": {
+   "nom": "Carmen (concert)",
+   "genres": [
+    "Classique",
+    "Lyrique"
+   ],
+   "bio": "Extraits de l'opéra de Bizet en concert."
+  },
+  "celtic-legends": {
+   "nom": "Celtic Legends",
+   "genres": [
+    "Musiques du monde"
+   ],
+   "bio": "Spectacle de musique et danse irlandaises."
+  },
+  "chimene-badi": {
+   "nom": "Chimène Badi",
+   "genres": [
+    "Variété française"
+   ],
+   "bio": "Chanteuse à voix de la variété française."
+  },
+  "christine-plays-viola": {
+   "nom": "Christine Plays Viola",
+   "genres": [
+    "Rock"
+   ],
+   "bio": "Groupe italien de dark wave / post-punk."
+  },
+  "christophe-mae": {
+   "nom": "Christophe Maé",
+   "genres": [
+    "Pop",
+    "Variété française"
+   ],
+   "bio": "Chanteur pop-folk français, révélé au milieu des années 2000."
+  },
+  "christophe-willem": {
+   "nom": "Christophe Willem",
+   "genres": [
+    "Pop"
+   ],
+   "bio": "Chanteur pop révélé par la Nouvelle Star."
+  },
+  "claudio-capeo": {
+   "nom": "Claudio Capéo",
+   "genres": [
+    "Chanson française",
+    "Variété française"
+   ],
+   "bio": "Chanteur-accordéoniste alsacien."
+  },
+  "cock-robin": {
+   "nom": "Cock Robin",
+   "genres": [
+    "Pop",
+    "Rock"
+   ],
+   "bio": "Groupe pop-rock américain des années 80, auteur de « The Promise You Made »."
+  },
+  "couperin-concert-baroque": {
+   "nom": "Couperin (concert baroque)",
+   "genres": [
+    "Classique"
+   ],
+   "bio": null
+  },
+  "covertramp": {
+   "nom": "Covertramp",
+   "genres": [
+    "Rock",
+    "Hommage"
+   ],
+   "bio": "Spectacle hommage à Supertramp."
+  },
+  "cur-de-pirate": {
+   "nom": "Cœur de pirate",
+   "genres": [
+    "Pop"
+   ],
+   "bio": "Autrice-compositrice québécoise, pop au piano."
+  },
+  "dire-straits-experience": {
+   "nom": "Dire Straits Experience",
+   "genres": [
+    "Rock",
+    "Hommage"
+   ],
+   "bio": "Hommage à Dire Straits par d'anciens musiciens du groupe."
+  },
+  "dominique-a": {
+   "nom": "Dominique A",
+   "genres": [
+    "Chanson française",
+    "Rock"
+   ],
+   "bio": "Pionnier de la nouvelle chanson française depuis les années 90."
+  },
+  "eddy-de-pretto": {
+   "nom": "Eddy de Pretto",
+   "genres": [
+    "Chanson française",
+    "Pop"
+   ],
+   "bio": "Chanteur à textes, entre rap et chanson."
+  },
+  "eihwar": {
+   "nom": "Eihwar",
+   "genres": [
+    "Metal"
+   ],
+   "bio": "Duo français de « viking war trance »."
+  },
+  "electric-pyramid": {
+   "nom": "Electric Pyramid",
+   "genres": [
+    "Rock"
+   ],
+   "bio": "Groupe de rock britannique."
+  },
+  "electro-symphony": {
+   "nom": "Electro Symphony",
+   "genres": [
+    "Électro",
+    "Classique"
+   ],
+   "bio": "Orchestre symphonique qui joue les tubes de la dance."
+  },
+  "ennio-morricone-nino-rota": {
+   "nom": "Ennio Morricone & Nino Rota",
+   "genres": [
+    "Musique de film",
+    "Classique"
+   ],
+   "bio": "Concert symphonique autour des deux compositeurs italiens."
+  },
+  "ensemble-musicame": {
+   "nom": "Ensemble Musicâme",
+   "genres": [
+    "Classique"
+   ],
+   "bio": null
+  },
+  "era": {
+   "nom": "Era",
+   "genres": [
+    "Pop"
+   ],
+   "bio": "Projet d'Eric Lévi mêlant chant pseudo-latin et rock, auteur d'« Ameno »."
+  },
+  "etienne-daho": {
+   "nom": "Étienne Daho",
+   "genres": [
+    "Pop"
+   ],
+   "bio": "Figure de la pop française depuis les années 80."
+  },
+  "eva": {
+   "nom": "Eva",
+   "genres": [
+    "Pop"
+   ],
+   "bio": "Chanteuse pop française."
+  },
+  "fakear": {
+   "nom": "Fakear",
+   "genres": [
+    "Électro"
+   ],
+   "bio": "Producteur français d'électro mélodique aux influences world."
+  },
+  "fatoumata-diawara": {
+   "nom": "Fatoumata Diawara",
+   "genres": [
+    "Musiques du monde"
+   ],
+   "bio": "Chanteuse et guitariste malienne."
+  },
+  "festival-couleurs-urbaines": {
+   "nom": "Festival Couleurs Urbaines",
+   "genres": [
+    "Rap",
+    "Musiques urbaines"
+   ],
+   "bio": "Festival de musiques urbaines à La Seyne-sur-Mer."
+  },
+  "florent-pagny": {
+   "nom": "Florent Pagny",
+   "genres": [
+    "Variété française"
+   ],
+   "bio": "Chanteur à la voix puissante, figure de la variété depuis la fin des années 80."
+  },
+  "garou": {
+   "nom": "Garou",
+   "genres": [
+    "Variété française"
+   ],
+   "bio": "Chanteur québécois, révélé par Notre-Dame de Paris."
+  },
+  "generation-celine": {
+   "nom": "Génération Céline",
+   "genres": [
+    "Variété française",
+    "Hommage"
+   ],
+   "bio": "Spectacle hommage à Céline Dion."
+  },
+  "gilbert-montagne": {
+   "nom": "Gilbert Montagné",
+   "genres": [
+    "Variété française"
+   ],
+   "bio": "Chanteur et pianiste, auteur de « On va s'aimer »."
+  },
+  "gims": {
+   "nom": "GIMS",
+   "genres": [
+    "Rap",
+    "Pop"
+   ],
+   "bio": "Rappeur et chanteur, ex-Sexion d'Assaut, recordman des stades."
+  },
+  "goldmen": {
+   "nom": "Goldmen",
+   "genres": [
+    "Hommage",
+    "Variété française"
+   ],
+   "bio": "Spectacle hommage à Jean-Jacques Goldman."
+  },
+  "gospel-pour-100-voix": {
+   "nom": "Gospel pour 100 voix",
+   "genres": [
+    "Gospel"
+   ],
+   "bio": "Grand chœur gospel."
+  },
+  "grand-corps-malade": {
+   "nom": "Grand Corps Malade",
+   "genres": [
+    "Chanson française",
+    "Slam"
+   ],
+   "bio": "Slameur et chanteur."
+  },
+  "guillaume-perret": {
+   "nom": "Guillaume Perret",
+   "genres": [
+    "Jazz"
+   ],
+   "bio": "Saxophoniste français qui électrifie le jazz."
+  },
+  "helene-segara": {
+   "nom": "Hélène Ségara",
+   "genres": [
+    "Variété française"
+   ],
+   "bio": "Chanteuse révélée par Notre-Dame de Paris."
+  },
+  "jean-baptiste-guegan": {
+   "nom": "Jean-Baptiste Guégan",
+   "genres": [
+    "Variété française",
+    "Hommage"
+   ],
+   "bio": "Chanteur à la voix proche de Johnny Hallyday."
+  },
+  "jeane-manson": {
+   "nom": "Jeane Manson",
+   "genres": [
+    "Variété française"
+   ],
+   "bio": "Chanteuse américano-française, auteur d'« Avant de nous dire adieu »."
+  },
+  "jeanjass": {
+   "nom": "Jeanjass",
+   "genres": [
+    "Rap"
+   ],
+   "bio": "Rappeur et producteur belge."
+  },
+  "jenifer": {
+   "nom": "Jenifer",
+   "genres": [
+    "Pop"
+   ],
+   "bio": "Chanteuse pop révélée par la Star Academy en 2002."
+  },
+  "jessy-matador": {
+   "nom": "Jessy Matador",
+   "genres": [
+    "Pop"
+   ],
+   "bio": "Chanteur de musique festive, auteur de « Allez Ola Olé »."
+  },
+  "jimmy-sax": {
+   "nom": "Jimmy Sax",
+   "genres": [
+    "Électro",
+    "Jazz"
+   ],
+   "bio": "Saxophoniste entre house et jazz."
+  },
+  "john-williams-hans-zimmer-en-concert": {
+   "nom": "John Williams & Hans Zimmer en concert",
+   "genres": [
+    "Musique de film",
+    "Classique"
+   ],
+   "bio": "Concert symphonique de musiques de films."
+  },
+  "jok-air": {
+   "nom": "Jok'Air",
+   "genres": [
+    "Rap"
+   ],
+   "bio": "Rappeur parisien, ex-MZ."
+  },
+  "julien-clerc": {
+   "nom": "Julien Clerc",
+   "genres": [
+    "Chanson française"
+   ],
+   "bio": "Chanteur majeur de la chanson française depuis 1968."
+  },
+  "juste-shani": {
+   "nom": "Juste Shani",
+   "genres": [
+    "Pop",
+    "R&B"
+   ],
+   "bio": null
+  },
+  "k-maro": {
+   "nom": "K-Maro",
+   "genres": [
+    "R&B",
+    "Pop"
+   ],
+   "bio": "Chanteur québécois, auteur de « Femme Like U »."
+  },
+  "keen-v": {
+   "nom": "Keen'V",
+   "genres": [
+    "Pop",
+    "Variété française"
+   ],
+   "bio": "Chanteur de pop festive, il fête ses 20 ans de carrière."
+  },
+  "kemmler": {
+   "nom": "Kemmler",
+   "genres": [
+    "Rap"
+   ],
+   "bio": "Rappeur marseillais."
+  },
+  "keziah-jones": {
+   "nom": "Keziah Jones",
+   "genres": [
+    "Soul",
+    "Funk"
+   ],
+   "bio": "Guitariste nigérian inventeur du « blufunk »."
+  },
+  "kool-the-gang": {
+   "nom": "Kool & the Gang",
+   "genres": [
+    "Funk",
+    "Soul"
+   ],
+   "bio": "Groupe funk américain, auteur de « Celebration »."
+  },
+  "le-chur-du-sud": {
+   "nom": "Le Chœur du Sud",
+   "genres": [
+    "Variété française"
+   ],
+   "bio": "Chœur de variété du Sud de la France."
+  },
+  "lesram": {
+   "nom": "Lesram",
+   "genres": [
+    "Rap"
+   ],
+   "bio": "Rappeur français."
+  },
+  "louis-winsberg": {
+   "nom": "Louis Winsberg",
+   "genres": [
+    "Jazz"
+   ],
+   "bio": "Guitariste de jazz français, entre jazz, flamenco et musiques du monde."
+  },
+  "lucenzo": {
+   "nom": "Lucenzo",
+   "genres": [
+    "Pop"
+   ],
+   "bio": "Chanteur franco-portugais, auteur de « Danza Kuduro »."
+  },
+  "luz-casal": {
+   "nom": "Luz Casal",
+   "genres": [
+    "Pop",
+    "Musiques du monde"
+   ],
+   "bio": "Chanteuse espagnole, voix de « Piensa en mí »."
+  },
+  "magma": {
+   "nom": "Magma",
+   "genres": [
+    "Rock"
+   ],
+   "bio": "Groupe culte de rock progressif fondé par Christian Vander."
+  },
+  "manu-lanvin": {
+   "nom": "Manu Lanvin",
+   "genres": [
+    "Blues",
+    "Rock"
+   ],
+   "bio": "Guitariste et chanteur de blues-rock français."
+  },
+  "marc-lavoine": {
+   "nom": "Marc Lavoine",
+   "genres": [
+    "Chanson française",
+    "Pop"
+   ],
+   "bio": "Chanteur et acteur, auteur des « Yeux revolver »."
+  },
+  "marine": {
+   "nom": "Marine",
+   "genres": [
+    "Pop"
+   ],
+   "bio": "Chanteuse pop française révélée par la Star Academy."
+  },
+  "mc-solaar": {
+   "nom": "MC Solaar",
+   "genres": [
+    "Rap"
+   ],
+   "bio": "Pionnier du rap français, auteur de « Caroline »."
+  },
+  "michel-fugain": {
+   "nom": "Michel Fugain",
+   "genres": [
+    "Chanson française"
+   ],
+   "bio": "Chanteur populaire, auteur d'« Une belle histoire »."
+  },
+  "minino-garay": {
+   "nom": "Minino Garay",
+   "genres": [
+    "Jazz",
+    "Musiques du monde"
+   ],
+   "bio": "Percussionniste argentin installé en France."
+  },
+  "mother-s-cake": {
+   "nom": "Mother's Cake",
+   "genres": [
+    "Rock"
+   ],
+   "bio": "Trio autrichien de rock progressif et psyché."
+  },
+  "mungo-s-hi-fi": {
+   "nom": "Mungo's Hi Fi",
+   "genres": [
+    "Reggae"
+   ],
+   "bio": "Sound system écossais de reggae et dub."
+  },
+  "murray-head": {
+   "nom": "Murray Head",
+   "genres": [
+    "Pop",
+    "Rock"
+   ],
+   "bio": "Chanteur britannique, auteur de « Say It Ain't So, Joe »."
+  },
+  "nathalie-lermitte": {
+   "nom": "Nathalie Lermitte",
+   "genres": [
+    "Variété française"
+   ],
+   "bio": "Chanteuse de comédies musicales."
+  },
+  "nicole-slack-jones": {
+   "nom": "Nicole Slack Jones",
+   "genres": [
+    "Gospel",
+    "Soul"
+   ],
+   "bio": "Chanteuse de gospel et soul américaine."
+  },
+  "ninho": {
+   "nom": "Ninho",
+   "genres": [
+    "Rap"
+   ],
+   "bio": "Rappeur parmi les plus certifiés de l'histoire du rap français."
+  },
+  "oldelaf": {
+   "nom": "Oldelaf",
+   "genres": [
+    "Chanson française"
+   ],
+   "bio": "Chanteur à textes humoristiques, auteur de « La tristitude »."
+  },
+  "one-night-of-queen": {
+   "nom": "One Night of Queen",
+   "genres": [
+    "Rock",
+    "Hommage"
+   ],
+   "bio": "Spectacle hommage à Queen."
+  },
+  "orange-blossom": {
+   "nom": "Orange Blossom",
+   "genres": [
+    "Musiques du monde",
+    "Électro"
+   ],
+   "bio": "Groupe nantais mêlant électro et musiques orientales."
+  },
+  "orchestre-national-de-cannes": {
+   "nom": "Orchestre national de Cannes",
+   "genres": [
+    "Classique"
+   ],
+   "bio": "Orchestre de Cannes, saison et cycle Beethoven 2026/2027."
+  },
+  "patrick-fiori": {
+   "nom": "Patrick Fiori",
+   "genres": [
+    "Variété française"
+   ],
+   "bio": "Chanteur de variété marseillais."
+  },
+  "pauline-croze": {
+   "nom": "Pauline Croze",
+   "genres": [
+    "Chanson française",
+    "Pop"
+   ],
+   "bio": "Chanteuse française à la voix feutrée, entre pop et bossa."
+  },
+  "pierre-marcus": {
+   "nom": "Pierre Marcus",
+   "genres": [
+    "Jazz"
+   ],
+   "bio": null
+  },
+  "plk": {
+   "nom": "PLK",
+   "genres": [
+    "Rap"
+   ],
+   "bio": "Rappeur parisien, l'une des plumes les plus streamées du rap français."
+  },
+  "pony-pony-run-run": {
+   "nom": "Pony Pony Run Run",
+   "genres": [
+    "Pop",
+    "Électro"
+   ],
+   "bio": "Groupe nantais d'électro-pop, connu pour « Hey You »."
+  },
+  "putain-de-renaud": {
+   "nom": "Putain de Renaud",
+   "genres": [
+    "Hommage",
+    "Chanson française"
+   ],
+   "bio": "Spectacle hommage à Renaud."
+  },
+  "rabih-abou-khalil": {
+   "nom": "Rabih Abou-Khalil",
+   "genres": [
+    "Jazz",
+    "Musiques du monde"
+   ],
+   "bio": "Joueur d'oud libanais, entre jazz et musique arabe."
+  },
+  "raphael": {
+   "nom": "Raphaël",
+   "genres": [
+    "Chanson française",
+    "Rock"
+   ],
+   "bio": "Chanteur français, auteur de « Caravane »."
+  },
+  "rfm-party-80": {
+   "nom": "RFM Party 80",
+   "genres": [
+    "Variété française",
+    "Pop"
+   ],
+   "bio": "Tournée des chanteurs des années 80."
+  },
+  "roberto-alagna": {
+   "nom": "Roberto Alagna",
+   "genres": [
+    "Classique",
+    "Lyrique"
+   ],
+   "bio": "Ténor franco-italien."
+  },
+  "rodrigue": {
+   "nom": "Rodrigue",
+   "genres": [
+    "Chanson française"
+   ],
+   "bio": null
+  },
+  "shai-maestro": {
+   "nom": "Shai Maestro",
+   "genres": [
+    "Jazz"
+   ],
+   "bio": "Pianiste de jazz israélien."
+  },
+  "shy-m": {
+   "nom": "Shy'm",
+   "genres": [
+    "Pop"
+   ],
+   "bio": "Chanteuse pop française."
+  },
+  "simon-chivallon": {
+   "nom": "Simon Chivallon",
+   "genres": [
+    "Jazz"
+   ],
+   "bio": null
+  },
+  "so-floyd": {
+   "nom": "So Floyd",
+   "genres": [
+    "Rock",
+    "Hommage"
+   ],
+   "bio": "Spectacle hommage à Pink Floyd."
+  },
+  "star-academy": {
+   "nom": "Star Academy",
+   "genres": [
+    "Pop"
+   ],
+   "bio": "Tournée des élèves de l'émission."
+  },
+  "stephane-belmondo": {
+   "nom": "Stéphane Belmondo",
+   "genres": [
+    "Jazz"
+   ],
+   "bio": "Trompettiste de jazz français."
+  },
+  "suzane": {
+   "nom": "Suzane",
+   "genres": [
+    "Électro",
+    "Chanson française"
+   ],
+   "bio": "Chanteuse d'électro-chanson engagée."
+  },
+  "tayc": {
+   "nom": "Tayc",
+   "genres": [
+    "R&B"
+   ],
+   "bio": "Chanteur de R&B français, auteur de « N'y pense plus »."
+  },
+  "tete": {
+   "nom": "Tété",
+   "genres": [
+    "Chanson française",
+    "Folk"
+   ],
+   "bio": "Chanteur-guitariste folk français."
+  },
+  "the-australian-pink-floyd-show": {
+   "nom": "The Australian Pink Floyd Show",
+   "genres": [
+    "Rock",
+    "Hommage"
+   ],
+   "bio": "Spectacle hommage à Pink Floyd, joué dans le monde entier."
+  },
+  "the-locos": {
+   "nom": "The Locos",
+   "genres": [
+    "Rock",
+    "Ska"
+   ],
+   "bio": "Groupe espagnol de ska-punk."
+  },
+  "the-music-of-hans-zimmer-the-others": {
+   "nom": "The Music of Hans Zimmer – The Others",
+   "genres": [
+    "Musique de film",
+    "Classique"
+   ],
+   "bio": "Concert symphonique autour des musiques de Hans Zimmer."
+  },
+  "the-world-of-queen": {
+   "nom": "The World of Queen",
+   "genres": [
+    "Rock",
+    "Hommage"
+   ],
+   "bio": "Spectacle hommage à Queen."
+  },
+  "trois-cafes-gourmands": {
+   "nom": "Trois Cafés Gourmands",
+   "genres": [
+    "Chanson française",
+    "Pop"
+   ],
+   "bio": "Trio corrézien, auteur de « À nos souvenirs »."
+  },
+  "typhee": {
+   "nom": "Typhée",
+   "genres": [
+    "Électro",
+    "Pop"
+   ],
+   "bio": null
+  },
+  "u2-experience": {
+   "nom": "U2 Experience",
+   "genres": [
+    "Rock",
+    "Hommage"
+   ],
+   "bio": "Spectacle hommage à U2."
+  },
+  "ub40": {
+   "nom": "UB40",
+   "genres": [
+    "Reggae"
+   ],
+   "bio": "Groupe de reggae britannique, auteur de « Red Red Wine »."
+  },
+  "venin-carmin": {
+   "nom": "Venin Carmin",
+   "genres": [
+    "Rock"
+   ],
+   "bio": null
+  },
+  "veronic-dicaire": {
+   "nom": "Veronic DiCaire",
+   "genres": [
+    "Variété française"
+   ],
+   "bio": "Chanteuse et imitatrice québécoise, spectacle de voix."
+  },
+  "veronique-sanson": {
+   "nom": "Véronique Sanson",
+   "genres": [
+    "Chanson française"
+   ],
+   "bio": "Autrice-compositrice-interprète majeure de la chanson française depuis les années 70."
+  },
+  "vianney": {
+   "nom": "Vianney",
+   "genres": [
+    "Chanson française",
+    "Pop"
+   ],
+   "bio": "Auteur-compositeur pop-folk français."
+  },
+  "violons-de-prague": {
+   "nom": "Violons de Prague",
+   "genres": [
+    "Classique"
+   ],
+   "bio": "Ensemble à cordes tchèque, programme baroque et classique."
+  },
+  "weepers-circus": {
+   "nom": "Weepers Circus",
+   "genres": [
+    "Chanson française",
+    "Rock"
+   ],
+   "bio": "Groupe alsacien de chanson-rock."
+  },
+  "yarol-poupaud": {
+   "nom": "Yarol Poupaud",
+   "genres": [
+    "Rock"
+   ],
+   "bio": "Guitariste rock, longtemps aux côtés de Johnny Hallyday."
+  },
+  "youssoupha": {
+   "nom": "Youssoupha",
+   "genres": [
+    "Rap"
+   ],
+   "bio": "Rappeur franco-congolais."
+  },
+  "zaho": {
+   "nom": "Zaho",
+   "genres": [
+    "R&B",
+    "Pop"
+   ],
+   "bio": "Chanteuse R&B franco-algérienne."
+  },
+  "zazie": {
+   "nom": "Zazie",
+   "genres": [
+    "Pop",
+    "Chanson française"
+   ],
+   "bio": "Autrice-compositrice pop, auteur de « Zen »."
+  },
+  "zelie": {
+   "nom": "Zélie",
+   "genres": [
+    "Pop"
+   ],
+   "bio": null
+  }
+ },
+ "salles": {
+  "allianz-riviera": {
+   "nom": "Allianz Riviera",
+   "ville": "Nice",
+   "dept": "06",
+   "site": null
+  },
+  "altherax-music": {
+   "nom": "Altherax Music",
+   "ville": "Nice",
+   "dept": "06",
+   "site": null
+  },
+  "c-picaud": {
+   "nom": "C'picaud",
+   "ville": "Cannes",
+   "dept": "06",
+   "site": null
+  },
+  "casino-joa": {
+   "nom": "Casino JOA",
+   "ville": "La Seyne-sur-Mer",
+   "dept": "83",
+   "site": null
+  },
+  "centre-culturel-tisot": {
+   "nom": "Centre culturel Tisot",
+   "ville": "La Seyne-sur-Mer",
+   "dept": "83",
+   "site": null
+  },
+  "chateauvallon-scene-nationale": {
+   "nom": "Châteauvallon – Scène nationale",
+   "ville": "Ollioules",
+   "dept": "83",
+   "site": null
+  },
+  "eglise-de-saint-aygulf": {
+   "nom": "Église de Saint-Aygulf",
+   "ville": "Fréjus",
+   "dept": "83",
+   "site": null
+  },
+  "eglise-notre-dame-de-bon-voyage": {
+   "nom": "Église Notre-Dame-de-Bon-Voyage",
+   "ville": "Cannes",
+   "dept": "06",
+   "site": null
+  },
+  "eglise-notre-dame-de-la-nativite": {
+   "nom": "Église Notre-Dame de la Nativité",
+   "ville": "La Garde",
+   "dept": "83",
+   "site": null
+  },
+  "eglise-saint-francois-de-paule": {
+   "nom": "Église Saint-François-de-Paule",
+   "ville": "Nice",
+   "dept": "06",
+   "site": null
+  },
+  "eglise-saint-louis": {
+   "nom": "Église Saint-Louis",
+   "ville": "Toulon",
+   "dept": "83",
+   "site": null
+  },
+  "eglise-sainte-anne": {
+   "nom": "Église Sainte-Anne",
+   "ville": "Six-Fours-les-Plages",
+   "dept": "83",
+   "site": null
+  },
+  "espace-leonard-de-vinci": {
+   "nom": "Espace Léonard de Vinci",
+   "ville": "Mandelieu-la-Napoule",
+   "dept": "06",
+   "site": null
+  },
+  "frigo-16": {
+   "nom": "Frigo 16",
+   "ville": "Nice",
+   "dept": "06",
+   "site": null
+  },
+  "holy-trinity-church": {
+   "nom": "Holy Trinity Church",
+   "ville": "Nice",
+   "dept": "06",
+   "site": null
+  },
+  "holy-trinity-church-cannes": {
+   "nom": "Holy Trinity Church Cannes",
+   "ville": "Cannes",
+   "dept": "06",
+   "site": null
+  },
+  "la-palestre": {
+   "nom": "La Palestre",
+   "ville": "Le Cannet",
+   "dept": "06",
+   "site": null
+  },
+  "le-dix-huit": {
+   "nom": "Le Dix-Huit",
+   "ville": "Nice",
+   "dept": "06",
+   "site": null
+  },
+  "le-forum-salle-gounod": {
+   "nom": "Le Forum – Salle Gounod",
+   "ville": "Fréjus",
+   "dept": "83",
+   "site": null
+  },
+  "le-live": {
+   "nom": "Le Live",
+   "ville": "Toulon",
+   "dept": "83",
+   "site": null
+  },
+  "palais-des-congres-neptune": {
+   "nom": "Palais des Congrès Neptune",
+   "ville": "Toulon",
+   "dept": "83",
+   "site": null
+  },
+  "palais-des-festivals-grand-auditorium": {
+   "nom": "Palais des Festivals – Grand Auditorium",
+   "ville": "Cannes",
+   "dept": "06",
+   "site": "https://www.cannesticket.com"
+  },
+  "palais-des-festivals-theatre-debussy": {
+   "nom": "Palais des Festivals – Théâtre Debussy",
+   "ville": "Cannes",
+   "dept": "06",
+   "site": "https://www.cannesticket.com"
+  },
+  "palais-nikaia": {
+   "nom": "Palais Nikaïa",
+   "ville": "Nice",
+   "dept": "06",
+   "site": "https://www.nikaia.fr"
+  },
+  "parc-de-la-navale": {
+   "nom": "Parc de la Navale",
+   "ville": "La Seyne-sur-Mer",
+   "dept": "83",
+   "site": null
+  },
+  "parvis-du-zenith": {
+   "nom": "Parvis du Zénith",
+   "ville": "Toulon",
+   "dept": "83",
+   "site": "https://zenith-toulon.com"
+  },
+  "salle-des-arts-d-azur": {
+   "nom": "Salle des Arts d'Azur",
+   "ville": "Le Broc",
+   "dept": "06",
+   "site": null
+  },
+  "stockfish": {
+   "nom": "Stockfish",
+   "ville": "Nice",
+   "dept": "06",
+   "site": null
+  },
+  "theatre-croisette": {
+   "nom": "Théâtre Croisette",
+   "ville": "Cannes",
+   "dept": "06",
+   "site": null
+  },
+  "theatre-de-grasse": {
+   "nom": "Théâtre de Grasse",
+   "ville": "Grasse",
+   "dept": "06",
+   "site": null
+  },
+  "theatre-de-verdure": {
+   "nom": "Théâtre de Verdure",
+   "ville": "Nice",
+   "dept": "06",
+   "site": null
+  },
+  "theatre-francis-gag": {
+   "nom": "Théâtre Francis Gag",
+   "ville": "Nice",
+   "dept": "06",
+   "site": null
+  },
+  "theatre-galli": {
+   "nom": "Théâtre Galli",
+   "ville": "Sanary-sur-Mer",
+   "dept": "83",
+   "site": "https://www.theatregalli.com"
+  },
+  "theatre-jules-verne": {
+   "nom": "Théâtre Jules Verne",
+   "ville": "Bandol",
+   "dept": "83",
+   "site": null
+  },
+  "theatre-l-escale": {
+   "nom": "Théâtre L'Escale",
+   "ville": "La Garde",
+   "dept": "83",
+   "site": null
+  },
+  "theatre-lino-ventura": {
+   "nom": "Théâtre Lino Ventura",
+   "ville": "Nice",
+   "dept": "06",
+   "site": "https://www.nicemusiclive.fr"
+  },
+  "zenith-toulon": {
+   "nom": "Zénith Toulon",
+   "ville": "Toulon",
+   "dept": "83",
+   "site": "https://zenith-toulon.com"
+  }
+ }
+}
