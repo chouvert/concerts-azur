@@ -1004,6 +1004,21 @@
    "ajoute_le": "2026-12-06"
   },
   {
+   "id": "2027-06-23-queens-of-the-stone-age-nimes",
+   "date": "2027-06-23",
+   "heure": null,
+   "titre": "Festival de Nîmes",
+   "artistes": [
+    "queens-of-the-stone-age"
+   ],
+   "salle": "arenes-de-nimes",
+   "genres": [
+    "Rock"
+   ],
+   "billetterie": "https://www.festivaldenimes.com",
+   "ajoute_le": "2026-12-06"
+  },
+  {
    "id": "2027-06-25-dj-snake-chambord",
    "date": "2027-06-25",
    "heure": null,
@@ -1061,6 +1076,21 @@
     "Classique"
    ],
    "billetterie": "https://www.songkick.com/concerts/43194430-orchestre-national-de-cannes-at-theatre-claude-debussy-palais-des-festivals",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-06-29-placebo-nimes",
+   "date": "2027-06-29",
+   "heure": null,
+   "titre": "Festival de Nîmes",
+   "artistes": [
+    "placebo"
+   ],
+   "salle": "arenes-de-nimes",
+   "genres": [
+    "Rock"
+   ],
+   "billetterie": "https://www.festivaldenimes.com",
    "ajoute_le": "2026-12-06"
   },
   {
@@ -1239,6 +1269,23 @@
    "ajoute_le": "2026-12-06"
   },
   {
+   "id": "2027-07-11-tokio-hotel-nimes",
+   "date": "2027-07-11",
+   "heure": null,
+   "titre": "Festival de Nîmes",
+   "artistes": [
+    "tokio-hotel",
+    "kyo"
+   ],
+   "salle": "arenes-de-nimes",
+   "genres": [
+    "Rock",
+    "Pop"
+   ],
+   "billetterie": "https://www.festivaldenimes.com",
+   "ajoute_le": "2026-12-06"
+  },
+  {
    "id": "2027-07-15-muse-carhaix",
    "date": "2027-07-15",
    "heure": null,
@@ -1253,6 +1300,23 @@
     "Folk"
    ],
    "billetterie": "https://www.vieillescharrues.asso.fr",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-07-15-scorpions-nimes",
+   "date": "2027-07-15",
+   "heure": null,
+   "titre": "Festival de Nîmes",
+   "artistes": [
+    "scorpions",
+    "the-last-internationale"
+   ],
+   "salle": "arenes-de-nimes",
+   "genres": [
+    "Rock",
+    "Metal"
+   ],
+   "billetterie": "https://www.festivaldenimes.com",
    "ajoute_le": "2026-12-06"
   },
   {
@@ -1287,6 +1351,23 @@
     "Électro"
    ],
    "billetterie": "https://www.vieillescharrues.asso.fr",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-07-17-toto-nimes",
+   "date": "2027-07-17",
+   "heure": null,
+   "titre": "Festival de Nîmes",
+   "artistes": [
+    "toto",
+    "christopher-cross"
+   ],
+   "salle": "arenes-de-nimes",
+   "genres": [
+    "Rock",
+    "Pop"
+   ],
+   "billetterie": "https://www.festivaldenimes.com",
    "ajoute_le": "2026-12-06"
   },
   {
@@ -2452,6 +2533,59 @@
     "Électro"
    ],
    "bio": "DJ et producteur français masqué, auteur d'« Aulos »."
+  },
+  "queens-of-the-stone-age": {
+   "nom": "Queens of the Stone Age",
+   "genres": [
+    "Rock"
+   ],
+   "bio": "Groupe de stoner rock californien mené par Josh Homme."
+  },
+  "tokio-hotel": {
+   "nom": "Tokio Hotel",
+   "genres": [
+    "Rock",
+    "Pop"
+   ],
+   "bio": "Groupe pop-rock allemand des frères Kaulitz."
+  },
+  "kyo": {
+   "nom": "Kyo",
+   "genres": [
+    "Rock",
+    "Pop"
+   ],
+   "bio": "Groupe pop-rock français, auteur du « Chemin »."
+  },
+  "scorpions": {
+   "nom": "Scorpions",
+   "genres": [
+    "Rock",
+    "Metal"
+   ],
+   "bio": "Groupe de hard rock allemand, auteur de « Wind of Change »."
+  },
+  "the-last-internationale": {
+   "nom": "The Last Internationale",
+   "genres": [
+    "Rock"
+   ],
+   "bio": "Duo rock new-yorkais."
+  },
+  "toto": {
+   "nom": "Toto",
+   "genres": [
+    "Rock"
+   ],
+   "bio": "Groupe de rock américain, auteur d'« Africa » et « Rosanna »."
+  },
+  "christopher-cross": {
+   "nom": "Christopher Cross",
+   "genres": [
+    "Pop",
+    "Rock"
+   ],
+   "bio": "Chanteur soft rock américain, auteur de « Sailing »."
   }
  },
  "salles": {
@@ -2652,6 +2786,12 @@
    "ville": "Gignac",
    "dept": "46",
    "site": "https://www.ecaussysteme.com"
+  },
+  "arenes-de-nimes": {
+   "nom": "Arènes de Nîmes",
+   "ville": "Nîmes",
+   "dept": "30",
+   "site": "https://www.festivaldenimes.com"
   }
  }
 }

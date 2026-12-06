@@ -3,7 +3,7 @@
 Agenda de deux sortes de concerts, publié sur https://chouvert.github.io/concerts-azur/ :
 
 - **Côte d'Azur** : tous les concerts de musique dans les Alpes-Maritimes (06), toute l'année.
-- **Été en France** : les gros concerts d'été (du 21 juin au 21 septembre inclus) de **rock (metal compris), d'électro et de reggae**, partout en France hors 06, avec une grosse tête d'affiche : concert de stade ou d'aréna, ou tête d'affiche d'un grand festival (Garorock, Beauregard, Main Square, Eurockéennes, Musilac, Vieilles Charrues, Motocultor, Lollapalooza Paris, Cabaret Vert, Delta Festival, Calvi on the Rocks, No Logo, Écaussystème à Gignac (Lot), Reggae Sun Ska s'il a lieu l'été…).
+- **Été en France** : les gros concerts d'été (du 21 juin au 21 septembre inclus) de **rock (metal compris), d'électro et de reggae**, partout en France hors 06, avec une grosse tête d'affiche : concert de stade ou d'aréna, ou tête d'affiche d'un grand festival (Garorock, Beauregard, Main Square, Eurockéennes, Musilac, Vieilles Charrues, Motocultor, Lollapalooza Paris, Cabaret Vert, Delta Festival, Calvi on the Rocks, Festival de Nîmes (Arènes), No Logo, Écaussystème à Gignac (Lot), Reggae Sun Ska s'il a lieu l'été…).
 
 Le Var (83) et les autres départements n'apparaissent que dans « Été en France ». L'interface range un concert en « Côte d'Azur » si sa salle a `dept` = "06", sinon en « Été en France ».
 
