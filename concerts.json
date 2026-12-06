@@ -1353,6 +1353,47 @@
    "ajoute_le": "2026-12-06"
   },
   {
+   "id": "2027-07-30-zz-top-gignac",
+   "date": "2027-07-30",
+   "heure": null,
+   "titre": "Écaussystème (30 juil.–1er août) · jours de passage à venir",
+   "artistes": [
+    "zz-top",
+    "ub40",
+    "steel-pulse",
+    "kool-the-gang",
+    "biga-ranx",
+    "vladimir-cauchemar"
+   ],
+   "salle": "ecaussysteme-prairie-du-touron",
+   "genres": [
+    "Rock",
+    "Blues",
+    "Reggae",
+    "Funk",
+    "Soul",
+    "Électro"
+   ],
+   "billetterie": "https://www.ecaussysteme.com/billetterie/",
+   "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-07-31-jean-louis-aubert-gignac",
+   "date": "2027-07-31",
+   "heure": null,
+   "titre": "Écaussystème (30 juil.–1er août)",
+   "artistes": [
+    "jean-louis-aubert"
+   ],
+   "salle": "ecaussysteme-prairie-du-touron",
+   "genres": [
+    "Rock",
+    "Chanson française"
+   ],
+   "billetterie": "https://www.ecaussysteme.com/billetterie/",
+   "ajoute_le": "2026-12-06"
+  },
+  {
    "id": "2027-08-19-helloween-carhaix",
    "date": "2027-08-19",
    "heure": null,
@@ -2373,6 +2414,44 @@
     "Pop"
    ],
    "bio": "Chanteuse R&B franco-algérienne."
+  },
+  "zz-top": {
+   "nom": "ZZ Top",
+   "genres": [
+    "Rock",
+    "Blues"
+   ],
+   "bio": "Trio de blues-rock texan, célèbre pour ses barbes et « La Grange »."
+  },
+  "jean-louis-aubert": {
+   "nom": "Jean-Louis Aubert",
+   "genres": [
+    "Rock",
+    "Chanson française"
+   ],
+   "bio": "Ancien chanteur de Téléphone, figure du rock français."
+  },
+  "steel-pulse": {
+   "nom": "Steel Pulse",
+   "genres": [
+    "Reggae"
+   ],
+   "bio": "Groupe de reggae roots britannique fondé à Birmingham en 1975."
+  },
+  "biga-ranx": {
+   "nom": "Biga*Ranx",
+   "genres": [
+    "Reggae",
+    "Électro"
+   ],
+   "bio": "Artiste français de reggae et de dub, entre ragga et électro."
+  },
+  "vladimir-cauchemar": {
+   "nom": "Vladimir Cauchemar",
+   "genres": [
+    "Électro"
+   ],
+   "bio": "DJ et producteur français masqué, auteur d'« Aulos »."
   }
  },
  "salles": {
@@ -2567,6 +2646,12 @@
    "ville": "Carhaix",
    "dept": "29",
    "site": "https://www.vieillescharrues.asso.fr"
+  },
+  "ecaussysteme-prairie-du-touron": {
+   "nom": "Écaussystème – Prairie du Touron",
+   "ville": "Gignac",
+   "dept": "46",
+   "site": "https://www.ecaussysteme.com"
   }
  }
 }
