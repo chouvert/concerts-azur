@@ -1,99 +1,7 @@
 {
- "derniere_maj": "2026-12-09T06:58:16+01:00",
+ "derniere_maj": "2026-12-16T07:09:30+01:00",
  "lot_initial": "2026-12-06",
  "concerts": [
-  {
-   "id": "2026-12-10-pony-pony-run-run-nice",
-   "date": "2026-12-10",
-   "heure": null,
-   "titre": null,
-   "artistes": [
-    "pony-pony-run-run"
-   ],
-   "salle": "stockfish",
-   "genres": [
-    "Pop",
-    "Électro"
-   ],
-   "billetterie": "https://www.songkick.com/concerts/43337945-pony-pony-run-run-at-stockfish",
-   "ajoute_le": "2026-12-06"
-  },
-  {
-   "id": "2026-12-10-louis-winsberg-nice",
-   "date": "2026-12-10",
-   "heure": null,
-   "titre": null,
-   "artistes": [
-    "louis-winsberg"
-   ],
-   "salle": "le-dix-huit",
-   "genres": [
-    "Jazz"
-   ],
-   "billetterie": "https://www.songkick.com/concerts/43527053-louis-winsberg-at-le-dixhuit",
-   "ajoute_le": "2026-12-06"
-  },
-  {
-   "id": "2026-12-11-brodinski-nice",
-   "date": "2026-12-11",
-   "heure": null,
-   "titre": null,
-   "artistes": [
-    "brodinski"
-   ],
-   "salle": "frigo-16",
-   "genres": [
-    "Électro"
-   ],
-   "billetterie": "https://www.songkick.com/concerts/43475024-brodinski-at-frigo-16-le-109",
-   "ajoute_le": "2026-12-06"
-  },
-  {
-   "id": "2026-12-11-nicole-slack-jones-cannes",
-   "date": "2026-12-11",
-   "heure": null,
-   "titre": null,
-   "artistes": [
-    "nicole-slack-jones"
-   ],
-   "salle": "eglise-notre-dame-de-bon-voyage",
-   "genres": [
-    "Gospel",
-    "Soul"
-   ],
-   "billetterie": "https://www.songkick.com/concerts/42996288-nicole-slack-jones-at-eglise-notredamedebonvoyage",
-   "ajoute_le": "2026-12-06"
-  },
-  {
-   "id": "2026-12-12-mungo-s-hi-fi-nice",
-   "date": "2026-12-12",
-   "heure": null,
-   "titre": null,
-   "artistes": [
-    "mungo-s-hi-fi"
-   ],
-   "salle": "frigo-16",
-   "genres": [
-    "Reggae"
-   ],
-   "billetterie": "https://www.songkick.com/concerts/43441948-mungos-hi-fi-at-frigo-16-le-109",
-   "ajoute_le": "2026-12-06"
-  },
-  {
-   "id": "2026-12-12-venin-carmin-cannes",
-   "date": "2026-12-12",
-   "heure": null,
-   "titre": null,
-   "artistes": [
-    "venin-carmin"
-   ],
-   "salle": "c-picaud",
-   "genres": [
-    "Rock"
-   ],
-   "billetterie": "https://www.songkick.com/concerts/43522062-venin-carmin-at-cpicaud",
-   "ajoute_le": "2026-12-06"
-  },
   {
    "id": "2026-12-16-ravage-antibes",
    "date": "2026-12-16",
@@ -142,19 +50,137 @@
    "ajoute_le": "2026-12-09"
   },
   {
-   "id": "2026-12-20-orchestre-national-de-cannes-cannes",
-   "date": "2026-12-20",
-   "heure": "17:00",
-   "titre": "Ciné-concert Le Cirque (Chaplin)",
+   "id": "2026-12-18-klt-nice",
+   "date": "2026-12-18",
+   "heure": "20:00",
+   "titre": null,
    "artistes": [
-    "orchestre-national-de-cannes"
+    "klt",
+    "alice-chahbazian"
    ],
-   "salle": "palais-des-festivals-theatre-debussy",
+   "salle": "salle-lou-mesclun",
+   "genres": [],
+   "billetterie": "https://www.nice.fr/agenda/klt-alice-chahbazian/20261218-2000/",
+   "ajoute_le": "2026-12-16"
+  },
+  {
+   "id": "2026-12-18-fat-cat-nice",
+   "date": "2026-12-18",
+   "heure": "20:30",
+   "titre": null,
+   "artistes": [
+    "fat-cat"
+   ],
+   "salle": "quartier-du-poulpe",
+   "genres": [],
+   "billetterie": "https://www.songkick.com/concerts/43547962-fat-cat-at-le-quartier-du-poulpe",
+   "ajoute_le": "2026-12-16"
+  },
+  {
+   "id": "2026-12-18-gospel-dream-la-colle-sur-loup",
+   "date": "2026-12-18",
+   "heure": "20:30",
+   "titre": null,
+   "artistes": [
+    "gospel-dream"
+   ],
+   "salle": "eglise-saint-jacques-le-majeur",
+   "genres": [
+    "Gospel"
+   ],
+   "billetterie": "https://www.infoconcert.com/concerts/concert-gospel-dream-la-colle-sur-loup-1958195",
+   "ajoute_le": "2026-12-16"
+  },
+  {
+   "id": "2026-12-19-gospel-dream-saint-laurent-du-var",
+   "date": "2026-12-19",
+   "heure": "15:00",
+   "titre": null,
+   "artistes": [
+    "gospel-dream"
+   ],
+   "salle": "eglise-saint-joseph",
+   "genres": [
+    "Gospel"
+   ],
+   "billetterie": "https://www.spectab.fr/spectacles/nice/gospel-dream-eglise-saint-joseph.html",
+   "ajoute_le": "2026-12-16"
+  },
+  {
+   "id": "2026-12-19-les-voix-d-arsis-cannes",
+   "date": "2026-12-19",
+   "heure": "18:30",
+   "titre": null,
+   "artistes": [
+    "les-voix-d-arsis"
+   ],
+   "salle": "holy-trinity-church-cannes",
    "genres": [
     "Classique"
    ],
-   "billetterie": "https://www.palaisdesfestivals.com/app/uploads/cannes-palais/2026/04/Brochure-Saison-Culturelle-Cannes-2026-2027-V5.pdf",
-   "ajoute_le": "2026-12-09"
+   "billetterie": "https://www.infoconcert.com/concerts/concert-les-voix-darsis-cannes-1983503",
+   "ajoute_le": "2026-12-16"
+  },
+  {
+   "id": "2026-12-19-les-solistes-de-monaco-le-rouret",
+   "date": "2026-12-19",
+   "heure": "20:00",
+   "titre": null,
+   "artistes": [
+    "les-solistes-de-monaco"
+   ],
+   "salle": "theatre-du-rouret",
+   "genres": [
+    "Classique"
+   ],
+   "billetterie": "https://www.infoconcert.com/concerts/concert-les-solistes-de-monaco-le-rouret-1906203",
+   "ajoute_le": "2026-12-16"
+  },
+  {
+   "id": "2026-12-19-gospel-dream-nice",
+   "date": "2026-12-19",
+   "heure": "20:30",
+   "titre": null,
+   "artistes": [
+    "gospel-dream"
+   ],
+   "salle": "eglise-saint-marc",
+   "genres": [
+    "Gospel"
+   ],
+   "billetterie": "https://www.spectab.fr/spectacles/nice/gospel-dream-eglise-saint-marc.html",
+   "ajoute_le": "2026-12-16"
+  },
+  {
+   "id": "2026-12-19-stella-peel-nice",
+   "date": "2026-12-19",
+   "heure": "20:30",
+   "titre": null,
+   "artistes": [
+    "stella-peel",
+    "tessina",
+    "old-ships"
+   ],
+   "salle": "salle-blackbox",
+   "genres": [],
+   "billetterie": "https://www.nice.fr/agenda/stella-peel-tessina-old-ships/20261219-2030/",
+   "ajoute_le": "2026-12-16"
+  },
+  {
+   "id": "2026-12-19-michael-the-show-cagnes-sur-mer",
+   "date": "2026-12-19",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "michael-the-show"
+   ],
+   "salle": "casino-terrazur",
+   "genres": [
+    "Hommage",
+    "Pop"
+   ],
+   "billetterie": "https://www.jds.fr/nice/concerts/pop-folk/michael-the-show-1461698_A",
+   "ajoute_le": "2026-12-16"
   },
   {
    "id": "2027-01-01-orchestre-national-de-cannes-antibes",
@@ -265,6 +291,37 @@
    "ajoute_le": "2026-12-06"
   },
   {
+   "id": "2027-01-10-the-jazz-room-nice",
+   "date": "2027-01-10",
+   "heure": "17:00",
+   "titre": "Un voyage au cœur de La Nouvelle-Orléans",
+   "artistes": [
+    "the-jazz-room"
+   ],
+   "salle": "theatre-de-la-cite",
+   "genres": [
+    "Jazz"
+   ],
+   "billetterie": "https://www.spectab.fr/spectacles/nice/the-jazz-room-un-voyage-au-coeur-de-la-nouvelle-orleans-theatre-de-la-cite.html",
+   "ajoute_le": "2026-12-16"
+  },
+  {
+   "id": "2027-01-10-goldmen-le-cannet",
+   "date": "2027-01-10",
+   "heure": "17:30",
+   "titre": null,
+   "artistes": [
+    "goldmen"
+   ],
+   "salle": "la-palestre",
+   "genres": [
+    "Hommage",
+    "Variété française"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/43272396-goldmen-at-la-palestre",
+   "ajoute_le": "2026-12-06"
+  },
+  {
    "id": "2027-01-10-flavia-coelho-antibes",
    "date": "2027-01-10",
    "heure": "19:00",
@@ -279,22 +336,6 @@
    ],
    "billetterie": "https://www.anthea-antibes.fr",
    "ajoute_le": "2026-12-09"
-  },
-  {
-   "id": "2027-01-10-goldmen-le-cannet",
-   "date": "2027-01-10",
-   "heure": null,
-   "titre": null,
-   "artistes": [
-    "goldmen"
-   ],
-   "salle": "la-palestre",
-   "genres": [
-    "Hommage",
-    "Variété française"
-   ],
-   "billetterie": "https://www.songkick.com/concerts/43272396-goldmen-at-la-palestre",
-   "ajoute_le": "2026-12-06"
   },
   {
    "id": "2027-01-15-michel-lethiec-nice",
@@ -316,7 +357,7 @@
   {
    "id": "2027-01-16-bertrand-belin-grasse",
    "date": "2027-01-16",
-   "heure": null,
+   "heure": "20:00",
    "titre": null,
    "artistes": [
     "bertrand-belin"
@@ -348,7 +389,7 @@
   {
    "id": "2027-01-19-etienne-daho-cannes",
    "date": "2027-01-19",
-   "heure": null,
+   "heure": "20:00",
    "titre": "Pop Satori & Eden symphoniques",
    "artistes": [
     "etienne-daho"
@@ -374,6 +415,21 @@
    ],
    "billetterie": "https://www.songkick.com/concerts/43547471-mothers-cake-at-altherax",
    "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-01-22-shalosh-nice",
+   "date": "2027-01-22",
+   "heure": "20:30",
+   "titre": "What We Are Made Of",
+   "artistes": [
+    "shalosh"
+   ],
+   "salle": "salle-grappelli",
+   "genres": [
+    "Jazz"
+   ],
+   "billetterie": "https://www.spectab.fr/spectacles/nice/shalosh-what-we-are-made-of-salle-grappelli.html",
+   "ajoute_le": "2026-12-16"
   },
   {
    "id": "2027-01-23-carmen-concert-cannes",
@@ -425,7 +481,7 @@
   {
    "id": "2027-01-27-violons-de-prague-cannes",
    "date": "2027-01-27",
-   "heure": null,
+   "heure": "20:30",
    "titre": null,
    "artistes": [
     "violons-de-prague"
@@ -533,9 +589,22 @@
    "ajoute_le": "2026-12-06"
   },
   {
+   "id": "2027-02-05-akeem-garrison-nice",
+   "date": "2027-02-05",
+   "heure": "20:00",
+   "titre": null,
+   "artistes": [
+    "akeem-garrison"
+   ],
+   "salle": "quartier-du-poulpe",
+   "genres": [],
+   "billetterie": "https://www.spectab.fr/spectacles/nice/akeem-garrison-le-quartier-du-poulpe-le-quartier-du-poulpe.html",
+   "ajoute_le": "2026-12-16"
+  },
+  {
    "id": "2027-02-05-kemmler-nice",
    "date": "2027-02-05",
-   "heure": null,
+   "heure": "20:30",
    "titre": null,
    "artistes": [
     "kemmler"
@@ -544,8 +613,24 @@
    "genres": [
     "Rap"
    ],
-   "billetterie": "https://www.songkick.com/concerts/43310697-kemmler-at-theatre-lino-ventura",
+   "billetterie": "https://theatres.nice.fr/evenement/kemmler-1ere-partie",
    "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-02-05-charlelie-couture-cagnes-sur-mer",
+   "date": "2027-02-05",
+   "heure": "20:30",
+   "titre": null,
+   "artistes": [
+    "charlelie-couture"
+   ],
+   "salle": "casino-terrazur",
+   "genres": [
+    "Chanson française",
+    "Rock"
+   ],
+   "billetterie": "https://www.infoconcert.com/concerts/concert-charlelie-couture-cagnes-sur-mer-1958673",
+   "ajoute_le": "2026-12-16"
   },
   {
    "id": "2027-02-06-stephane-belmondo-mandelieu-la-napoule",
@@ -581,7 +666,7 @@
   {
    "id": "2027-02-11-garou-le-cannet",
    "date": "2027-02-11",
-   "heure": null,
+   "heure": "20:30",
    "titre": null,
    "artistes": [
     "garou"
@@ -594,9 +679,24 @@
    "ajoute_le": "2026-12-06"
   },
   {
+   "id": "2027-02-12-the-jazz-room-nice",
+   "date": "2027-02-12",
+   "heure": "18:30",
+   "titre": "Un hommage à Frank Sinatra et à Louis Armstrong",
+   "artistes": [
+    "the-jazz-room"
+   ],
+   "salle": "casino-barriere-le-ruhl",
+   "genres": [
+    "Jazz"
+   ],
+   "billetterie": "https://www.spectab.fr/spectacles/nice/the-jazz-room-un-hommage-a-frank-sinatra-et-a-louis-armstrong-casino-barriere-le-ruhl-nice.html",
+   "ajoute_le": "2026-12-16"
+  },
+  {
    "id": "2027-02-13-pauline-croze-nice",
    "date": "2027-02-13",
-   "heure": null,
+   "heure": "20:30",
    "titre": null,
    "artistes": [
     "pauline-croze"
@@ -606,7 +706,7 @@
     "Chanson française",
     "Pop"
    ],
-   "billetterie": "https://www.songkick.com/concerts/43481571-pauline-croze-at-theatre-lino-ventura",
+   "billetterie": "https://theatres.nice.fr/evenement/pauline-croze-1ere-partie-fanny",
    "ajoute_le": "2026-12-06"
   },
   {
@@ -643,7 +743,7 @@
   {
    "id": "2027-02-17-julien-clerc-le-cannet",
    "date": "2027-02-17",
-   "heure": null,
+   "heure": "20:00",
    "titre": null,
    "artistes": [
     "julien-clerc"
@@ -704,6 +804,21 @@
    "ajoute_le": "2026-12-09"
   },
   {
+   "id": "2027-02-20-veronic-dicaire-nice",
+   "date": "2027-02-20",
+   "heure": "20:00",
+   "titre": null,
+   "artistes": [
+    "veronic-dicaire"
+   ],
+   "salle": "palais-nikaia",
+   "genres": [
+    "Variété française"
+   ],
+   "billetterie": "https://www.songkick.com/concerts/42945460-veronic-dicaire-at-palais-nikaia",
+   "ajoute_le": "2026-12-06"
+  },
+  {
    "id": "2027-02-20-stephan-eicher-antibes",
    "date": "2027-02-20",
    "heure": "20:30",
@@ -720,24 +835,9 @@
    "ajoute_le": "2026-12-09"
   },
   {
-   "id": "2027-02-20-veronic-dicaire-nice",
-   "date": "2027-02-20",
-   "heure": null,
-   "titre": null,
-   "artistes": [
-    "veronic-dicaire"
-   ],
-   "salle": "palais-nikaia",
-   "genres": [
-    "Variété française"
-   ],
-   "billetterie": "https://www.songkick.com/concerts/42945460-veronic-dicaire-at-palais-nikaia",
-   "ajoute_le": "2026-12-06"
-  },
-  {
    "id": "2027-02-20-le-chur-du-sud-cannes",
    "date": "2027-02-20",
-   "heure": null,
+   "heure": "20:30",
    "titre": null,
    "artistes": [
     "le-chur-du-sud"
@@ -766,6 +866,22 @@
    "ajoute_le": "2026-12-09"
   },
   {
+   "id": "2027-02-25-lords-of-the-sound-le-cannet",
+   "date": "2027-02-25",
+   "heure": "20:00",
+   "titre": "La Symphonie magique",
+   "artistes": [
+    "lords-of-the-sound"
+   ],
+   "salle": "la-palestre",
+   "genres": [
+    "Musique de film",
+    "Classique"
+   ],
+   "billetterie": "https://www.infoconcert.com/concerts/concert-lords-of-the-sound-le-cannet-cote-dazur-1966359",
+   "ajoute_le": "2026-12-16"
+  },
+  {
    "id": "2027-02-26-joe-yorke-nice",
    "date": "2027-02-26",
    "heure": null,
@@ -783,7 +899,7 @@
   {
    "id": "2027-02-27-jeanjass-nice",
    "date": "2027-02-27",
-   "heure": null,
+   "heure": "20:30",
    "titre": null,
    "artistes": [
     "jeanjass"
@@ -792,13 +908,13 @@
    "genres": [
     "Rap"
    ],
-   "billetterie": "https://www.songkick.com/concerts/43398330-jeanjass-at-theatre-lino-ventura",
+   "billetterie": "https://theatres.nice.fr/evenement/jeanjass-1ere-partie",
    "ajoute_le": "2026-12-06"
   },
   {
    "id": "2027-02-27-chimene-badi-le-cannet",
    "date": "2027-02-27",
-   "heure": null,
+   "heure": "20:30",
    "titre": null,
    "artistes": [
     "chimene-badi"
@@ -828,7 +944,7 @@
   {
    "id": "2027-03-07-the-australian-pink-floyd-show-nice",
    "date": "2027-03-07",
-   "heure": null,
+   "heure": "19:00",
    "titre": null,
    "artistes": [
     "the-australian-pink-floyd-show"
@@ -840,6 +956,40 @@
    ],
    "billetterie": "https://www.songkick.com/concerts/43263047-australian-pink-floyd-show-at-palais-nikaia",
    "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-03-10-hiba-tawaji-cagnes-sur-mer",
+   "date": "2027-03-10",
+   "heure": "20:30",
+   "titre": null,
+   "artistes": [
+    "hiba-tawaji",
+    "ibrahim-maalouf"
+   ],
+   "salle": "casino-terrazur",
+   "genres": [
+    "Musiques du monde",
+    "Pop",
+    "Jazz"
+   ],
+   "billetterie": "https://www.infoconcert.com/concerts/concert-hiba-tawaji-cagnes-sur-mer-1957359",
+   "ajoute_le": "2026-12-16"
+  },
+  {
+   "id": "2027-03-11-the-world-of-queen-nice",
+   "date": "2027-03-11",
+   "heure": "20:30",
+   "titre": null,
+   "artistes": [
+    "the-world-of-queen"
+   ],
+   "salle": "palais-nikaia",
+   "genres": [
+    "Hommage",
+    "Rock"
+   ],
+   "billetterie": "https://www.nikaia.fr/programmation/the-world-of-queen-1",
+   "ajoute_le": "2026-12-16"
   },
   {
    "id": "2027-03-11-danna-nice",
@@ -855,6 +1005,32 @@
    ],
    "billetterie": "https://www.songkick.com/concerts/43527597-danna-at-le-dixhuit",
    "ajoute_le": "2026-12-09"
+  },
+  {
+   "id": "2027-03-13-la-caja-negra-nice",
+   "date": "2027-03-13",
+   "heure": "20:00",
+   "titre": "Or",
+   "artistes": [
+    "la-caja-negra"
+   ],
+   "salle": "theatre-francis-gag",
+   "genres": [],
+   "billetterie": "https://theatre-francis-gag.org/agenda/la-caja-negra-or",
+   "ajoute_le": "2026-12-16"
+  },
+  {
+   "id": "2027-03-13-avalon-bloom-cannes",
+   "date": "2027-03-13",
+   "heure": "20:00",
+   "titre": null,
+   "artistes": [
+    "avalon-bloom"
+   ],
+   "salle": "c-picaud",
+   "genres": [],
+   "billetterie": "https://www.infoconcert.com/concerts/concert-avalon-bloom-cannes-1972319",
+   "ajoute_le": "2026-12-16"
   },
   {
    "id": "2027-03-13-the-locos-le-broc",
@@ -903,6 +1079,22 @@
    "ajoute_le": "2026-12-06"
   },
   {
+   "id": "2027-03-16-k-pop-forever-nice",
+   "date": "2027-03-16",
+   "heure": "19:30",
+   "titre": null,
+   "artistes": [
+    "k-pop-forever"
+   ],
+   "salle": "palais-nikaia",
+   "genres": [
+    "Hommage",
+    "Pop"
+   ],
+   "billetterie": "https://www.infoconcert.com/concerts/concert-k-pop-forever-nice-1898369",
+   "ajoute_le": "2026-12-16"
+  },
+  {
    "id": "2027-03-17-beth-hart-nice",
    "date": "2027-03-17",
    "heure": "20:00",
@@ -915,7 +1107,7 @@
     "Blues",
     "Rock"
    ],
-   "billetterie": "https://www.songkick.com/concerts/43300626-beth-hart-at-palais-nikaia",
+   "billetterie": "https://www.nikaia.fr/programmation/beth-hart-2027",
    "ajoute_le": "2026-12-06"
   },
   {
@@ -934,6 +1126,36 @@
    "ajoute_le": "2026-12-06"
   },
   {
+   "id": "2027-03-19-sdm-nice",
+   "date": "2027-03-19",
+   "heure": "20:00",
+   "titre": "Infinitum Tour",
+   "artistes": [
+    "sdm"
+   ],
+   "salle": "palais-nikaia",
+   "genres": [
+    "Rap"
+   ],
+   "billetterie": "https://www.nikaia.fr/programmation/sdm-2027",
+   "ajoute_le": "2026-12-16"
+  },
+  {
+   "id": "2027-03-19-gregory-privat-nice",
+   "date": "2027-03-19",
+   "heure": "20:30",
+   "titre": "Darling Tour",
+   "artistes": [
+    "gregory-privat"
+   ],
+   "salle": "salle-grappelli",
+   "genres": [
+    "Jazz"
+   ],
+   "billetterie": "https://www.spectab.fr/spectacles/nice/gregory-privat-darling-tour-salle-grappelli.html",
+   "ajoute_le": "2026-12-16"
+  },
+  {
    "id": "2027-03-20-miira-nice",
    "date": "2027-03-20",
    "heure": "20:00",
@@ -949,6 +1171,19 @@
    "ajoute_le": "2026-12-09"
   },
   {
+   "id": "2027-03-20-oria-nice",
+   "date": "2027-03-20",
+   "heure": "20:00",
+   "titre": null,
+   "artistes": [
+    "oria"
+   ],
+   "salle": "stockfish",
+   "genres": [],
+   "billetterie": "https://www.songkick.com/concerts/43432692-oria-at-stockfish",
+   "ajoute_le": "2026-12-16"
+  },
+  {
    "id": "2027-03-20-dominique-a-nice",
    "date": "2027-03-20",
    "heure": "20:30",
@@ -961,7 +1196,7 @@
     "Chanson française",
     "Rock"
    ],
-   "billetterie": "https://www.songkick.com/concerts/43312748-dominique-a-at-theatre-lino-ventura",
+   "billetterie": "https://theatres.nice.fr/evenement/dominique-a",
    "ajoute_le": "2026-12-06"
   },
   {
@@ -1015,7 +1250,7 @@
   {
    "id": "2027-03-26-rabih-abou-khalil-nice",
    "date": "2027-03-26",
-   "heure": null,
+   "heure": "20:30",
    "titre": null,
    "artistes": [
     "rabih-abou-khalil"
@@ -1025,13 +1260,13 @@
     "Jazz",
     "Musiques du monde"
    ],
-   "billetterie": "https://www.songkick.com/concerts/43557361-rabih-aboukhalil-at-theatre-lino-ventura",
+   "billetterie": "https://theatres.nice.fr/evenement/rabih-abou-khalil",
    "ajoute_le": "2026-12-06"
   },
   {
    "id": "2027-03-27-jean-baptiste-guegan-le-cannet",
    "date": "2027-03-27",
-   "heure": null,
+   "heure": "20:00",
    "titre": null,
    "artistes": [
     "jean-baptiste-guegan"
@@ -1063,7 +1298,7 @@
   {
    "id": "2027-04-02-christophe-willem-le-cannet",
    "date": "2027-04-02",
-   "heure": null,
+   "heure": "20:30",
    "titre": null,
    "artistes": [
     "christophe-willem"
@@ -1074,6 +1309,22 @@
    ],
    "billetterie": "https://www.songkick.com/concerts/43428867-christophe-willem-at-la-palestre",
    "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-04-03-dire-straits-reload-menton",
+   "date": "2027-04-03",
+   "heure": "20:00",
+   "titre": null,
+   "artistes": [
+    "dire-straits-reload"
+   ],
+   "salle": "casino-barriere-menton",
+   "genres": [
+    "Hommage",
+    "Rock"
+   ],
+   "billetterie": "https://www.spectab.fr/spectacles/nice/concert-dire-straits-reload-casino-barriere-menton.html",
+   "ajoute_le": "2026-12-16"
   },
   {
    "id": "2027-04-09-orchestre-philharmonique-de-nice-nice",
@@ -1092,6 +1343,21 @@
    "ajoute_le": "2026-12-09"
   },
   {
+   "id": "2027-04-09-nice-jazz-orchestra-nice",
+   "date": "2027-04-09",
+   "heure": "20:00",
+   "titre": "Hommage à Miles",
+   "artistes": [
+    "nice-jazz-orchestra"
+   ],
+   "salle": "theatre-francis-gag",
+   "genres": [
+    "Jazz"
+   ],
+   "billetterie": "https://theatre-francis-gag.org/agenda/nice-jazz-orchestra-hommage-a-miles",
+   "ajoute_le": "2026-12-16"
+  },
+  {
    "id": "2027-04-09-guillaume-perret-nice",
    "date": "2027-04-09",
    "heure": null,
@@ -1105,6 +1371,21 @@
    ],
    "billetterie": "https://www.songkick.com/concerts/43521715-guillaume-perret-at-theatre-lino-ventura",
    "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-04-10-nice-jazz-orchestra-nice",
+   "date": "2027-04-10",
+   "heure": "20:00",
+   "titre": "Hommage à Miles",
+   "artistes": [
+    "nice-jazz-orchestra"
+   ],
+   "salle": "theatre-francis-gag",
+   "genres": [
+    "Jazz"
+   ],
+   "billetterie": "https://theatre-francis-gag.org/agenda/nice-jazz-orchestra-hommage-a-miles",
+   "ajoute_le": "2026-12-16"
   },
   {
    "id": "2027-04-10-birds-on-a-wire-antibes",
@@ -1136,6 +1417,36 @@
    ],
    "billetterie": "https://www.songkick.com/concerts/43552940-lesram-at-frigo-16",
    "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-04-10-vipers-queen-le-rouret",
+   "date": "2027-04-10",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "vipers-queen"
+   ],
+   "salle": "theatre-du-rouret",
+   "genres": [
+    "Pop"
+   ],
+   "billetterie": "https://www.jds.fr/nice/concerts/pop-folk/vipers-queen-1461696_A",
+   "ajoute_le": "2026-12-16"
+  },
+  {
+   "id": "2027-04-11-nice-jazz-orchestra-nice",
+   "date": "2027-04-11",
+   "heure": "15:00",
+   "titre": "Hommage à Miles",
+   "artistes": [
+    "nice-jazz-orchestra"
+   ],
+   "salle": "theatre-francis-gag",
+   "genres": [
+    "Jazz"
+   ],
+   "billetterie": "https://theatre-francis-gag.org/agenda/nice-jazz-orchestra-hommage-a-miles",
+   "ajoute_le": "2026-12-16"
   },
   {
    "id": "2027-04-15-electro-symphony-nice",
@@ -1187,7 +1498,7 @@
   {
    "id": "2027-04-21-tayc-nice",
    "date": "2027-04-21",
-   "heure": null,
+   "heure": "20:00",
    "titre": null,
    "artistes": [
     "tayc"
@@ -1231,6 +1542,22 @@
    "ajoute_le": "2026-12-09"
   },
   {
+   "id": "2027-05-19-night-fever-nice",
+   "date": "2027-05-19",
+   "heure": "20:00",
+   "titre": "A Tribute to the Bee Gees",
+   "artistes": [
+    "night-fever"
+   ],
+   "salle": "palais-nikaia",
+   "genres": [
+    "Hommage",
+    "Pop"
+   ],
+   "billetterie": "https://www.nikaia.fr/programmation/night-fever-a-tribute-to-the-bee-gees-2027",
+   "ajoute_le": "2026-12-16"
+  },
+  {
    "id": "2027-05-20-orchestre-national-de-cannes-cannes",
    "date": "2027-05-20",
    "heure": "19:30",
@@ -1263,7 +1590,7 @@
   {
    "id": "2027-05-21-star-academy-nice",
    "date": "2027-05-21",
-   "heure": null,
+   "heure": "20:00",
    "titre": null,
    "artistes": [
     "star-academy"
@@ -1272,7 +1599,7 @@
    "genres": [
     "Pop"
    ],
-   "billetterie": "https://www.songkick.com/concerts/43452556-star-academy-at-palais-nikaia",
+   "billetterie": "https://www.nikaia.fr/programmation/star-academy-tour-2027",
    "ajoute_le": "2026-12-06"
   },
   {
@@ -1418,7 +1745,7 @@
   {
    "id": "2027-06-12-le-chur-du-sud-nice",
    "date": "2027-06-12",
-   "heure": null,
+   "heure": "20:30",
    "titre": null,
    "artistes": [
     "le-chur-du-sud"
@@ -1433,7 +1760,7 @@
   {
    "id": "2027-06-20-eva-nice",
    "date": "2027-06-20",
-   "heure": null,
+   "heure": "19:00",
    "titre": null,
    "artistes": [
     "eva"
@@ -1497,11 +1824,18 @@
    "heure": null,
    "titre": "Garorock (25–27 juin)",
    "artistes": [
-    "placebo"
+    "placebo",
+    "skip-the-use",
+    "ultra-vomit",
+    "vitalic",
+    "vladimir-cauchemar",
+    "bunt"
    ],
    "salle": "garorock-plaine-de-la-filhole",
    "genres": [
-    "Rock"
+    "Rock",
+    "Metal",
+    "Électro"
    ],
    "billetterie": "https://www.garorock.com",
    "ajoute_le": "2026-12-06"
@@ -1522,6 +1856,24 @@
    "ajoute_le": "2026-12-09"
   },
   {
+   "id": "2027-06-25-jean-louis-aubert-tilloloy",
+   "date": "2027-06-25",
+   "heure": null,
+   "titre": "Rétro C Trop (25–27 juin)",
+   "artistes": [
+    "jean-louis-aubert",
+    "paul-personne"
+   ],
+   "salle": "chateau-de-tilloloy",
+   "genres": [
+    "Rock",
+    "Chanson française",
+    "Blues"
+   ],
+   "billetterie": "https://www.retroctrop.fr/rubrique-Billetterie-186.html",
+   "ajoute_le": "2026-12-16"
+  },
+  {
    "id": "2027-06-26-clinton-fearon-le-broc",
    "date": "2027-06-26",
    "heure": null,
@@ -1535,6 +1887,29 @@
    ],
    "billetterie": "https://www.songkick.com/festivals/3816664-clinton-fearon-pass-1-jour-samedi-le-broc/id/43550600-clinton-fearon--pass-1-jour-samedi--le-broc-festival-2027",
    "ajoute_le": "2026-12-09"
+  },
+  {
+   "id": "2027-06-26-the-pogues-tilloloy",
+   "date": "2027-06-26",
+   "heure": null,
+   "titre": "Rétro C Trop (25–27 juin)",
+   "artistes": [
+    "the-pogues",
+    "levellers",
+    "dexys-midnight-runners",
+    "tetes-raides",
+    "steve-n-seagulls"
+   ],
+   "salle": "chateau-de-tilloloy",
+   "genres": [
+    "Rock",
+    "Folk",
+    "Punk",
+    "Soul",
+    "Chanson française"
+   ],
+   "billetterie": "https://www.retroctrop.fr/rubrique-Billetterie-186.html",
+   "ajoute_le": "2026-12-16"
   },
   {
    "id": "2027-06-27-orchestre-national-de-cannes-cannes",
@@ -1582,24 +1957,83 @@
    "ajoute_le": "2026-12-06"
   },
   {
+   "id": "2027-06-30-alice-cooper-nimes",
+   "date": "2027-06-30",
+   "heure": "20:00",
+   "titre": "Festival de Nîmes",
+   "artistes": [
+    "alice-cooper",
+    "beth-hart",
+    "jayler"
+   ],
+   "salle": "arenes-de-nimes",
+   "genres": [
+    "Rock",
+    "Metal",
+    "Blues"
+   ],
+   "billetterie": "https://www.festivaldenimes.com",
+   "ajoute_le": "2026-12-16"
+  },
+  {
+   "id": "2027-06-30-calvin-harris-herouville-saint-clair",
+   "date": "2027-06-30",
+   "heure": null,
+   "titre": "Festival Beauregard – The Day Before",
+   "artistes": [
+    "calvin-harris",
+    "major-lazer"
+   ],
+   "salle": "festival-beauregard",
+   "genres": [
+    "Électro",
+    "Reggae"
+   ],
+   "billetterie": "https://sites.weezevent.com/festival-beauregard-2027/",
+   "ajoute_le": "2026-12-16"
+  },
+  {
    "id": "2027-07-01-placebo-herouville-saint-clair",
    "date": "2027-07-01",
    "heure": null,
    "titre": "Festival Beauregard (1er–4 juillet)",
    "artistes": [
-    "placebo"
+    "placebo",
+    "two-door-cinema-club",
+    "novah",
+    "chalk"
    ],
    "salle": "festival-beauregard",
    "genres": [
-    "Rock"
+    "Rock",
+    "Électro"
    ],
    "billetterie": "https://www.festivalbeauregard.com",
    "ajoute_le": "2026-12-06"
   },
   {
+   "id": "2027-07-01-pixies-nort-sur-erdre",
+   "date": "2027-07-01",
+   "heure": null,
+   "titre": "La Nuit de l'Erdre (1er–4 juillet)",
+   "artistes": [
+    "pixies",
+    "jungle"
+   ],
+   "salle": "la-nuit-de-l-erdre",
+   "genres": [
+    "Rock",
+    "Électro",
+    "Soul",
+    "Funk"
+   ],
+   "billetterie": "https://festapp.io/fr/blog/nuit-de-lerdre-2027-premiers-noms",
+   "ajoute_le": "2026-12-16"
+  },
+  {
    "id": "2027-07-02-shy-m-nice",
    "date": "2027-07-02",
-   "heure": null,
+   "heure": "17:00",
    "titre": "La Kermesse Festival (2–4 juillet)",
    "artistes": [
     "shy-m",
@@ -1607,13 +2041,15 @@
     "lucenzo",
     "k-maro",
     "jessy-matador",
-    "keen-v"
+    "pzk",
+    "linkup",
+    "diadem-s"
    ],
    "salle": "theatre-de-verdure",
    "genres": [
     "Pop",
     "R&B",
-    "Variété française"
+    "Rap"
    ],
    "billetterie": "https://www.songkick.com/festivals/3524674-la-kermesse/id/43496276-la-kermesse-festival-2027",
    "ajoute_le": "2026-12-06"
@@ -1624,11 +2060,16 @@
    "heure": null,
    "titre": "Festival Beauregard (1er–4 juillet)",
    "artistes": [
-    "dimitri-vegas"
+    "dimitri-vegas",
+    "foals",
+    "i-hate-models",
+    "16-horsepower"
    ],
    "salle": "festival-beauregard",
    "genres": [
-    "Électro"
+    "Électro",
+    "Rock",
+    "Folk"
    ],
    "billetterie": "https://www.festivalbeauregard.com",
    "ajoute_le": "2026-12-06"
@@ -1650,6 +2091,60 @@
    ],
    "billetterie": "https://festapp.io/fr/blog/nuit-de-lerdre-2027-premiers-noms",
    "ajoute_le": "2026-12-09"
+  },
+  {
+   "id": "2027-07-02-ghinzu-beaulieu-sur-mer",
+   "date": "2027-07-02",
+   "heure": null,
+   "titre": "Les Nuits Guitares (2–4 juillet)",
+   "artistes": [
+    "ghinzu"
+   ],
+   "salle": "jardin-de-l-olivaie",
+   "genres": [
+    "Rock"
+   ],
+   "billetterie": "https://nuitsguitares.fr",
+   "ajoute_le": "2026-12-16"
+  },
+  {
+   "id": "2027-07-02-kreator-colombier-saugnieu",
+   "date": "2027-07-02",
+   "heure": null,
+   "titre": "Plane'R Fest (2–3 juillet)",
+   "artistes": [
+    "kreator",
+    "annisokay",
+    "ten56",
+    "paledusk",
+    "bukowski"
+   ],
+   "salle": "planer-fest",
+   "genres": [
+    "Metal",
+    "Rock"
+   ],
+   "billetterie": "https://planerfest.com",
+   "ajoute_le": "2026-12-16"
+  },
+  {
+   "id": "2027-07-03-slai-nice",
+   "date": "2027-07-03",
+   "heure": "17:00",
+   "titre": "La Kermesse Festival (2–4 juillet)",
+   "artistes": [
+    "slai",
+    "tribal-king"
+   ],
+   "salle": "theatre-de-verdure",
+   "genres": [
+    "Musiques du monde",
+    "R&B",
+    "Pop",
+    "Musiques urbaines"
+   ],
+   "billetterie": "https://www.songkick.com/festivals/3524674-la-kermesse/id/43496276-la-kermesse-festival-2027",
+   "ajoute_le": "2026-12-16"
   },
   {
    "id": "2027-07-03-gims-nice",
@@ -1675,11 +2170,16 @@
    "artistes": [
     "royal-blood",
     "diiv",
-    "angine-de-poitrine"
+    "angine-de-poitrine",
+    "dub-inc",
+    "boys-noize",
+    "french-79"
    ],
    "salle": "festival-beauregard",
    "genres": [
-    "Rock"
+    "Rock",
+    "Reggae",
+    "Électro"
    ],
    "billetterie": "https://www.festivalbeauregard.com",
    "ajoute_le": "2026-12-06"
@@ -1717,16 +2217,67 @@
    "ajoute_le": "2026-12-09"
   },
   {
+   "id": "2027-07-03-placebo-belfort",
+   "date": "2027-07-03",
+   "heure": null,
+   "titre": "Eurockéennes (2–5 juillet)",
+   "artistes": [
+    "placebo",
+    "turnstile",
+    "interpol",
+    "cassius",
+    "16-horsepower",
+    "high-vis",
+    "westside-cowboy"
+   ],
+   "salle": "eurockeennes-presqu-ile-du-malsaucy",
+   "genres": [
+    "Rock",
+    "Punk",
+    "Électro",
+    "Folk"
+   ],
+   "billetterie": "https://www.eurockeennes.fr",
+   "ajoute_le": "2026-12-16"
+  },
+  {
+   "id": "2027-07-04-keen-v-nice",
+   "date": "2027-07-04",
+   "heure": "17:00",
+   "titre": "La Kermesse Festival (2–4 juillet)",
+   "artistes": [
+    "keen-v",
+    "marc-antoine",
+    "emma-daumas",
+    "kamini"
+   ],
+   "salle": "theatre-de-verdure",
+   "genres": [
+    "Pop",
+    "Variété française",
+    "R&B",
+    "Chanson française",
+    "Rap"
+   ],
+   "billetterie": "https://www.songkick.com/festivals/3524674-la-kermesse/id/43496276-la-kermesse-festival-2027",
+   "ajoute_le": "2026-12-16"
+  },
+  {
    "id": "2027-07-04-the-strokes-herouville-saint-clair",
    "date": "2027-07-04",
    "heure": null,
    "titre": "Festival Beauregard (1er–4 juillet)",
    "artistes": [
-    "the-strokes"
+    "the-strokes",
+    "ofenbach",
+    "oscar-and-the-wolf",
+    "sebastien-tellier"
    ],
    "salle": "festival-beauregard",
    "genres": [
-    "Rock"
+    "Rock",
+    "Électro",
+    "Pop"
    ],
    "billetterie": "https://www.festivalbeauregard.com",
    "ajoute_le": "2026-12-06"
@@ -1765,12 +2316,38 @@
    "ajoute_le": "2026-12-09"
   },
   {
+   "id": "2027-07-04-martin-garrix-belfort",
+   "date": "2027-07-04",
+   "heure": null,
+   "titre": "Eurockéennes (2–5 juillet)",
+   "artistes": [
+    "martin-garrix",
+    "editors",
+    "novah",
+    "kyo",
+    "paledusk",
+    "gurriers"
+   ],
+   "salle": "eurockeennes-presqu-ile-du-malsaucy",
+   "genres": [
+    "Électro",
+    "Rock",
+    "Pop",
+    "Metal",
+    "Punk"
+   ],
+   "billetterie": "https://www.eurockeennes.fr",
+   "ajoute_le": "2026-12-16"
+  },
+  {
    "id": "2027-07-05-muse-belfort",
    "date": "2027-07-05",
    "heure": null,
    "titre": "Eurockéennes (2–5 juillet)",
    "artistes": [
-    "muse"
+    "muse",
+    "violet-grohl",
+    "caesaria"
    ],
    "salle": "eurockeennes-presqu-ile-du-malsaucy",
    "genres": [
@@ -1778,6 +2355,22 @@
    ],
    "billetterie": "https://www.eurockeennes.fr",
    "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-07-07-santana-paris",
+   "date": "2027-07-07",
+   "heure": "20:00",
+   "titre": null,
+   "artistes": [
+    "santana"
+   ],
+   "salle": "accor-arena",
+   "genres": [
+    "Rock",
+    "Musiques du monde"
+   ],
+   "billetterie": "https://www.ticketmaster.fr/fr/manifestation/santana-billet/idmanif/678626/idseance/4459278",
+   "ajoute_le": "2026-12-16"
   },
   {
    "id": "2027-07-08-toto-paris",
@@ -1859,6 +2452,55 @@
    "ajoute_le": "2026-12-06"
   },
   {
+   "id": "2027-07-12-zz-top-nimes",
+   "date": "2027-07-12",
+   "heure": "20:30",
+   "titre": "Festival de Nîmes",
+   "artistes": [
+    "zz-top",
+    "lynyrd-skynyrd"
+   ],
+   "salle": "arenes-de-nimes",
+   "genres": [
+    "Rock",
+    "Blues"
+   ],
+   "billetterie": "https://www.festivaldenimes.com",
+   "ajoute_le": "2026-12-16"
+  },
+  {
+   "id": "2027-07-15-melody-gardot-cannes",
+   "date": "2027-07-15",
+   "heure": "20:30",
+   "titre": null,
+   "artistes": [
+    "melody-gardot"
+   ],
+   "salle": "palais-des-festivals-grand-auditorium",
+   "genres": [
+    "Jazz",
+    "Blues"
+   ],
+   "billetterie": "https://indiv.themisweb.fr/0614/fEventChoiceIsMade.aspx?idstructure=0614&idevent=1210",
+   "ajoute_le": "2026-12-16"
+  },
+  {
+   "id": "2027-07-15-satchvai-band-carcassonne",
+   "date": "2027-07-15",
+   "heure": "21:30",
+   "titre": "Festival de Carcassonne",
+   "artistes": [
+    "satchvai-band"
+   ],
+   "salle": "theatre-jean-deschamps",
+   "genres": [
+    "Rock",
+    "Metal"
+   ],
+   "billetterie": "https://www.infoconcert.com/concerts/concert-satchvai-band-carcassonne-1983555",
+   "ajoute_le": "2026-12-16"
+  },
+  {
    "id": "2027-07-15-muse-carhaix",
    "date": "2027-07-15",
    "heure": null,
@@ -1906,6 +2548,22 @@
    ],
    "billetterie": "https://www.nuitsdefourviere.com",
    "ajoute_le": "2026-12-09"
+  },
+  {
+   "id": "2027-07-16-europe-carcassonne",
+   "date": "2027-07-16",
+   "heure": "21:30",
+   "titre": "Festival de Carcassonne",
+   "artistes": [
+    "europe"
+   ],
+   "salle": "theatre-jean-deschamps",
+   "genres": [
+    "Rock",
+    "Metal"
+   ],
+   "billetterie": "https://www.infoconcert.com/concerts/concert-europe-carcassonne-1983553",
+   "ajoute_le": "2026-12-16"
   },
   {
    "id": "2027-07-16-ben-harper-carhaix",
@@ -1975,6 +2633,22 @@
    "ajoute_le": "2026-12-06"
   },
   {
+   "id": "2027-07-17-europe-saint-julien-en-genevois",
+   "date": "2027-07-17",
+   "heure": null,
+   "titre": "Guitare en Scène (13–17 juillet)",
+   "artistes": [
+    "europe"
+   ],
+   "salle": "guitare-en-scene",
+   "genres": [
+    "Rock",
+    "Metal"
+   ],
+   "billetterie": "https://www.guitare-en-scene.com/",
+   "ajoute_le": "2026-12-16"
+  },
+  {
    "id": "2027-07-18-placebo-carhaix",
    "date": "2027-07-18",
    "heure": null,
@@ -2004,6 +2678,22 @@
    ],
    "billetterie": "https://www.stadefrance.com",
    "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-07-21-charlotte-cardin-cannes",
+   "date": "2027-07-21",
+   "heure": "20:30",
+   "titre": null,
+   "artistes": [
+    "charlotte-cardin"
+   ],
+   "salle": "palais-des-festivals-grand-auditorium",
+   "genres": [
+    "Pop",
+    "R&B"
+   ],
+   "billetterie": "https://indiv.themisweb.fr/0614/fEventChoiceIsMade.aspx?idstructure=0614&idevent=1211",
+   "ajoute_le": "2026-12-16"
   },
   {
    "id": "2027-07-21-kool-the-gang-toulon",
@@ -2056,6 +2746,22 @@
    "ajoute_le": "2026-12-09"
   },
   {
+   "id": "2027-07-28-jean-louis-aubert-carcassonne",
+   "date": "2027-07-28",
+   "heure": "21:30",
+   "titre": "Festival de Carcassonne",
+   "artistes": [
+    "jean-louis-aubert"
+   ],
+   "salle": "theatre-jean-deschamps",
+   "genres": [
+    "Rock",
+    "Chanson française"
+   ],
+   "billetterie": "https://festivaldecarcassonne.fr/manifestations/jean-louis-aubert",
+   "ajoute_le": "2026-12-16"
+  },
+  {
    "id": "2027-07-30-zz-top-gignac",
    "date": "2027-07-30",
    "heure": null,
@@ -2097,12 +2803,30 @@
    "ajoute_le": "2026-12-06"
   },
   {
+   "id": "2027-08-01-julian-marley-nice",
+   "date": "2027-08-01",
+   "heure": "20:00",
+   "titre": null,
+   "artistes": [
+    "julian-marley"
+   ],
+   "salle": "theatre-de-verdure",
+   "genres": [
+    "Reggae"
+   ],
+   "billetterie": "https://www.infoconcert.com/concerts/concert-julian-marley-nice-1980711",
+   "ajoute_le": "2026-12-16"
+  },
+  {
    "id": "2027-08-06-novah-cannes",
    "date": "2027-08-06",
-   "heure": null,
+   "heure": "14:00",
    "titre": "Les Plages Électroniques (6–8 août)",
    "artistes": [
-    "novah"
+    "paul-kalkbrenner",
+    "novah",
+    "miss-monique",
+    "onlynumbers"
    ],
    "salle": "plages-electroniques-palais-des-festivals",
    "genres": [
@@ -2112,12 +2836,29 @@
    "ajoute_le": "2026-12-09"
   },
   {
-   "id": "2027-08-08-hugel-cannes",
-   "date": "2027-08-08",
-   "heure": null,
+   "id": "2027-08-07-solomun-cannes",
+   "date": "2027-08-07",
+   "heure": "14:00",
    "titre": "Les Plages Électroniques (6–8 août)",
    "artistes": [
-    "hugel"
+    "solomun",
+    "nikolina"
+   ],
+   "salle": "plages-electroniques-palais-des-festivals",
+   "genres": [
+    "Électro"
+   ],
+   "billetterie": "https://www.plages-electroniques.com/tickets/",
+   "ajoute_le": "2026-12-16"
+  },
+  {
+   "id": "2027-08-08-hugel-cannes",
+   "date": "2027-08-08",
+   "heure": "14:00",
+   "titre": "Les Plages Électroniques (6–8 août)",
+   "artistes": [
+    "hugel",
+    "creeds"
    ],
    "salle": "plages-electroniques-palais-des-festivals",
    "genres": [
@@ -2151,13 +2892,27 @@
     "the-hu",
     "cavalera",
     "eluveitie",
-    "devildriver"
+    "devildriver",
+    "make-them-suffer",
+    "shadow-of-intent",
+    "svdden-death",
+    "slomosa",
+    "blackwater-holylight",
+    "grima",
+    "villagers-of-ioannina-city",
+    "holy-fawn",
+    "agriculture",
+    "heavy-lungs",
+    "glowsun"
    ],
    "salle": "motocultor-kerampuilh",
    "genres": [
     "Metal",
     "Musiques du monde",
-    "Folk"
+    "Folk",
+    "Électro",
+    "Rock",
+    "Punk"
    ],
    "billetterie": "https://www.motocultor-festival.com",
    "ajoute_le": "2026-12-09"
@@ -2178,6 +2933,42 @@
    "ajoute_le": "2026-12-09"
   },
   {
+   "id": "2027-08-20-avatar-carhaix",
+   "date": "2027-08-20",
+   "heure": null,
+   "titre": "Motocultor (19–22 août)",
+   "artistes": [
+    "avatar",
+    "saxon",
+    "gogol-bordello",
+    "rhapsody-of-fire",
+    "madball",
+    "marduk",
+    "nile",
+    "the-ocean",
+    "russian-circles",
+    "i-am-morbid",
+    "equilibrium",
+    "the-browning",
+    "the-rumjacks",
+    "vctms",
+    "1914",
+    "and-so-i-watch-you-from-afar",
+    "the-prestige",
+    "les-chants-de-nihil"
+   ],
+   "salle": "motocultor-kerampuilh",
+   "genres": [
+    "Metal",
+    "Punk",
+    "Musiques du monde",
+    "Rock",
+    "Folk"
+   ],
+   "billetterie": "https://www.motocultor-festival.com",
+   "ajoute_le": "2026-12-16"
+  },
+  {
    "id": "2027-08-21-alestorm-carhaix",
    "date": "2027-08-21",
    "heure": null,
@@ -2187,15 +2978,47 @@
     "katatonia",
     "dark-funeral",
     "igorrr",
-    "kanonenfieber"
+    "kanonenfieber",
+    "gloryhammer",
+    "turbonegro",
+    "agnostic-front",
+    "prong",
+    "sylosis",
+    "the-acacia-strain",
+    "get-the-shot",
+    "lion-s-law",
+    "les-garcons-bouchers",
+    "john-bush",
+    "non-est-deus",
+    "kanine",
+    "gorod",
+    "killus",
+    "mucky-pup"
    ],
    "salle": "motocultor-kerampuilh",
    "genres": [
     "Metal",
-    "Électro"
+    "Électro",
+    "Rock",
+    "Punk"
    ],
    "billetterie": "https://www.motocultor-festival.com",
    "ajoute_le": "2026-12-09"
+  },
+  {
+   "id": "2027-08-21-mosimann-charleville-mezieres",
+   "date": "2027-08-21",
+   "heure": null,
+   "titre": "Cabaret Vert (19–22 août)",
+   "artistes": [
+    "mosimann"
+   ],
+   "salle": "cabaret-vert-square-bayard",
+   "genres": [
+    "Électro"
+   ],
+   "billetterie": "https://www.cabaretvert.com",
+   "ajoute_le": "2026-12-16"
   },
   {
    "id": "2027-08-22-helloween-carhaix",
@@ -2207,12 +3030,28 @@
     "halestorm",
     "hypocrisy",
     "flotsam-and-jetsam",
-    "wind-rose"
+    "wind-rose",
+    "atreyu",
+    "novelists",
+    "malevolence",
+    "peelingflesh",
+    "any-given-day",
+    "suicidal-angels",
+    "conan",
+    "my-sleeping-karma",
+    "sons-of-arrakis",
+    "dirty-sound-magnet",
+    "secret-chiefs-3",
+    "houle",
+    "mourir",
+    "godsleep",
+    "witchorious"
    ],
    "salle": "motocultor-kerampuilh",
    "genres": [
     "Metal",
-    "Rock"
+    "Rock",
+    "Musiques du monde"
    ],
    "billetterie": "https://www.motocultor-festival.com",
    "ajoute_le": "2026-12-06"
@@ -2230,7 +3069,7 @@
     "Variété française",
     "Hommage"
    ],
-   "billetterie": "https://www.songkick.com/concerts/42991044-generation-celine-at-palais-nikaia",
+   "billetterie": "https://www.nikaia.fr/programmation/generation-celine-1",
    "ajoute_le": "2026-12-06"
   },
   {
@@ -2266,7 +3105,7 @@
   {
    "id": "2027-10-08-michel-polnareff-nice",
    "date": "2027-10-08",
-   "heure": null,
+   "heure": "20:00",
    "titre": "Ze Goodbye Tour",
    "artistes": [
     "michel-polnareff"
@@ -2276,13 +3115,13 @@
     "Variété française",
     "Pop"
    ],
-   "billetterie": "https://www.songkick.com/concerts/43555861-michel-polnareff-at-palais-nikaia",
+   "billetterie": "https://www.nikaia.fr/programmation/michel-polnareff-2027",
    "ajoute_le": "2026-12-09"
   },
   {
    "id": "2027-10-16-bernard-lavilliers-nice",
    "date": "2027-10-16",
-   "heure": null,
+   "heure": "20:00",
    "titre": "Tournée 2027",
    "artistes": [
     "bernard-lavilliers"
@@ -2298,7 +3137,7 @@
   {
    "id": "2027-10-16-gilbert-montagne-le-cannet",
    "date": "2027-10-16",
-   "heure": null,
+   "heure": "20:30",
    "titre": null,
    "artistes": [
     "gilbert-montagne"
@@ -2327,9 +3166,24 @@
    "ajoute_le": "2026-12-09"
   },
   {
+   "id": "2027-10-25-mosimann-nice",
+   "date": "2027-10-25",
+   "heure": "20:00",
+   "titre": "Dream Tour",
+   "artistes": [
+    "mosimann"
+   ],
+   "salle": "palais-nikaia",
+   "genres": [
+    "Électro"
+   ],
+   "billetterie": "https://www.nikaia.fr/programmation/mosimann-2027",
+   "ajoute_le": "2026-12-16"
+  },
+  {
    "id": "2027-10-29-helene-segara-le-cannet",
    "date": "2027-10-29",
-   "heure": null,
+   "heure": "20:30",
    "titre": null,
    "artistes": [
     "helene-segara"
@@ -2344,7 +3198,7 @@
   {
    "id": "2027-11-05-jok-air-nice",
    "date": "2027-11-05",
-   "heure": null,
+   "heure": "20:00",
    "titre": null,
    "artistes": [
     "jok-air"
@@ -2353,7 +3207,7 @@
    "genres": [
     "Rap"
    ],
-   "billetterie": "https://www.songkick.com/concerts/43429727-jokair-at-palais-nikaia",
+   "billetterie": "https://www.nikaia.fr/programmation/jok-air-2027",
    "ajoute_le": "2026-12-06"
   },
   {
@@ -2374,7 +3228,7 @@
   {
    "id": "2027-11-06-marine-le-cannet",
    "date": "2027-11-06",
-   "heure": null,
+   "heure": "20:30",
    "titre": null,
    "artistes": [
     "marine"
@@ -2389,7 +3243,7 @@
   {
    "id": "2027-11-12-patrick-fiori-nice",
    "date": "2027-11-12",
-   "heure": null,
+   "heure": "20:00",
    "titre": null,
    "artistes": [
     "patrick-fiori"
@@ -2404,7 +3258,7 @@
   {
    "id": "2027-11-18-eddy-de-pretto-nice",
    "date": "2027-11-18",
-   "heure": null,
+   "heure": "20:00",
    "titre": null,
    "artistes": [
     "eddy-de-pretto"
@@ -2430,13 +3284,44 @@
     "Rock",
     "Hommage"
    ],
-   "billetterie": "https://www.songkick.com/concerts/43358734-covertramp-at-palais-nikaia",
+   "billetterie": "https://nikaia.fr/programmation/covertramp-2027",
    "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-12-17-forever-90-s-nice",
+   "date": "2027-12-17",
+   "heure": "20:00",
+   "titre": null,
+   "artistes": [
+    "forever-90-s"
+   ],
+   "salle": "palais-nikaia",
+   "genres": [
+    "Pop"
+   ],
+   "billetterie": "https://www.infoconcert.com/concerts/concert-forever-90s-nice-1978037",
+   "ajoute_le": "2026-12-16"
+  },
+  {
+   "id": "2028-01-07-robot-rock-alive-nice",
+   "date": "2028-01-07",
+   "heure": "20:00",
+   "titre": null,
+   "artistes": [
+    "robot-rock-alive"
+   ],
+   "salle": "palais-nikaia",
+   "genres": [
+    "Hommage",
+    "Électro"
+   ],
+   "billetterie": "https://www.nikaia.fr/programmation/robot-rock-alive-2028",
+   "ajoute_le": "2026-12-16"
   },
   {
    "id": "2028-01-07-generation-celine-le-cannet",
    "date": "2028-01-07",
-   "heure": null,
+   "heure": "20:30",
    "titre": null,
    "artistes": [
     "generation-celine"
@@ -2450,9 +3335,25 @@
    "ajoute_le": "2026-12-06"
   },
   {
+   "id": "2028-01-12-forever-tribute-michael-jackson-nice",
+   "date": "2028-01-12",
+   "heure": "20:00",
+   "titre": null,
+   "artistes": [
+    "forever-tribute-michael-jackson"
+   ],
+   "salle": "palais-nikaia",
+   "genres": [
+    "Hommage",
+    "Pop"
+   ],
+   "billetterie": "https://www.nikaia.fr/programmation/forever-king-of-pop-2028",
+   "ajoute_le": "2026-12-16"
+  },
+  {
    "id": "2028-01-30-nathalie-lermitte-le-cannet",
    "date": "2028-01-30",
-   "heure": null,
+   "heure": "17:00",
    "titre": null,
    "artistes": [
     "nathalie-lermitte"
@@ -2467,7 +3368,7 @@
   {
    "id": "2028-02-20-era-nice",
    "date": "2028-02-20",
-   "heure": null,
+   "heure": "19:00",
    "titre": null,
    "artistes": [
     "era"
@@ -2476,13 +3377,13 @@
    "genres": [
     "Pop"
    ],
-   "billetterie": "https://www.songkick.com/concerts/43252470-era-at-palais-nikaia",
+   "billetterie": "https://www.nikaia.fr/programmation/era-3",
    "ajoute_le": "2026-12-06"
   },
   {
    "id": "2028-03-04-goldmen-nice",
    "date": "2028-03-04",
-   "heure": null,
+   "heure": "20:00",
    "titre": null,
    "artistes": [
     "goldmen"
@@ -2492,7 +3393,7 @@
     "Hommage",
     "Variété française"
    ],
-   "billetterie": "https://www.songkick.com/concerts/43073907-goldmen-at-palais-nikaia",
+   "billetterie": "https://www.nikaia.fr/programmation/goldmen-1",
    "ajoute_le": "2026-12-06"
   },
   {
@@ -2530,15 +3431,17 @@
   {
    "id": "2028-06-16-vitaa-nice",
    "date": "2028-06-16",
-   "heure": null,
+   "heure": "20:00",
    "titre": null,
    "artistes": [
-    "vitaa"
+    "vitaa",
+    "slimane"
    ],
    "salle": "palais-nikaia",
    "genres": [
     "Pop",
-    "R&B"
+    "R&B",
+    "Variété française"
    ],
    "billetterie": "https://www.songkick.com/concerts/43540535-vitaa-at-palais-nikaia",
    "ajoute_le": "2026-12-09"
@@ -2549,12 +3452,14 @@
    "heure": null,
    "titre": null,
    "artistes": [
-    "vitaa"
+    "vitaa",
+    "slimane"
    ],
    "salle": "palais-nikaia",
    "genres": [
     "Pop",
-    "R&B"
+    "R&B",
+    "Variété française"
    ],
    "billetterie": "https://www.songkick.com/concerts/43540534-vitaa-at-palais-nikaia",
    "ajoute_le": "2026-12-09"
@@ -2607,13 +3512,6 @@
     "Rock"
    ],
    "bio": "Chanteuse américaine de blues-rock à la voix brute."
-  },
-  "brodinski": {
-   "nom": "Brodinski",
-   "genres": [
-    "Électro"
-   ],
-   "bio": "DJ et producteur français, entre techno et rap."
   },
   "brooklyn-funk-essentials": {
    "nom": "Brooklyn Funk Essentials",
@@ -2939,13 +3837,6 @@
    ],
    "bio": "Rappeur français."
   },
-  "louis-winsberg": {
-   "nom": "Louis Winsberg",
-   "genres": [
-    "Jazz"
-   ],
-   "bio": "Guitariste de jazz français, entre jazz, flamenco et musiques du monde."
-  },
   "lucenzo": {
    "nom": "Lucenzo",
    "genres": [
@@ -2983,13 +3874,6 @@
    ],
    "bio": "Trio autrichien de rock progressif et psyché."
   },
-  "mungo-s-hi-fi": {
-   "nom": "Mungo's Hi Fi",
-   "genres": [
-    "Reggae"
-   ],
-   "bio": "Sound system écossais de reggae et dub."
-  },
   "muse": {
    "nom": "Muse",
    "genres": [
@@ -3003,14 +3887,6 @@
     "Variété française"
    ],
    "bio": "Chanteuse de comédies musicales."
-  },
-  "nicole-slack-jones": {
-   "nom": "Nicole Slack Jones",
-   "genres": [
-    "Gospel",
-    "Soul"
-   ],
-   "bio": "Chanteuse de gospel et soul américaine."
   },
   "ninho": {
    "nom": "Ninho",
@@ -3091,14 +3967,6 @@
     "Rock"
    ],
    "bio": "Groupe de rock alternatif britannique mené par Brian Molko, 30 ans de carrière."
-  },
-  "pony-pony-run-run": {
-   "nom": "Pony Pony Run Run",
-   "genres": [
-    "Pop",
-    "Électro"
-   ],
-   "bio": "Groupe nantais d'électro-pop, connu pour « Hey You »."
   },
   "rabih-abou-khalil": {
    "nom": "Rabih Abou-Khalil",
@@ -3240,13 +4108,6 @@
     "Reggae"
    ],
    "bio": "Groupe de reggae britannique, auteur de « Red Red Wine »."
-  },
-  "venin-carmin": {
-   "nom": "Venin Carmin",
-   "genres": [
-    "Rock"
-   ],
-   "bio": null
   },
   "veronic-dicaire": {
    "nom": "Veronic DiCaire",
@@ -3760,6 +4621,1096 @@
     "Rock"
    ],
    "bio": "Groupe de rock belge."
+  },
+  "fat-cat": {
+   "nom": "Fat Cat",
+   "genres": [],
+   "bio": null
+  },
+  "klt": {
+   "nom": "KLT",
+   "genres": [],
+   "bio": null
+  },
+  "alice-chahbazian": {
+   "nom": "Alice Chahbazian",
+   "genres": [],
+   "bio": null
+  },
+  "gospel-dream": {
+   "nom": "Gospel Dream",
+   "genres": [
+    "Gospel"
+   ],
+   "bio": "Formation de gospel, en tournée dans les églises de la région."
+  },
+  "stella-peel": {
+   "nom": "Stella Peel",
+   "genres": [],
+   "bio": null
+  },
+  "tessina": {
+   "nom": "Tessina",
+   "genres": [],
+   "bio": null
+  },
+  "old-ships": {
+   "nom": "Old Ships",
+   "genres": [],
+   "bio": null
+  },
+  "michael-the-show": {
+   "nom": "Michael The Show",
+   "genres": [
+    "Hommage",
+    "Pop"
+   ],
+   "bio": "Spectacle hommage à Michael Jackson."
+  },
+  "les-solistes-de-monaco": {
+   "nom": "Les Solistes de Monaco",
+   "genres": [
+    "Classique"
+   ],
+   "bio": null
+  },
+  "les-voix-d-arsis": {
+   "nom": "Les Voix d'Arsis",
+   "genres": [
+    "Classique"
+   ],
+   "bio": null
+  },
+  "the-jazz-room": {
+   "nom": "The Jazz Room",
+   "genres": [
+    "Jazz"
+   ],
+   "bio": "Série de concerts consacrés aux grandes figures et aux lieux du jazz."
+  },
+  "shalosh": {
+   "nom": "Shalosh",
+   "genres": [
+    "Jazz"
+   ],
+   "bio": "Trio israélien de jazz mené par le pianiste Gadi Stern."
+  },
+  "charlelie-couture": {
+   "nom": "CharlÉlie Couture",
+   "genres": [
+    "Chanson française",
+    "Rock"
+   ],
+   "bio": "Chanteur et plasticien français, connu pour « Comme un avion sans ailes »."
+  },
+  "akeem-garrison": {
+   "nom": "Akeem Garrison",
+   "genres": [],
+   "bio": null
+  },
+  "lords-of-the-sound": {
+   "nom": "Lords of the Sound",
+   "genres": [
+    "Musique de film",
+    "Classique"
+   ],
+   "bio": "Orchestre symphonique ukrainien spécialisé dans les musiques de films."
+  },
+  "hiba-tawaji": {
+   "nom": "Hiba Tawaji",
+   "genres": [
+    "Musiques du monde",
+    "Pop"
+   ],
+   "bio": "Chanteuse libanaise, révélée en France par « The Voice »."
+  },
+  "ibrahim-maalouf": {
+   "nom": "Ibrahim Maalouf",
+   "genres": [
+    "Jazz",
+    "Musiques du monde"
+   ],
+   "bio": "Trompettiste franco-libanais, figure du jazz métissé."
+  },
+  "the-world-of-queen": {
+   "nom": "The World of Queen",
+   "genres": [
+    "Hommage",
+    "Rock"
+   ],
+   "bio": "Spectacle hommage à Queen mené par Fred Caramia."
+  },
+  "la-caja-negra": {
+   "nom": "La Caja Negra",
+   "genres": [],
+   "bio": null
+  },
+  "avalon-bloom": {
+   "nom": "Avalon Bloom",
+   "genres": [],
+   "bio": null
+  },
+  "k-pop-forever": {
+   "nom": "K-Pop Forever",
+   "genres": [
+    "Hommage",
+    "Pop"
+   ],
+   "bio": "Spectacle hommage aux tubes de la K-pop."
+  },
+  "sdm": {
+   "nom": "SDM",
+   "genres": [
+    "Rap"
+   ],
+   "bio": "Rappeur français de Clamart, auteur de « Bolide allemand »."
+  },
+  "gregory-privat": {
+   "nom": "Grégory Privat",
+   "genres": [
+    "Jazz"
+   ],
+   "bio": "Pianiste de jazz martiniquais."
+  },
+  "oria": {
+   "nom": "Oria",
+   "genres": [],
+   "bio": null
+  },
+  "dire-straits-reload": {
+   "nom": "Dire Straits Reload",
+   "genres": [
+    "Hommage",
+    "Rock"
+   ],
+   "bio": "Groupe hommage à Dire Straits."
+  },
+  "nice-jazz-orchestra": {
+   "nom": "Nice Jazz Orchestra",
+   "genres": [
+    "Jazz"
+   ],
+   "bio": "Grand orchestre de jazz niçois."
+  },
+  "vipers-queen": {
+   "nom": "Vipers Queen",
+   "genres": [
+    "Pop"
+   ],
+   "bio": null
+  },
+  "night-fever": {
+   "nom": "Night Fever",
+   "genres": [
+    "Hommage",
+    "Pop"
+   ],
+   "bio": "Spectacle hommage aux Bee Gees."
+  },
+  "pzk": {
+   "nom": "PZK",
+   "genres": [
+    "Rap",
+    "Pop"
+   ],
+   "bio": "Groupe de rap festif français, connu pour « Les filles adorent »."
+  },
+  "linkup": {
+   "nom": "Linkup",
+   "genres": [
+    "Pop"
+   ],
+   "bio": "Boys band français issu de « Popstars »."
+  },
+  "diadem-s": {
+   "nom": "Diadem's",
+   "genres": [
+    "R&B",
+    "Pop"
+   ],
+   "bio": "Girls band français issu de « Popstars »."
+  },
+  "slai": {
+   "nom": "Slaï",
+   "genres": [
+    "Musiques du monde",
+    "R&B"
+   ],
+   "bio": "Chanteur de zouk guadeloupéen, connu pour « Flamme »."
+  },
+  "tribal-king": {
+   "nom": "Tribal King",
+   "genres": [
+    "Pop",
+    "Musiques urbaines"
+   ],
+   "bio": "Duo français connu pour le tube « Façon Sex »."
+  },
+  "marc-antoine": {
+   "nom": "Marc Antoine",
+   "genres": [
+    "R&B"
+   ],
+   "bio": "Chanteur de R&B québécois."
+  },
+  "emma-daumas": {
+   "nom": "Emma Daumas",
+   "genres": [
+    "Chanson française",
+    "Pop"
+   ],
+   "bio": "Chanteuse française révélée par la « Star Academy »."
+  },
+  "kamini": {
+   "nom": "Kamini",
+   "genres": [
+    "Rap"
+   ],
+   "bio": "Rappeur français connu pour « Marly-Gomont »."
+  },
+  "melody-gardot": {
+   "nom": "Melody Gardot",
+   "genres": [
+    "Jazz",
+    "Blues"
+   ],
+   "bio": "Chanteuse et pianiste américaine de jazz, née dans le New Jersey."
+  },
+  "charlotte-cardin": {
+   "nom": "Charlotte Cardin",
+   "genres": [
+    "Pop",
+    "R&B"
+   ],
+   "bio": "Chanteuse montréalaise entre pop, R&B et jazz."
+  },
+  "julian-marley": {
+   "nom": "Julian Marley",
+   "genres": [
+    "Reggae"
+   ],
+   "bio": "Chanteur de reggae anglo-jamaïcain, fils de Bob Marley."
+  },
+  "paul-kalkbrenner": {
+   "nom": "Paul Kalkbrenner",
+   "genres": [
+    "Électro"
+   ],
+   "bio": "DJ et producteur allemand de techno, connu pour « Sky and Sand »."
+  },
+  "miss-monique": {
+   "nom": "Miss Monique",
+   "genres": [
+    "Électro"
+   ],
+   "bio": "DJ ukrainienne de progressive house."
+  },
+  "onlynumbers": {
+   "nom": "Onlynumbers",
+   "genres": [
+    "Électro"
+   ],
+   "bio": null
+  },
+  "creeds": {
+   "nom": "Creeds",
+   "genres": [
+    "Électro"
+   ],
+   "bio": "DJ français de techno, auteur de « Push Up »."
+  },
+  "solomun": {
+   "nom": "Solomun",
+   "genres": [
+    "Électro"
+   ],
+   "bio": "DJ et producteur germano-bosnien de house, résident à Ibiza."
+  },
+  "nikolina": {
+   "nom": "Nikolina",
+   "genres": [
+    "Électro"
+   ],
+   "bio": null
+  },
+  "mosimann": {
+   "nom": "Mosimann",
+   "genres": [
+    "Électro"
+   ],
+   "bio": "DJ, producteur et chanteur suisse, vainqueur de la « Star Academy » en 2008."
+  },
+  "forever-90-s": {
+   "nom": "Forever 90's",
+   "genres": [
+    "Pop"
+   ],
+   "bio": "Tournée consacrée aux tubes des années 90."
+  },
+  "robot-rock-alive": {
+   "nom": "Robot Rock Alive",
+   "genres": [
+    "Hommage",
+    "Électro"
+   ],
+   "bio": "Spectacle hommage à Daft Punk."
+  },
+  "slimane": {
+   "nom": "Slimane",
+   "genres": [
+    "Pop",
+    "Variété française"
+   ],
+   "bio": "Chanteur français, vainqueur de « The Voice » en 2016."
+  },
+  "paul-personne": {
+   "nom": "Paul Personne",
+   "genres": [
+    "Blues",
+    "Rock"
+   ],
+   "bio": "Guitariste et chanteur français de blues rock."
+  },
+  "the-pogues": {
+   "nom": "The Pogues",
+   "genres": [
+    "Rock",
+    "Folk",
+    "Punk"
+   ],
+   "bio": "Groupe celtic punk londonien, auteur de « Fairytale of New York »."
+  },
+  "levellers": {
+   "nom": "Levellers",
+   "genres": [
+    "Rock",
+    "Folk"
+   ],
+   "bio": "Groupe anglais de folk rock originaire de Brighton."
+  },
+  "dexys-midnight-runners": {
+   "nom": "Dexys Midnight Runners",
+   "genres": [
+    "Rock",
+    "Soul"
+   ],
+   "bio": "Groupe anglais, auteur de « Come On Eileen »."
+  },
+  "tetes-raides": {
+   "nom": "Têtes Raides",
+   "genres": [
+    "Chanson française",
+    "Rock"
+   ],
+   "bio": "Groupe français de chanson aux accents rock."
+  },
+  "steve-n-seagulls": {
+   "nom": "Steve 'n' Seagulls",
+   "genres": [
+    "Folk",
+    "Rock"
+   ],
+   "bio": "Groupe finlandais qui reprend le hard rock en version bluegrass."
+  },
+  "alice-cooper": {
+   "nom": "Alice Cooper",
+   "genres": [
+    "Rock",
+    "Metal"
+   ],
+   "bio": "Chanteur américain, pionnier du shock rock."
+  },
+  "jayler": {
+   "nom": "Jayler",
+   "genres": [
+    "Rock"
+   ],
+   "bio": null
+  },
+  "lynyrd-skynyrd": {
+   "nom": "Lynyrd Skynyrd",
+   "genres": [
+    "Rock"
+   ],
+   "bio": "Groupe américain de rock sudiste, auteur de « Sweet Home Alabama »."
+  },
+  "calvin-harris": {
+   "nom": "Calvin Harris",
+   "genres": [
+    "Électro"
+   ],
+   "bio": "DJ et producteur écossais, auteur de « Summer » et « Feel So Close »."
+  },
+  "two-door-cinema-club": {
+   "nom": "Two Door Cinema Club",
+   "genres": [
+    "Rock",
+    "Électro"
+   ],
+   "bio": "Groupe d'indie rock nord-irlandais."
+  },
+  "chalk": {
+   "nom": "Chalk",
+   "genres": [
+    "Rock",
+    "Électro"
+   ],
+   "bio": "Groupe post-punk de Belfast."
+  },
+  "foals": {
+   "nom": "Foals",
+   "genres": [
+    "Rock"
+   ],
+   "bio": "Groupe d'indie rock d'Oxford."
+  },
+  "i-hate-models": {
+   "nom": "I Hate Models",
+   "genres": [
+    "Électro"
+   ],
+   "bio": "DJ et producteur français de techno."
+  },
+  "dub-inc": {
+   "nom": "Dub Inc",
+   "genres": [
+    "Reggae"
+   ],
+   "bio": "Groupe de reggae stéphanois."
+  },
+  "boys-noize": {
+   "nom": "Boys Noize",
+   "genres": [
+    "Électro"
+   ],
+   "bio": "DJ et producteur allemand de techno et electro."
+  },
+  "french-79": {
+   "nom": "French 79",
+   "genres": [
+    "Électro"
+   ],
+   "bio": "Producteur électro marseillais."
+  },
+  "ofenbach": {
+   "nom": "Ofenbach",
+   "genres": [
+    "Électro"
+   ],
+   "bio": "Duo électro français, auteur de « Be Mine »."
+  },
+  "oscar-and-the-wolf": {
+   "nom": "Oscar and the Wolf",
+   "genres": [
+    "Pop",
+    "Électro"
+   ],
+   "bio": "Projet électro-pop du chanteur belge Max Colombie."
+  },
+  "sebastien-tellier": {
+   "nom": "Sébastien Tellier",
+   "genres": [
+    "Électro",
+    "Pop"
+   ],
+   "bio": "Musicien français, auteur de « La Ritournelle »."
+  },
+  "skip-the-use": {
+   "nom": "Skip the Use",
+   "genres": [
+    "Rock"
+   ],
+   "bio": "Groupe de rock français originaire de Lille."
+  },
+  "ultra-vomit": {
+   "nom": "Ultra Vomit",
+   "genres": [
+    "Metal"
+   ],
+   "bio": "Groupe nantais de metal parodique."
+  },
+  "bunt": {
+   "nom": "Bunt.",
+   "genres": [
+    "Électro"
+   ],
+   "bio": "DJ et producteur allemand."
+  },
+  "turnstile": {
+   "nom": "Turnstile",
+   "genres": [
+    "Punk",
+    "Rock"
+   ],
+   "bio": "Groupe de punk hardcore de Baltimore."
+  },
+  "interpol": {
+   "nom": "Interpol",
+   "genres": [
+    "Rock"
+   ],
+   "bio": "Groupe de rock new-yorkais."
+  },
+  "cassius": {
+   "nom": "Cassius",
+   "genres": [
+    "Électro"
+   ],
+   "bio": "Duo français, pilier de la French touch."
+  },
+  "high-vis": {
+   "nom": "High Vis",
+   "genres": [
+    "Punk",
+    "Rock"
+   ],
+   "bio": "Groupe post-hardcore londonien."
+  },
+  "westside-cowboy": {
+   "nom": "Westside Cowboy",
+   "genres": [
+    "Rock"
+   ],
+   "bio": null
+  },
+  "martin-garrix": {
+   "nom": "Martin Garrix",
+   "genres": [
+    "Électro"
+   ],
+   "bio": "DJ et producteur néerlandais, auteur de « Animals »."
+  },
+  "editors": {
+   "nom": "Editors",
+   "genres": [
+    "Rock"
+   ],
+   "bio": "Groupe de rock britannique originaire de Birmingham."
+  },
+  "paledusk": {
+   "nom": "Paledusk",
+   "genres": [
+    "Metal"
+   ],
+   "bio": "Groupe de metalcore japonais."
+  },
+  "gurriers": {
+   "nom": "Gurriers",
+   "genres": [
+    "Punk",
+    "Rock"
+   ],
+   "bio": "Groupe post-punk de Dublin."
+  },
+  "violet-grohl": {
+   "nom": "Violet Grohl",
+   "genres": [
+    "Rock"
+   ],
+   "bio": "Chanteuse américaine de rock, fille de Dave Grohl."
+  },
+  "caesaria": {
+   "nom": "Caesaria",
+   "genres": [
+    "Rock"
+   ],
+   "bio": null
+  },
+  "pixies": {
+   "nom": "Pixies",
+   "genres": [
+    "Rock"
+   ],
+   "bio": "Groupe de rock alternatif de Boston, auteur de « Where Is My Mind? »."
+  },
+  "jungle": {
+   "nom": "Jungle",
+   "genres": [
+    "Électro",
+    "Soul",
+    "Funk"
+   ],
+   "bio": "Groupe londonien de néo-soul et de funk électronique."
+  },
+  "kreator": {
+   "nom": "Kreator",
+   "genres": [
+    "Metal"
+   ],
+   "bio": "Groupe allemand de thrash metal."
+  },
+  "annisokay": {
+   "nom": "Annisokay",
+   "genres": [
+    "Metal"
+   ],
+   "bio": "Groupe allemand de metalcore."
+  },
+  "ten56": {
+   "nom": "Ten56.",
+   "genres": [
+    "Metal"
+   ],
+   "bio": "Groupe français de deathcore."
+  },
+  "bukowski": {
+   "nom": "Bukowski",
+   "genres": [
+    "Rock",
+    "Metal"
+   ],
+   "bio": "Groupe de rock parisien."
+  },
+  "santana": {
+   "nom": "Santana",
+   "genres": [
+    "Rock",
+    "Musiques du monde"
+   ],
+   "bio": "Groupe de rock latino mené par le guitariste Carlos Santana."
+  },
+  "satchvai-band": {
+   "nom": "SatchVai Band",
+   "genres": [
+    "Rock",
+    "Metal"
+   ],
+   "bio": "Groupe des guitaristes Joe Satriani et Steve Vai."
+  },
+  "europe": {
+   "nom": "Europe",
+   "genres": [
+    "Rock",
+    "Metal"
+   ],
+   "bio": "Groupe suédois de hard rock, auteur de « The Final Countdown »."
+  },
+  "make-them-suffer": {
+   "nom": "Make Them Suffer",
+   "genres": [
+    "Metal"
+   ],
+   "bio": null
+  },
+  "shadow-of-intent": {
+   "nom": "Shadow of Intent",
+   "genres": [
+    "Metal"
+   ],
+   "bio": null
+  },
+  "svdden-death": {
+   "nom": "SVDDEN DEATH",
+   "genres": [
+    "Électro"
+   ],
+   "bio": "Producteur américain de dubstep."
+  },
+  "slomosa": {
+   "nom": "Slomosa",
+   "genres": [
+    "Rock"
+   ],
+   "bio": "Groupe norvégien de stoner rock."
+  },
+  "blackwater-holylight": {
+   "nom": "Blackwater Holylight",
+   "genres": [
+    "Rock",
+    "Metal"
+   ],
+   "bio": null
+  },
+  "grima": {
+   "nom": "Grima",
+   "genres": [
+    "Metal"
+   ],
+   "bio": null
+  },
+  "villagers-of-ioannina-city": {
+   "nom": "Villagers of Ioannina City",
+   "genres": [
+    "Rock",
+    "Folk"
+   ],
+   "bio": "Groupe grec de stoner aux accents folk."
+  },
+  "holy-fawn": {
+   "nom": "Holy Fawn",
+   "genres": [
+    "Rock"
+   ],
+   "bio": null
+  },
+  "agriculture": {
+   "nom": "Agriculture",
+   "genres": [
+    "Metal"
+   ],
+   "bio": null
+  },
+  "heavy-lungs": {
+   "nom": "Heavy Lungs",
+   "genres": [
+    "Punk",
+    "Rock"
+   ],
+   "bio": null
+  },
+  "glowsun": {
+   "nom": "Glowsun",
+   "genres": [
+    "Rock"
+   ],
+   "bio": null
+  },
+  "avatar": {
+   "nom": "Avatar",
+   "genres": [
+    "Metal"
+   ],
+   "bio": "Groupe de metal suédois à l’univers théâtral."
+  },
+  "saxon": {
+   "nom": "Saxon",
+   "genres": [
+    "Metal"
+   ],
+   "bio": "Groupe britannique historique de heavy metal."
+  },
+  "gogol-bordello": {
+   "nom": "Gogol Bordello",
+   "genres": [
+    "Punk",
+    "Musiques du monde"
+   ],
+   "bio": "Groupe new-yorkais de punk tzigane."
+  },
+  "rhapsody-of-fire": {
+   "nom": "Rhapsody of Fire",
+   "genres": [
+    "Metal"
+   ],
+   "bio": "Groupe italien de metal symphonique."
+  },
+  "madball": {
+   "nom": "Madball",
+   "genres": [
+    "Punk",
+    "Metal"
+   ],
+   "bio": "Groupe de hardcore new-yorkais."
+  },
+  "marduk": {
+   "nom": "Marduk",
+   "genres": [
+    "Metal"
+   ],
+   "bio": "Groupe suédois de black metal."
+  },
+  "nile": {
+   "nom": "Nile",
+   "genres": [
+    "Metal"
+   ],
+   "bio": "Groupe américain de death metal inspiré par l’Égypte antique."
+  },
+  "the-ocean": {
+   "nom": "The Ocean",
+   "genres": [
+    "Metal"
+   ],
+   "bio": "Collectif allemand de post-metal."
+  },
+  "russian-circles": {
+   "nom": "Russian Circles",
+   "genres": [
+    "Metal",
+    "Rock"
+   ],
+   "bio": "Trio instrumental de Chicago."
+  },
+  "i-am-morbid": {
+   "nom": "I Am Morbid",
+   "genres": [
+    "Metal"
+   ],
+   "bio": "Groupe de death metal de David Vincent, ex-Morbid Angel."
+  },
+  "equilibrium": {
+   "nom": "Equilibrium",
+   "genres": [
+    "Metal"
+   ],
+   "bio": null
+  },
+  "the-browning": {
+   "nom": "The Browning",
+   "genres": [
+    "Metal"
+   ],
+   "bio": null
+  },
+  "the-rumjacks": {
+   "nom": "The Rumjacks",
+   "genres": [
+    "Punk",
+    "Folk"
+   ],
+   "bio": "Groupe australien de punk celtique."
+  },
+  "vctms": {
+   "nom": "VCTMS",
+   "genres": [
+    "Metal"
+   ],
+   "bio": null
+  },
+  "1914": {
+   "nom": "1914",
+   "genres": [
+    "Metal"
+   ],
+   "bio": null
+  },
+  "and-so-i-watch-you-from-afar": {
+   "nom": "And So I Watch You From Afar",
+   "genres": [
+    "Rock"
+   ],
+   "bio": "Groupe nord-irlandais de rock instrumental."
+  },
+  "the-prestige": {
+   "nom": "The Prestige",
+   "genres": [
+    "Punk",
+    "Metal"
+   ],
+   "bio": null
+  },
+  "les-chants-de-nihil": {
+   "nom": "Les Chants de Nihil",
+   "genres": [
+    "Metal"
+   ],
+   "bio": null
+  },
+  "gloryhammer": {
+   "nom": "Gloryhammer",
+   "genres": [
+    "Metal"
+   ],
+   "bio": null
+  },
+  "turbonegro": {
+   "nom": "Turbonegro",
+   "genres": [
+    "Rock",
+    "Punk"
+   ],
+   "bio": "Groupe norvégien de punk glam."
+  },
+  "agnostic-front": {
+   "nom": "Agnostic Front",
+   "genres": [
+    "Punk",
+    "Metal"
+   ],
+   "bio": "Groupe pionnier du hardcore new-yorkais."
+  },
+  "prong": {
+   "nom": "Prong",
+   "genres": [
+    "Metal"
+   ],
+   "bio": "Groupe américain de groove metal."
+  },
+  "sylosis": {
+   "nom": "Sylosis",
+   "genres": [
+    "Metal"
+   ],
+   "bio": null
+  },
+  "the-acacia-strain": {
+   "nom": "The Acacia Strain",
+   "genres": [
+    "Metal"
+   ],
+   "bio": null
+  },
+  "get-the-shot": {
+   "nom": "Get The Shot",
+   "genres": [
+    "Punk",
+    "Metal"
+   ],
+   "bio": null
+  },
+  "lion-s-law": {
+   "nom": "Lion's Law",
+   "genres": [
+    "Punk"
+   ],
+   "bio": null
+  },
+  "les-garcons-bouchers": {
+   "nom": "Les Garçons Bouchers",
+   "genres": [
+    "Punk",
+    "Rock"
+   ],
+   "bio": "Groupe français de punk des années 80."
+  },
+  "john-bush": {
+   "nom": "John Bush",
+   "genres": [
+    "Metal"
+   ],
+   "bio": "Chanteur américain, ex-Anthrax et Armored Saint."
+  },
+  "non-est-deus": {
+   "nom": "Non Est Deus",
+   "genres": [
+    "Metal"
+   ],
+   "bio": null
+  },
+  "kanine": {
+   "nom": "Kanine",
+   "genres": [
+    "Metal"
+   ],
+   "bio": null
+  },
+  "gorod": {
+   "nom": "Gorod",
+   "genres": [
+    "Metal"
+   ],
+   "bio": null
+  },
+  "killus": {
+   "nom": "Killus",
+   "genres": [
+    "Metal"
+   ],
+   "bio": null
+  },
+  "mucky-pup": {
+   "nom": "Mucky Pup",
+   "genres": [
+    "Punk",
+    "Metal"
+   ],
+   "bio": null
+  },
+  "atreyu": {
+   "nom": "Atreyu",
+   "genres": [
+    "Metal"
+   ],
+   "bio": null
+  },
+  "novelists": {
+   "nom": "Novelists",
+   "genres": [
+    "Metal"
+   ],
+   "bio": null
+  },
+  "malevolence": {
+   "nom": "Malevolence",
+   "genres": [
+    "Metal"
+   ],
+   "bio": null
+  },
+  "peelingflesh": {
+   "nom": "PeelingFlesh",
+   "genres": [
+    "Metal"
+   ],
+   "bio": null
+  },
+  "any-given-day": {
+   "nom": "Any Given Day",
+   "genres": [
+    "Metal"
+   ],
+   "bio": null
+  },
+  "suicidal-angels": {
+   "nom": "Suicidal Angels",
+   "genres": [
+    "Metal"
+   ],
+   "bio": "Groupe grec de thrash metal."
+  },
+  "conan": {
+   "nom": "Conan",
+   "genres": [
+    "Metal"
+   ],
+   "bio": null
+  },
+  "my-sleeping-karma": {
+   "nom": "My Sleeping Karma",
+   "genres": [
+    "Rock"
+   ],
+   "bio": "Groupe allemand de rock instrumental psychédélique."
+  },
+  "sons-of-arrakis": {
+   "nom": "Sons of Arrakis",
+   "genres": [
+    "Rock"
+   ],
+   "bio": null
+  },
+  "dirty-sound-magnet": {
+   "nom": "Dirty Sound Magnet",
+   "genres": [
+    "Rock"
+   ],
+   "bio": null
+  },
+  "secret-chiefs-3": {
+   "nom": "Secret Chiefs 3",
+   "genres": [
+    "Rock",
+    "Musiques du monde"
+   ],
+   "bio": null
+  },
+  "houle": {
+   "nom": "Houle",
+   "genres": [
+    "Metal"
+   ],
+   "bio": null
+  },
+  "mourir": {
+   "nom": "Mourir",
+   "genres": [
+    "Metal"
+   ],
+   "bio": null
+  },
+  "godsleep": {
+   "nom": "Godsleep",
+   "genres": [
+    "Rock"
+   ],
+   "bio": null
+  },
+  "witchorious": {
+   "nom": "Witchorious",
+   "genres": [
+    "Metal"
+   ],
+   "bio": null
   }
  },
  "salles": {
@@ -4032,6 +5983,108 @@
    "ville": "Charleville-Mézières",
    "dept": "08",
    "site": "https://www.cabaretvert.com"
+  },
+  "quartier-du-poulpe": {
+   "nom": "Le Quartier du Poulpe",
+   "ville": "Nice",
+   "dept": "06",
+   "site": null
+  },
+  "salle-lou-mesclun": {
+   "nom": "Salle Lou Mesclun",
+   "ville": "Nice",
+   "dept": "06",
+   "site": null
+  },
+  "salle-blackbox": {
+   "nom": "Salle Blackbox",
+   "ville": "Nice",
+   "dept": "06",
+   "site": null
+  },
+  "eglise-saint-jacques-le-majeur": {
+   "nom": "Église Saint-Jacques-le-Majeur",
+   "ville": "La Colle-sur-Loup",
+   "dept": "06",
+   "site": null
+  },
+  "eglise-saint-joseph": {
+   "nom": "Église Saint-Joseph",
+   "ville": "Saint-Laurent-du-Var",
+   "dept": "06",
+   "site": null
+  },
+  "eglise-saint-marc": {
+   "nom": "Église Saint-Marc",
+   "ville": "Nice",
+   "dept": "06",
+   "site": null
+  },
+  "casino-terrazur": {
+   "nom": "Casino Terrazur",
+   "ville": "Cagnes-sur-Mer",
+   "dept": "06",
+   "site": null
+  },
+  "theatre-du-rouret": {
+   "nom": "Théâtre municipal du Rouret",
+   "ville": "Le Rouret",
+   "dept": "06",
+   "site": null
+  },
+  "theatre-de-la-cite": {
+   "nom": "Théâtre de la Cité",
+   "ville": "Nice",
+   "dept": "06",
+   "site": null
+  },
+  "casino-barriere-le-ruhl": {
+   "nom": "Casino Barrière Le Ruhl",
+   "ville": "Nice",
+   "dept": "06",
+   "site": null
+  },
+  "salle-grappelli": {
+   "nom": "Salle Grappelli",
+   "ville": "Nice",
+   "dept": "06",
+   "site": null
+  },
+  "casino-barriere-menton": {
+   "nom": "Casino Barrière Menton",
+   "ville": "Menton",
+   "dept": "06",
+   "site": null
+  },
+  "jardin-de-l-olivaie": {
+   "nom": "Jardin de l'Olivaie",
+   "ville": "Beaulieu-sur-Mer",
+   "dept": "06",
+   "site": "https://nuitsguitares.fr"
+  },
+  "chateau-de-tilloloy": {
+   "nom": "Rétro C Trop – Château de Tilloloy",
+   "ville": "Tilloloy",
+   "dept": "80",
+   "site": "https://www.retroctrop.fr"
+  },
+  "planer-fest": {
+   "nom": "Plane'R Fest",
+   "ville": "Colombier-Saugnieu",
+   "dept": "69",
+   "site": "https://planerfest.com"
+  },
+  "theatre-jean-deschamps": {
+   "nom": "Théâtre Jean-Deschamps",
+   "ville": "Carcassonne",
+   "dept": "11",
+   "site": "https://festivaldecarcassonne.fr"
+  },
+  "guitare-en-scene": {
+   "nom": "Guitare en Scène",
+   "ville": "Saint-Julien-en-Genevois",
+   "dept": "74",
+   "site": "https://www.guitare-en-scene.com/"
   }
  }
 }
