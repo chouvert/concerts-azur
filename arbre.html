@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nos arbres généalogiques</title>
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="googlebot" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f7f2,#0e1f19);--band:#163c30;--card:light-dark(#ffffff,#18332a);--ink:light-dark(#14231d,#e8f0ea);--soft:light-dark(#5b6b63,#a9bcb2);--line:light-dark(#c9d6ce,#2f4d42);--acte:#1f8a5b;--insee:#2f6fd0;--fam:#8a7f72;--hypo:#e0663f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Fraunces,Georgia,serif;line-height:1.05;margin:0}
+.band{padding-block:clamp(24px,4vw,48px);padding-inline:max(5vw,16px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{background:var(--band);color:#eef5ef;position:relative;overflow:hidden}
+header h1{font-size:clamp(32px,5vw,52px);max-width:14em}
+header p{max-width:60ch;margin:.6em 0 1.2em;color:#cfe0d5}
+header>svg{position:absolute;right:-30px;bottom:-20px;width:min(42vw,360px);opacity:.9;pointer-events:none}
+nav{display:flex;gap:8px;flex-wrap:wrap;position:relative}
+nav a{min-height:44px;display:inline-flex;align-items:center;padding:0 18px;border-radius:22px;background:#ffffff1a;color:#eef5ef;text-decoration:none;font-weight:600}
+nav a[aria-current]{background:#eef5ef;color:var(--band)}
+nav a:focus-visible{outline:3px solid #ffb59c;outline-offset:2px}
+.leg{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:18px;font-size:14px;color:#cfe0d5;position:relative}
+.leg span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;background:var(--c)}
+</style>
+<header class="band">
+<svg viewBox="0 0 300 260" aria-hidden="true"><defs><linearGradient id="lf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4fae7c"/><stop offset="1" stop-color="#1f6b4a"/></linearGradient></defs><ellipse cx="160" cy="250" rx="120" ry="14" fill="#0c261d"/><path d="M150 250 C150 200 146 170 132 140 M150 210 C166 186 186 172 210 160 M146 180 C128 168 108 160 86 158" stroke="#7a5a3c" stroke-width="12" fill="none" stroke-linecap="round"/><circle cx="130" cy="110" r="62" fill="url(#lf)"/><circle cx="208" cy="138" r="48" fill="#2f8a5e"/><circle cx="82" cy="140" r="42" fill="#3d9a6a"/><circle cx="170" cy="70" r="44" fill="#5bbf88"/><circle cx="120" cy="96" r="6" fill="#ffb59c"/><circle cx="196" cy="122" r="6" fill="#ffb59c"/><circle cx="88" cy="132" r="6" fill="#ffb59c"/><circle cx="168" cy="60" r="6" fill="#ffb59c"/></svg>
+<h1>Nos arbres généalogiques</h1>
+<p>Les ancêtres de Claire et de Julien, génération par génération. Chaque carte indique d'où vient l'information.</p>
+<nav id="tabs"><a href="#julien">Julien et Catherine Terset</a><a href="#claire">Claire Malanca</a></nav>
+<div class="leg"><span style="--c:var(--acte)">Acte lu</span><span style="--c:var(--insee)">Fichier Insee</span><span style="--c:var(--fam)">Selon la famille</span><span style="--c:var(--hypo)">Hypothèse</span></div>
+<p class="sym">° naissance · ⚭ mariage · † décès</p>
+</header>
+
+<style>
+#ill .scroll{overflow-x:auto;border-radius:14px;background:#bfe0f5}
+#ill svg{display:block;width:100%;min-width:1300px;height:auto}
+#ill p{max-width:70ch;color:var(--soft);margin:8px 0 16px}
+.sc text{font-family:"Source Sans 3",system-ui,sans-serif;fill:#3b2a14;text-anchor:middle}
+.sc .n{font-weight:600}
+.sc .q{fill:#b49a6c;font-size:16px}
+</style>
+
+<style>
+.sym{margin:6px 0 10px;font-size:14px;color:rgba(255,255,255,.8)}
+.gens{display:grid;gap:0 14px;font-size:14px;color:var(--soft);margin-bottom:8px}
+.tree{display:grid;gap:6px 14px;align-items:center}
+.wrap{overflow-x:auto;padding-bottom:8px}
+.p{position:relative;background:var(--card);border:1px solid var(--line);border-left:5px solid var(--c,var(--line));border-radius:10px;padding:8px 10px;line-height:1.3}
+.p b{display:block;font-weight:600}
+.p small{display:block;color:var(--soft);font-size:13px}
+.p.hypo{border-style:dashed;border-left-style:solid}
+.p.vide{background:transparent;border-style:dashed;color:var(--soft);font-size:13px}
+.p.root{background:var(--band);color:#eef5ef;border-color:var(--band)}
+.p.root small{color:#cfe0d5}
+.tree{position:relative}
+.tree svg.lk{position:absolute;left:0;top:0;pointer-events:none;overflow:visible;z-index:0}
+.tree svg.lk path{fill:none;stroke:var(--soft);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.tree svg.lk path.on{stroke:var(--acte);stroke-width:3}
+.tree .p{z-index:1;cursor:pointer}
+.tree .p.on{outline:2px solid var(--acte);outline-offset:1px}
+.note{max-width:70ch;margin-top:22px}
+.note h2{font-size:24px;margin-bottom:8px}
+.note ul{padding-left:1.2em;margin:0}
+.note li{margin-bottom:4px}
+footer{color:var(--soft);font-size:14px}
+</style>
+<main class="band" id="chart">
+<h2 id="ttl" style="font-size:clamp(26px,3.5vw,36px);margin-bottom:16px"></h2>
+<div class="wrap"><div class="gens" id="gens"></div><div class="tree" id="tree"></div></div>
+</main>
+<style>
+#chap{border-top:1px solid var(--line)}
+#chap h2{font-size:clamp(24px,3.2vw,32px);margin:0 0 4px}
+#chap h2:not(:first-child){margin-top:40px}
+#chap .intro{color:var(--soft);margin:0 0 18px;max-width:70ch}
+#chap h3{font-size:20px;margin:18px 0 8px}
+#chap h4{font-size:15px;text-transform:uppercase;letter-spacing:.04em;color:var(--acte);margin:16px 0 6px}
+#chap .cols.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:0 40px}
+#chap dl{margin:0;max-width:70ch}
+#chap dt{font-weight:600;margin-top:8px}
+#chap dd{margin:2px 0 0;color:var(--ink)}
+#chap .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px}
+#chap article{background:var(--card);border:1px solid var(--line);border-top:4px solid #b49a6c;border-radius:10px;padding:14px 16px}
+#chap article h4{text-transform:none;letter-spacing:0;font-size:17px;color:var(--ink);margin:0 0 6px;font-family:Fraunces,Georgia,serif}
+#chap article p{margin:0;font-size:15px;line-height:1.5}
+</style>
+<section class="band" id="chap"></section>
+<footer class="band">Mis à jour le 24 décembre 2026. Sources : état civil numérisé (dont FamilySearch) (archives de Paris, Haute-Garonne, Tarn-et-Garonne, Ariège, Archives nationales d'outre-mer), fichier des décès de l'Insee, arbres en ligne publiés sur Geneanet (signalés comme tels), souvenirs de la famille.</footer>
+
+<script>
+{
+const A='acte',I='insee',F='fam',H='hypo';
+const trees={
+claire:{title:"Les ancêtres de Claire",gens:6,people:{
+1:["Claire Malanca","° 1977",F],
+2:["Pierre-Jean Malanca (PJ)","° 1949",F],
+3:["Maryse Rey","° 1950",F],
+4:["Pierre Malanca","° août 1923, Alger · † 1982, Toulouse",F],
+5:["Yvette Émilienne Balestère","° 21 août 1927, Alger · † 4 janvier 2010, Toulouse",I],
+6:["Georges Léo Pierre Rey","° 16 novembre 1913, L'Isle-en-Dodon · † 1er janvier 1993, Toulouse",A],
+7:["Micheline Jeanne Renée Flament","° 31 octobre 1920, Paris 10e · † 30 septembre 2016, L'Isle-en-Dodon",I],
+8:["Jean Malanca","° 30 avril 1890, Mustapha (Alger)",A],
+9:["Gratienne Juliette Tetefort","° dans le Gard · ⚭ 1914, Alger",F],
+10:["Père Balestère","° Chéraga (Algérie) · famille venue de Benichembla (Alicante), à confirmer",F],
+11:["Mère Calabuig","prénom à trouver",F],
+12:["Paul Fulgence Rey","° 8 avril 1872, Montbernard · cultivateur",A],
+13:["Jeanne Marguerite Adeline Bénac","° 13 mai 1873, L'Isle-en-Dodon",A],
+14:["Pierre René Gaston Flament","° 6 août 1894, Verberie (Oise) · jardinier",A],
+15:["Jeanne Marie Julia Selze","° 12 août 1899, Paris 17e · † 28 septembre 1983, Toulouse",A],
+16:["Ange Malanca","° vers 1867, Corte (Corse) · cocher",A],
+17:["Marie Poli","° vers 1871",A],
+24:["Pierre Rey","° vers 1834 · meunier à Montbernard",A],
+25:["Bertrande D…","nom mal lisible (Dieupat ?)",A],
+26:["Pierre Bénac","° vers 1825 · cultivateur",A],
+27:["Bertrande","° vers 1840 · nom à relire",A],
+28:["Eugène Flament","† avant 1919",A],
+30:["Jean Pierre Selze","° vers 1876 · palefrenier, puis cocher",A],
+31:["Marie Louise Félicie Duffaut","° vers 1879 · couturière",A]}},
+julien:{title:"Les ancêtres de Julien et Catherine",gens:8,people:{
+212:["Jean Pélissié","° vers 1735, Merlanes, paroisse Saint-Victor de Molières (68 ans au décès) · ⚭ avant 1774 (mariage à trouver) · « sieur » et bourgeois de Merlanes en 1774-1778, propriétaire en 1803 · † 20 juillet 1803 (1er thermidor an XI), Merlanes (Molières, acte n°48) · beau-frère d'Antoine Gautié, de Saint-Christophe",A],
+213:["Marguerite Pélissié","naissance à trouver · « demoiselle », à Merlanes (Molières) en 1774 · mère de deux paires de jumeaux (1774, 1777) et de Gabriel (1778) · décès à trouver (une Marguerite Pélissié meurt à Molières le 26 avril 1810, à vérifier)",A],
+214:["Pierre Prévot","naissance à trouver · cultivateur au lieu d'Hugonenq (à relire), Caussade · présent et signe au mariage de sa fille Jeanne en 1803 · « Guillaume Prévôt (Caussade) » dans le tableau d'ascendance manuscrit de Gabrielle Prévot : prénom à relire dans l'acte de 1803",A],
+215:["Marie Bouissy","nom à relire · épouse de Pierre Prévot, à Caussade en 1803 · « Guillaume Bouyssi » dans le tableau d'ascendance manuscrit (prénom sans doute fautif, à relire dans l'acte)",A],
+1:["Julien et Catherine Terset","Julien ° 1976 · Catherine ° 1978",F],
+2:["Gérard Terset","° 1944",F],
+3:["Monique Garrigues","° 1943",F],
+4:["François Terset","° 11 juin 1910, Saint-Girons · † 9 mars 2004, Castres",I],
+5:["Rachel Eva Françoise Tournier","° 8 août 1914, Puylaurens, ferme d'En de Castres (acte n°52) · ⚭ 20 juin 1933, Vielmur-sur-Agout (mention marginale et table décennale) · † 18 janvier 2009, Castres (Insee, acte n°48)",A],
+6:["Gabriel Pierre Fernand Garrigues","° 7 octobre 1912, Réalville (acte n°18, déclaré le 8) · ⚭ Pauline Lucette Hébral, en 1933 ou 1934 à Molières selon la famille (à vérifier) · † 16 juillet 1975, Molières (Insee, acte n°7)",A],
+12:["Pierre Garrigues","° 20 octobre 1885, Bioule (Labouffière) · cultivateur · ⚭ 23 octobre 1911, Réalville (veuf d'Anna Escoffre) · † 14 janvier 1943, Réalville (selon la famille, acte à lire)",A],
+13:["Marie Monique « Gabrielle » Prévot","° 3 mai 1883, moulin de Saint-Marcel, Réalville · tailleuse en robes · veuve de Pierre Franceries · † 13 juin 1971, Rodez (mention marginale ; année confirmée par la famille)",A],
+24:["François Garrigues","° 22 février 1863, Bioule · cultivateur à Labouffière · ⚭ 18 août 1884, Bioule (acte ; « mai 1884 » dans le tableau d'ascendance manuscrit)",A],
+25:["Marie Delbreil","° 7 septembre 1863, Réalville · ménagère",A],
+26:["Gabriel Prévot","° 18 avril 1842, Pech-del-Cros, Réalville (acte n°20) · ⚭ 4 février 1866, Mirabel (acte n°3) · propriétaire et meunier au moulin de Saint-Marcel (Réalville) · encore vivant en 1911",A],
+27:["Jeanne Pulès","° 23 novembre 1845, Mirabel (lieu de Juge, à relire) · † 29 novembre 1907, Saint-Marcel, Réalville (acte n°31) · 36 ans en 1883, 62 ans en 1907",A],
+52:["Raymond Prévot","° 5 floréal an XI (25 avril 1803), à 2 h du matin, Pech-del-Cros, quartier Saint-Vincent, Réalville (acte n°56, déclaré le 6 floréal) · fils de Guillaume Prévot et de Jeanne Combarieu · ⚭ 15 octobre 1830, Caussade (acte n°29) · propriétaire-agriculteur au Pech-del-Cros (Réalville, puis Saint-Vincent) · « Raimond » en 1842",A],
+53:["Marie Pélissié","° 29 avril 1809, à 9 h du soir, au lieu de Sol, Caussade (acte n°60, déclarée le 30) · fille de Gabriel Pélissié, propriétaire, et de Jeanne Prévot · le lieu s'écrit « Jol » en 1830 : aujourd'hui « Sol », à 3 km à l'ouest-sud-ouest du bourg",A],
+104:["Guillaume Prévot","naissance à trouver · propriétaire cultivateur au Pech-del-Cros, quartier Saint-Vincent, Réalville, en 1803 · déclare lui-même la naissance de Raymond et signe « Prevot » (acte n°56, an XI) · mariage avec Jeanne Combarieu pas encore trouvé (absent des registres de Réalville an IX-X)",A],
+105:["Jeanne Combarieu","naissance et mariage à trouver · épouse de Guillaume Prévot, au Pech-del-Cros (Réalville) en 1803",A],
+106:["Gabriel Pélissié","° 9 septembre 1778, Merlanes, paroisse Saint-Victor de Molières (baptisé le 10 ; l'acte de mariage lui donne 25 ans en 1803 et le dit « fils aîné ») · fils de Jean Pélissié et de Marguerite Pélissié · ⚭ 28 nivôse an XI (18 janvier 1803), Caussade (acte n°11) · propriétaire au lieu de Sol (Caussade) en 1809 · sait signer",A],
+107:["Jeanne Prévot","° vers 1781, Caussade (21 ans en l'an XI) · fille de Pierre Prévot, cultivateur, et de Marie Bouissy (nom à relire), au lieu d'Hugonenq (à relire), Caussade · ⚭ 28 nivôse an XI (18 janvier 1803), Caussade (acte n°11) · ne sait pas signer",A],
+54:["Pierre Pulès","° 24 avril 1811, Mirabel (lieu de Charles, à relire) · agriculteur au lieu de Juge · fils de Jean Pulès et de Marie Anne Rives · ⚭ 13 février 1843, Mirabel (acte n°2 ; même date dans le tableau d'ascendance manuscrit) · † 26 août 1863, Mirabel (lieu de Juge)",A],
+55:["Jeanne Lafargue","° 13 février 1819, Mirabel (lieu de Chevalier) · fille de Pierre Lafargue, négociant, et de Marguerite Rives · vivante en 1866",A],
+108:["Jean Pulès","connu par l'acte de mariage de son fils Pierre (1843) et par le tableau d'ascendance manuscrit · dates à trouver",A],
+109:["Marie Anne Rives","connue par l'acte de mariage de son fils Pierre (1843) · fille de Guillaume Rives et d'Élisabeth Dupin selon le tableau d'ascendance manuscrit · dates à trouver",A],
+110:["Pierre Lafargue","négociant à Mirabel en 1819 · fils de Mathieu Lafargue et de Marguerite Lafitte (tableau d'ascendance manuscrit) · ⚭ Marguerite Rives, 20 mai 1813 (tableau, acte à lire)",A],
+111:["Marguerite Rives","épouse de Pierre Lafargue (acte de naissance de sa fille, 1819) · fille de Jean Rives et d'Antoinette Sicard (nom à relire) selon le tableau · ⚭ 20 mai 1813 (tableau)",A],
+218:["Guillaume Rives","nom donné par le tableau d'ascendance manuscrit de Gabrielle Prévot · dates à trouver",F],
+219:["Élisabeth Dupin","nom donné par le tableau d'ascendance manuscrit · dates à trouver",F],
+220:["Mathieu Lafargue","nom donné par le tableau d'ascendance manuscrit · dates à trouver",F],
+221:["Marguerite Lafitte","nom donné par le tableau d'ascendance manuscrit · dates à trouver",F],
+222:["Jean Rives","nom donné par le tableau d'ascendance manuscrit · dates à trouver",F],
+223:["Antoinette Sicard","nom à relire sur le tableau d'ascendance manuscrit (« Sicaud » ?) · dates à trouver",F],
+48:["Pierre Garrigues","° 13 mars 1836, à 10 h du soir, Bioule, au lieu du Tourrel (lieu à relire ; acte n°3, déclaré le 14) · fils de Jean Garrigues et de Marie Garrigues · ⚭ Françoise Long, le 18 avril 1858 selon le tableau d'ascendance manuscrit (acte à trouver : absent des tables de Bioule et de Cayrac 1853-1862 ; à chercher à Auty et aux environs) · cultivateur au lieu de Martel, Cayrac, en 1884, puis au Faubourg de Bioule · † 23 juin 1908, Bioule, au Faubourg (acte n°5)",A],
+49:["Françoise Long","° vers 1839-1840 (44 ans en 1884, 69 ans en 1908) · fille de François Long et de Marie Cavaillé selon le tableau d'ascendance manuscrit · sans profession · vivante en 1908, au Faubourg de Bioule",A],
+98:["François Long","naissance à trouver · ⚭ Marie Cavaillé, 22 septembre 1829 (tableau d'ascendance manuscrit, acte à lire) · décès à trouver",F],
+99:["Marie Cavaillé","naissance à trouver · ⚭ 22 septembre 1829 (tableau) · décès à trouver",F],
+196:["Antoine Long","d'Auty selon le tableau · ⚭ Marie Genibrède, 20 mars 1801 (tableau, acte à lire) · fils de Jean Long et de Jeanne Sarrus (tableau)",F],
+197:["Marie Genibrède","⚭ 20 mars 1801 (tableau) · fille de François Genibrède et de Jeanne Valdiguié (tableau)",F],
+198:["Pierre Cavaillé","nom donné par le tableau d'ascendance manuscrit · dates à trouver",F],
+199:["Antoinette Brouthounesque","nom donné par le tableau d'ascendance manuscrit · dates à trouver",F],
+96:["Jean Garrigues","° 24 juin 1807 (d'après son acte de mariage, lieu non précisé) · valet de laboureur du sieur Lombrail à la Rivaillère (à relire), Albias, en 1830 · fils de feu Jean Garrigues et d'Antoinette Soulié · ⚭ 26 avril 1830, Bioule (acte n°4) · cultivateur au Tourrel (Bioule) en 1836 · † avant 1908",A],
+97:["Marie Garrigues","° 30 mars 1811 (d'après son acte de mariage) · fille de Pierre Garrigues et de Marie Bouissy, au lieu du Tourrel, Bioule · ⚭ 26 avril 1830, Bioule (acte n°4) · † avant 1908",A],
+192:["Jean Garrigues","naissance à trouver · † 19 janvier 1827 (d'après l'acte de mariage de son fils, lieu non précisé) · aussi dans le tableau d'ascendance manuscrit",A],
+193:["Antoinette Soulié","nom à relire · vivante en 1830, au lieu du Cantaire (à relire), Albias · présente au mariage de son fils",A],
+194:["Pierre Garrigues","naissance à trouver · propriétaire cultivateur au lieu du Tourrel, Bioule · présent au mariage de sa fille en 1830",A],
+195:["Marie Bouissy","naissance à trouver · épouse de Pierre Garrigues, au Tourrel (Bioule) en 1830 · même nom que l'épouse de Pierre Prévot de Caussade (sans lien établi) · « Bouyssi » dans le tableau d'ascendance manuscrit",A],
+50:["Antoine Delbreil","° vers 1826 · fils de Pierre Delbreil et de Marie Cuquel (tableau d'ascendance manuscrit) · ⚭ Marie Valette, 27 septembre 1857 (tableau, acte à lire) · cultivateur à Labouffière (Bioule)",A],
+51:["Marie Valette","° vers 1832 · fille de Jean Valette et de Jeanne Peyrière (tableau d'ascendance manuscrit) · ⚭ 27 septembre 1857 (tableau)",A],
+100:["Pierre Delbreil","⚭ Marie Cuquel, 26 janvier 1824 (tableau d'ascendance manuscrit, acte à lire) · dates à trouver",F],
+101:["Marie Cuquel","⚭ 26 janvier 1824 (tableau) · dates à trouver",F],
+102:["Jean Valette","de Monclar selon le tableau · ⚭ Jeanne Peyrière, 24 juin 1824 (tableau, acte à lire) · dates à trouver",F],
+103:["Jeanne Peyrière","de Cayriech selon le tableau · ⚭ 24 juin 1824 (tableau) · dates à trouver",F],
+200:["Jean Delbreil","⚭ Antoinette Boulet, 20 février 1800 (tableau, acte à lire) · fils de Pierre Delbreil et de Marie Carbonel (tableau)",F],
+201:["Antoinette Boulet","⚭ 20 février 1800 (tableau) · fille de Pierre Boulet et de Marie Verrisse (ou Terrisse) (tableau)",F],
+202:["Raymond Cuquel","⚭ Françoise Delpech, 30 octobre 1793 (tableau, acte à lire) · fils de Bernard Cuquel et de Jeanne Myalet (ou Malet, à confirmer) (tableau)",F],
+203:["Françoise Delpech","⚭ 30 octobre 1793 (tableau) · fille de Blaise Delpech et de Raymonde Lombral (tableau)",F],
+204:["Jean Valette","époux de Marthe Carrat (tableau d'ascendance manuscrit) · dates à trouver",F],
+205:["Marthe Carrat","nom donné par le tableau · dates à trouver",F],
+206:["Raymond Peyrières","époux de Marthe Clop (tableau d'ascendance manuscrit) · dates à trouver",F],
+207:["Marthe Clop","nom donné par le tableau · dates à trouver",F],
+7:["Pauline Lucette Hebral","° 9 mars 1913, Molières (acte n°9) · † 8 décembre 2011, Molières",A],
+8:["Paul Félicien Terset","° 5 juin 1870, Rivèrenert (le Village) · ⚭ 25 mars 1911, Rivèrenert · cultivateur",A],
+9:["Catherine Rougé","° 19 août 1883, Rivèrenert (Bastardech) · cultivatrice",A],
+10:["Henri Léon Tournier","° 12 novembre 1888, Algans-Lastens, la Miminie (acte n°14) · cultivateur à la métairie des Cassés (Saint-Paul) · ⚭ 10 janvier 1911, Saint-Paul-Cap-de-Joux (acte n°3) · régisseur au Château-Haut de Guitalens · † 24 avril 1917, Guitalens (acte n°10)",A],
+11:["Marie Marcelline Fourc","° 19 avril 1891, Saint-Paul-Cap-de-Joux (quartier de Lalagade en 1911) · 23 ans et cultivatrice en 1914 (acte lu) · † 4 juillet 1981, Vielmur-sur-Agout (Insee, acte n°11) · « Marceline » dans l'arbre en ligne",A],
+20:["Auguste Tournier","° 18 février 1865, Puylaurens, la Bourdette (lieu à relire ; acte n°16, déclaré le 19) · ⚭ 5 février 1888, Algans-Lastens (acte n°2, jour à relire) · cultivateur à la Miminie (Algans), puis à la métairie des Cassés (Saint-Paul) · vivant en 1917 · † 1946 selon un arbre en ligne",A],
+21:["Rosalie Amélie Pinel","° 12 mai 1869, Algans-Lastens (d'après son acte de mariage) · cultivatrice, au lieu d'en Guilot (à relire) en 1888 · † 26 décembre 1899, Teyssode",A],
+22:["Victor Augustin Fourc","° 6 septembre 1861, Saint-Paul-Cap-de-Joux, Garriguelongue (acte n°23) · ⚭ 18 janvier 1885, Saint-Paul-Cap-de-Joux (acte n°2) · cultivateur à Garriguelongue, puis quartier de Lalagade en 1911",A],
+23:["Françoise Bringuier","° 9 août 1860, Puylaurens (acte n°86, déclarée le 10 ; « Béringuier » dans l'acte) · cultivatrice, domiciliée en Augé (lieu à relire) à Saint-Paul en 1885 · † 11 mai 1899, Saint-Paul-Cap-de-Joux",A],
+46:["Baptiste Bringuier","° vers 1811-1820 (âge à relire dans l'acte de 1860) · cultivateur à Puylaurens en 1860, puis à Saint-Paul · † 5 janvier 1872, Saint-Paul-Cap-de-Joux (d'après l'acte de mariage de 1885) · « Béringuier » en 1860",A],
+47:["Cécile Bosc","° vers 1819 (66 ans en 1885) · cultivatrice, puis sans profession · vivante en 1885, en Augé (Saint-Paul)",A],
+40:["François Hippolyte Tournier","° vers 1828 (37 ans en 1865, 60 en 1888) · cultivateur à la Bourdette (Puylaurens), puis à Algans",A],
+41:["Marie Rosalie Marty","° vers 1835 (30 ans en 1865, 53 en 1888) · cultivatrice · « Marie Marty » en 1888",A],
+42:["Auguste Pinel","° vers 1833 (55 ans en 1888) · cultivateur à Algans-Lastens",A],
+43:["Marie-Anne Fabriès","° vers 1834 (54 ans en 1888) · cultivatrice",A],
+44:["François Fourc","° vers 1828 (33 ans en 1861) · métayer à Garriguelongue, Saint-Paul-Cap-de-Joux",A],
+45:["Julie Marie Rey","° vers 1841 (20 ans en 1861, 44 en 1885) · sans profession · « Rey » lu dans l'acte de mariage de 1885 (lu « De Mey » en 1861)",A],
+14:["Casimir Hébral","° 27 mars 1878, Molières · cordonnier, formé chez Caniac à Ganic (récit de Lucette) · rachète la maison de sa mère, en face de la gendarmerie · ⚭ 8 mai 1911 · † 1937, Molières (selon la famille, acte à trouver)",A],
+15:["Germaine Carcuat","° 6 janvier 1888, Molières · † janvier 1976, Molières · « Antonia Carcuat » dans un tableau familial (autre prénom ou prénom d'usage ? à vérifier)",A],
+16:["Anselme Thérèse Éléonor Terset","° 13 avril 1827, Toulouse selon son acte de mariage (en fait jour de son dépôt au tour, « âgé d'environ deux jours ») · enfant trouvé de l'Hôtel-Dieu Saint-Jacques · acte transcrit le 19 mai 1827 (Toulouse, naissances 1827, acte n°824) · cultivateur au hameau de Montagne (Rivèrenert) · ⚭ 25 février 1862, Rivèrenert (acte n°2) · † 15 février 1895, Rivèrenert",A],
+17:["Catherine Cayolle","° 15 juillet 1838, Rivèrenert (le Village) · sans profession en 1862, puis ménagère · fille de Paul Cayolle « Rangué », maçon, et de Françoise Cayolle (acte de mariage de 1862) · « Caujolle » dans les index FamilySearch",A],
+18:["Paul Rougé","° 12 janvier 1839, Moulis · soldat, puis cultivateur à Bastardech · ⚭ août 1873, Rivèrenert · † 3 novembre 1895, Rivèrenert",A],
+19:["Marie Soum « Pautet »","° 13 octobre 1857, Rivèrenert · ménagère",A],
+36:["Jean Pierre Rougé","† 1859, Saint-Girons",A],
+37:["Jeanne Cayolle","† 7 octobre 1850, Saint-Girons",A],
+38:["François Soum « Pautet »","cultivateur à Rivèrenert",A],
+39:["Marie Servat","ménagère à Rivèrenert · surnom à relire",A],
+34:["Paul Cayolle « Rangué »","° vers 1813 (49 ans en 1862) · maçon au Village de Rivèrenert · ne sait pas signer",A],
+35:["Françoise Cayolle","° vers 1814 (48 ans en 1862) · ménagère au Village",A],
+28:["Jean Louis Hébral","° 19 septembre 1834, Caylus (aux « Espiémonts » selon le récit de Lucette) · soldat de la guerre de Crimée et du siège de Sébastopol, 14 ans de service dont 7 comme remplaçant (récit de Lucette) · facteur rural à Boudou, puis à Molières, puis tailleur · † 21 septembre 1897, Lafrançaise (acte ; le récit de Lucette dit 1898, frappé d'une attaque sur sa jardinière près de Rouzet)",A],
+56:["Jean Hébral","° 8 germinal an IV (28 mars 1796), Caylus · ⚭ 19 mai 1831, Caylus (acte n°15) · maçon à Caylus · fils de feu Jacques Hébral et de feue Rose Bousquet · † avant 1897",A],
+57:["Jeanne Mérié","° 19 frimaire an XII (11 décembre 1803), Caylus · fille de feu Jean Mérié, cultivateur († 24 janvier 1827), et de Marie Delrieu (nom à relire) · « Merie » dans l'acte · † avant 1897",A],
+29:["Pauline Gaugirant","° vers 1844-1846, à Caylus selon le recensement de 1906 (lecture « Caylus » à relire ; absente des tables de naissances de Caylus et de Cazals 1843-1852) · « Gaugirant » en 1878 et 1906, « Gaugerant » en 1875, « Gaugiran » en 1897, « Gaugirand » dans un tableau familial · mère de six enfants selon ce tableau · selon le récit dicté par sa petite-fille Lucette : 1848-1934, née à Saint-Antonin, fille d'un clerc de notaire, mariée à 18 ans avec Jean Louis, de 12 ans son aîné (l'année 1848 ne colle pas avec ses 29 ans en 1875 ni avec le recensement de 1906 ; un décès en 1934 expliquerait son absence des tables de Molières arrêtées à 1932) · ne savait ni lire ni écrire · buvette, puis restaurant face au foirail tenu jusqu'en 1930 · aubergiste et cheffe de ménage à Molières en 1906 · mariage introuvable à Molières, Caylus, Vazerac, Septfonds, Puylaroque, Saint-Projet, Montpezat, Caussade et Lacapelle-Livron · morte noyée à Molières selon un souvenir de famille incertain ; absente des tables de décès de Molières 1903-1932, donc non confirmé",A],
+30:["Pierre Carcuat","° 17 février 1863, Molières · ⚭ 12 février 1887, Molières · cultivateur",A],
+31:["Marie Mourgues","° 10 août 1863, Molières",A],
+60:["Guillaume Carcuat","° vers 1816 (71 ans en 1887) · cantonnier, présent au mariage de son fils Pierre en 1887 · décès à trouver",A],
+61:["Antoinette Derrua","° vers 1826 · nom à relire",A],
+62:["Jean Mourgues","† 5 mai 1877, Molières",A],
+63:["Marguerite Bourgis","nom à relire",A]}}};
+const chap={"julien": {"fratries": [["Parents", [["Gérard Terset", "Un frère aîné, Claude (1938, Vielmur-sur-Agout – 2013, Avoine)."], ["Monique Garrigues", "Frères et sœurs pas encore recherchés."]]], ["Grands-parents", [["François Terset", "Deux sœurs probables, nées après le mariage de leurs parents : Maria (1912, Rivèrenert – 1996, Castres) et Marceline Françoise (1922, Rivèrenert – 2011, Serviès). Au recensement de 1921, seule Maria vit encore sous le même toit."], ["Pauline Lucette Hébral", "Deux sœurs, Hélène et Jacqueline Hébral, selon la famille et selon le tableau familial (« 3 filles : Lucette, Hélène, Jacqueline ») ; naissances à trouver. Élise (1920) et Yvette (1923) Hébral ne sont donc sans doute pas ses sœurs : d'après le récit de Lucette, Yvette est une fille de son cousin Adrien (à vérifier). Adeline (1896), fille d'Henri, ainsi qu'Adrien (1900) et Éloi (1903), fils de Stanislas, sont des cousins germains, comme le confirme le tableau. Une Cécile et un André Hébral meurent à Molières en 1928."], ["Rachel Tournier", "Un frère, Élie René Louis Tournier, né en 1911 (selon un arbre en ligne, à vérifier). D'autres Tournier nés à Puylaurens figurent au fichier Insee (François 1895, Alphonse Marius 1903, Léon Marcel 1906) : sans doute des parents plus éloignés."], ["Gabriel Garrigues", "Une sœur, Hélène Garrigues, selon la famille (naissance à trouver ; à ne pas confondre avec Hélène Hébral, sœur de Lucette). D'autres Garrigues naissent après 1912 (Jeanne Cécile Odette 1918, Renée 1919, Odette 1922…) : parents à vérifier avant d'en faire des sœurs."], ["Pierre Garrigues", "Deux sœurs et un frère, tous nés à Labouffière (Bioule), fils et filles de François Garrigues et de Marie Delbreil (actes lus) : Anna (16 octobre 1887, acte n°10) ; Louis (14 août 1890, acte n°8), marié à Cayrac en janvier 1914 avec Anaïs Marie Escoffre (sans doute une sœur de la première femme de Pierre, à vérifier), mort à Montauban le 10 mai 1977 ; Marie (6 avril 1893, acte n°4), mariée à Réalville le 20 janvier 1919 avec Alfred Louis Gaussarès. Henri (1893) et Valentine Marie (1897) Garrigues, nés aussi à Bioule, sont des cousins : leurs pères sont deux autres Jean Garrigues."]]], ["Arrière-grands-parents", [["Casimir Hébral", "Un tableau dactylographié retrouvé chez les parents de Julien (document de famille) donne six enfants à Jean Louis Hébral et Pauline « Gaugirand ». Thérèse, mariée à Jean Laquet. Henri, marié à Léonie puis à Marie, père d'Edmond, Adeline, Germaine et Julie. Stanislas, né à Molières le 5 mai 1875 (acte n°16), marié à Vazerac le 3 novembre 1899 avec Léa, père d'« Adien » (sans doute Adrien) et d'Éloi (1903). Casimir lui-même. Jean Louis, marié à Philippine, père de Marguerite : sans doute le Jean né à Molières le 14 juin 1881 (table décennale). Cécile, née à Molières en 1885, mariée à Germain Esclavissat, mère d'Émile, Maurice, Fernand et André. À confronter aux actes : la « Jeanne Philippine Hébral » (née vers 1881), témoin au mariage de Casimir en 1911, est sans doute l'épouse de Jean Louis, donc une belle-sœur plutôt qu'une sœur ; Jeanne, née en 1900 à Labarthe et dite fille de Cécile au recensement de Molières de 1906, n'est pas dans le tableau ; Thérèse et Henri sont absents des naissances de Molières 1873-1882, donc nés avant 1873 ou ailleurs. Un Armand Hébral, aussi témoin en 1911, n'y figure pas : sans doute un cousin. Le récit dicté par Lucette ajoute : Thérèse, l'aînée, épouse d'abord Jean Laguet (« Laquet » dans le tableau), marchand de vin, puis un fermier de Thézels, et meurt jeune de tuberculose ; Henri, garde champêtre logé à la gare de Molières, a vécu au Bouquet et s'est occupé de sa mère dans ses dernières années ; Stanislas, agriculteur et facteur, épouse Élia (« Léa » dans le tableau), qui tient l'épicerie ; Jean Louis apprend la coutellerie, fait son tour de France, s'établit à Nevers avec sa femme Philippine et meurt d'une pleurésie en 1943 ; Cécile, la cadette, d'abord couturière, épouse Germain Esclavissat à Bourrac. Le rang des fils varie d'une page à l'autre du récit."], ["Paul Terset", "Un Paul Cayolle, instituteur de 21 ans, et un Jean Cayolle, 50 ans, sont témoins à sa naissance en 1870 : sans doute des parents de sa mère (oncle, grand-père ?). Cinq frères et sœurs relevés dans les index FamilySearch des naissances de Rivèrenert (actes pas encore lus) : Catherine (27 avril 1863), mariée à Oran le 6 juillet 1889 avec Jean Soum ; Marie Hélène (20 avril 1865) ; Jeanne Catherine Christine (12 janvier 1868) ; Marie (30 juin 1873, père indexé « Jean » Terset, à vérifier) ; Jean Pierre (15 février 1876, indexé « Terret »). Paul lui-même est indexé « Cerset »."], ["Catherine Rougé", "Une Marie Rougé naît en juillet 1883 au hameau voisin de Larabesses, fille d’Arnaud Rougé : sans doute une cousine. Frères et sœurs à chercher à Bastardech."], ["Germaine Carcuat", "Selon une note manuscrite de famille, Pierre Carcuat et Marie Mourgues ont cinq filles : Antonia (sans doute Germaine elle-même, appelée Antonia dans le récit de Lucette et dans le tableau Hébral), Gabrielle, Marguerite, Marie et Élise. Naissances à chercher à Molières après 1887."]]]], "anecdotes": [["L'enfant « Gauthier »", "François Terset ne s'est pas toujours appelé Terset. Né à Saint-Girons le 11 juin 1910, il est déclaré de père et de mère inconnus, sous le nom de « Gauthier François ». Neuf mois plus tard, le 25 mars 1911, Paul Terset et Catherine Rougé se marient à Rivèrenert et déclarent dans l'acte qu'ils reconnaissent cet enfant et veulent le légitimer. C'est ce jour-là qu'il devient François Terset."], ["Deux orphelins de 1895", "Paul et Catherine ont un point commun : tous deux ont perdu leur père la même année, à Rivèrenert. Anselme Terset meurt en février 1895, Paul Rougé en novembre. Paul a alors 24 ans, Catherine 12."], ["Un village de montagne", "Rivèrenert est une petite commune du Couserans, au-dessus de Saint-Girons. Paul est né en 1870 « au Village », le hameau du chef-lieu, où il vit encore en 1921 comme propriétaire-cultivateur. Catherine est née en 1883 au hameau de Bastardech. Le recensement de 1921 le rajeunit de six ans (1876 au lieu de 1870) : à leur mariage, il avait 40 ans et elle 27. François quittera l'Ariège pour le Tarn."], ["Un enfant trouvé de Toulouse", "Anselme Terset, l’arrière-arrière-grand-père de Julien et Catherine, n’a pas de parents connus. Le 13 avril 1827 (date confirmée par son acte de mariage), un nouveau-né est déposé dans le tour de l’Hôtel-Dieu Saint-Jacques de Toulouse. Le lendemain, le préposé au service des enfants trouvés fait venir le sieur Caussade, officier de santé de l’hôpital : c’est un garçon d’environ deux jours, sans marque particulière. Sur lui, un billet : il a reçu le baptême et se nomme Anselme Thérèse Éléonor. Le préposé lui donne le nom de famille Terset, puis décrit les langes dans lesquels il était enveloppé. Ce procès-verbal est transcrit dans les naissances de Toulouse le 19 mai 1827 (acte n°824), d’où la date qu’on croyait être sa naissance ; l’acte et la table décennale le marquent d’un « A ». Il est sans doute placé en nourrice « à la campagne », comme le prévoit l’Hôtel-Dieu : le registre des enfants exposés au tour « à qui on a octroyé un autre nom et placés en nourrice à la campagne » couvrant juin 1826 à mars 1828 existe aux archives de la Haute-Garonne (H Dépôt 1 - 2 Q 50, non numérisé) et devrait dire où et chez qui. On le retrouve trente-cinq ans plus tard en Couserans : le 25 février 1862, à Rivèrenert, « Terset Anselme Thérèse Éléonor, enfant trouvé de l’Hôtel-Dieu Saint-Jacques de Toulouse », 35 ans, cultivateur au hameau de Montagne, épouse Catherine Cayolle, 24 ans. L’acte le dit né le 13 avril 1827, de père et mère inconnus, « n’ayant ni père, ni mère, ni aïeuls, ni aïeules », et agissant de son seul consentement. Un contrat a été passé en janvier chez un notaire de Saint-Girons. Les témoins sont l’instituteur et trois Soum du village (un forgeron, un tailleur, un cordonnier). Anselme ne sait pas signer. Toute la lignée Terset part de lui. (Naissance lue sur FamilySearch, film 100702634, image 105 ; mariage lu aux archives de l’Ariège, Rivèrenert, mariages 1852-1871, 1NUM5/5MI271, vue 186.)"], ["Un soldat et une mariée de seize ans", "En août 1873, Paul Rougé, 34 ans, se marie encore sous l’uniforme : il est soldat, libérable à la fin de l’année, et doit obtenir l’autorisation du commandant de la 17e division militaire. Orphelin de père et de mère, il épouse Marie Soum « Pautet », qui n’a que 16 ans. Les trois témoins Cayolle rappellent que sa propre mère était une Cayolle."], ["Les Cayolle partout", "Le nom Cayolle revient des deux côtés : la mère de Paul Terset est une Cayolle, et la grand-mère paternelle de Catherine Rougé aussi. Paul et Catherine, mariés en 1911, étaient donc peut-être cousins, comme souvent dans les villages de montagne. À vérifier en remontant les Cayolle."], ["Les noms de maison", "Dans les actes de Rivèrenert, plusieurs femmes portent un second nom après leur nom de famille : Catherine Cayolle est dite « Rangué », Marie Soum « Pautet ». Ce sont probablement des noms de maison, l’usage pyrénéen de désigner les familles par le nom de leur ferme. Lecture à confirmer."], ["Le facteur rural", "Jean Louis Hébral, arrière-arrière-grand-père de Julien et Catherine, était facteur rural à Molières en 1878. Ces facteurs faisaient leur tournée à pied, par tous les temps, de ferme en ferme. Né le 19 septembre 1834 à Caylus, fils d’un maçon, il meurt le 21 septembre 1897 à Lafrançaise, chez un particulier, à 63 ans ; son corps est ramené pour être enterré au cimetière de Molières."], ["Deux mères mortes en 1899", "Les parents de Rachel ont perdu leur mère la même année : Françoise Bringuier meurt à Saint-Paul-Cap-de-Joux le 11 mai 1899, quand Marie Marcelline a 8 ans ; Rosalie Amélie Pinel meurt à Teyssode le 26 décembre 1899, quand Henri Léon a 11 ans. Leur acte de mariage de 1911 le rappelle pour l'un et l'autre, et les deux pères, Auguste et Victor, sont là pour consentir. Henri Léon, né en 1888 à la Miminie d'Algans quand son père n'avait que 23 ans et sa mère 19, vit alors avec Auguste à la métairie des Cassés."], ["Rachel, orpheline de 1917", "Rachel Tournier n'a que deux ans et demi quand son père, Henri Léon, meurt à 28 ans, le 24 avril 1917, au château Haut de Guitalens dont il était le régisseur. Sa mère, Marie Marcelline Fourc, vivra jusqu'en 1981 et mourra à 90 ans à Vielmur-sur-Agout, le village où Rachel a épousé François Terset en juin 1933, à 18 ans. Le nom de jeune fille de sa mère, Fourc, explique peut-être le « Fournier » qui circulait dans la famille. (Naissance, mariage et décès lus aux archives du Tarn : Puylaurens, Vielmur-sur-Agout, Guitalens.) L'acte de décès de 1917 le dit régisseur et domicilié au Château-Haut avec sa femme ; les témoins sont un limonadier et l'instituteur du village."], ["L'aubergiste de Molières", "Sa veuve, Pauline Gaugirant, tient encore une auberge à Molières en 1906, à 60 ans : le recensement la dit aubergiste et cheffe de ménage, avec sa fille Cécile et sa petite-fille Jeanne. Son fils Casimir y est cordonnier. (Recensement de Molières 1906, 6 M 209, vue 15.)"], ["Germaine, gagiste à Montauban", "Avant son mariage, Germaine Carcuat travaille à Montauban comme gagiste, c'est-à-dire domestique payée à gages. Elle revient épouser Casimir dans son village de Molières, où elle est née au lieu-dit Larche."], ["Les Carcuat et le cantonnier « Metello »", "Une note manuscrite retrouvée dans les papiers de famille (auteur inconnu, lecture à vérifier) commence ainsi : trois enfants « avaient été abandonnés par leurs parents en 1848 », dont un cantonnier surnommé « Metello », mort subitement en 1891, et une sœur à Espanel. Viennent ensuite cinq frères et sœurs : Marie, qui faisait des gaufres à 6 sous la douzaine ; Cadette, épouse Dabernat (« cousins de Lafargue ») ; Louis, cantonnier lui aussi, marié à une Marie dite « Perge » (nom à relire), père de Louis, Félix et Élie ; Marguerite, épouse de Sébastien Landais, le facteur, sans enfants ; et Pierre Carcuat, mari de Marie Mourgues, père de cinq filles dont Antonia. Qui était « Metello » ? La note ne le dit pas. Ce peut être Louis, le frère cantonnier de Pierre, écrit juste en dessous, leur père Guillaume, cantonnier lui aussi, ou quelqu'un d'autre : rien ne permet de trancher, et la date de 1848 reste à comprendre. La note donne aussi quelques prix d'époque : le lait à 5 sous le litre. (Document de famille, à vérifier dans les actes de Molières.)"],
+["Un tableau d'ascendance retrouvé", "Dans les papiers de famille, un tableau d'ascendance manuscrit de Pierre Garrigues (né en 1885), d'auteur inconnu, remonte sur cinq générations, jusqu'aux arrière-grands-parents de ses grands-parents, et donne la date de chaque mariage. Côté Garrigues, il confirme ce que disent les actes lus : Jean Garrigues d'Albias épouse Marie Garrigues de Bioule le 26 avril 1830. Il ajoute les Long d'Auty (Antoine Long × Marie Genibrède, 1801 ; François Long × Marie Cavaillé, 1829) et, côté Delbreil, les Cuquel, Delpech, Boulet, Valette de Monclar et Peyrière de Cayriech, avec un mariage dès le 30 octobre 1793. Une seule date contredit un acte lu : « mai 1884 » pour François Garrigues et Marie Delbreil, mariés en réalité le 18 août 1884 à Bioule. Les autres mariages restent à vérifier dans les registres. Un second tableau, visiblement de la même main, donne l'ascendance de sa femme Gabrielle Prévot : il confirme les mariages lus de 1803, 1830 et 1843 et ajoute les Rives, Dupin, Lafargue et Lafitte de Mirabel ; il nomme en revanche « Guillaume Prévôt » et « Guillaume Bouyssi » les parents de Jeanne Prévot, là où l'acte de 1803 a été lu « Pierre Prévot » et « Marie Bouissy » : l'acte sera relu. (Documents de famille.)"],
+["Le cantonnier de 71 ans", "Guillaume Carcuat est toujours cantonnier quand son fils Pierre se marie en 1887. Il a alors 71 ans. Le cantonnier entretenait les routes et les fossés de la commune."], ["Le moulin de Saint-Marcel", "Marie Monique Prévot naît en 1883 au moulin de Saint-Marcel, à Réalville, où son père Gabriel est propriétaire et meunier. Lui-même est né en 1842 dans une ferme du hameau de Pech-del-Cros, fils d'un propriétaire-agriculteur, et il a épousé en 1866 Jeanne Pulès, une jeune fille de vingt ans de Mirabel, le village voisin. Signe de la paroisse : à son mariage, l'acte précise que Pech-del-Cros, « autrefois commune de Réalville », dépend désormais de Saint-Vincent. Elle donne au petit-fils de ce meunier le prénom de Gabriel, et son propre prénom, Monique, reviendra à sa petite-fille, la mère de Julien et Catherine. Elle signe d'ailleurs « Gabrielle Prévot » : c'est son surnom dans l'acte de 1911."], ["Deux veufs se remarient", "Quand ils s'épousent à Réalville le 23 octobre 1911, Pierre Garrigues et Marie Monique Prévot sont veufs tous les deux, et jeunes. Lui avait épousé en 1909 à Cayrac Anna Escoffre, née à Paris en 1887, morte dix mois plus tard. Elle avait épousé en 1908 Pierre Franceries, né à Albias, mort en juin 1909. Gabriel naît un an après ce second mariage. (Noms Escoffre et Franceries à relire.)"], ["Les Prévot de Jol", "Le 15 octobre 1830, à Caussade, Raymond Prévot, 27 ans, né au Pech-del-Cros de Réalville, épouse Marie Pélissié, 21 ans, du lieu de Jol. La mère de la mariée est elle-même une Prévot, Jeanne, fille d'un Pierre Prévot de Caussade ; le père du marié s'appelle Guillaume : un lien de parenté entre les deux familles est probable mais pas encore prouvé (hypothèse). Leur fils Gabriel, le meunier de Saint-Marcel, porte le prénom de son grand-père maternel, Gabriel Pélissié. Une Marie Prévot, née à Jol et fille d'un Guillaume, meurt à Saint-Vincent en 1875 à 90 ans : la famille tourne autour de ce hameau de Caussade. Jol s'écrit aujourd'hui « Sol », et c'est d'ailleurs la graphie de l'acte de naissance de Marie en 1809 : sur le cadastre de 1829-1831, le lieu est au bord du chemin de Saint-Vincent, à 3 km du centre de Caussade et à moins de 6 km du Pech-del-Cros."], ["Un Pélissié venu de Molières", "Gabriel Pélissié, le père de Marie, n'est pas de Caussade : il est né le 9 septembre 1778 à Merlanes, dans la paroisse Saint-Victor de Molières, fils de Jean Pélissié, dit « bourgeois » sous l'Ancien Régime et « propriétaire » sous la République. Sa mère s'appelle elle aussi Pélissié, Marguerite. Avant lui sont nés deux paires de jumeaux : Abel et Antoine le 20 août 1774, Marie et Marguerite le 29 janvier 1777 ; si l'acte de 1803 le dit « fils aîné », c'est sans doute que les garçons n'ont pas vécu (à vérifier). Son père Jean meurt à Merlanes le 20 juillet 1803, à 68 ans, six mois après le mariage de Gabriel ; c'est un beau-frère, Antoine Gautié, qui déclare le décès. (Molières, Saint-Victor, 6 E 113/2 ; décès an XI, acte n°48.) Le 28 nivôse an XI (18 janvier 1803), à 25 ans, il épouse à la mairie de Caussade Jeanne Prévot, 21 ans, fille d'un cultivateur. Le père de la mariée est là et signe ; Jeanne, elle, ne sait pas écrire. Parmi les témoins, un instituteur, un marchand et un aubergiste, Jean Prévot. Le couple s'installe au lieu de Sol, où naît Marie en 1809. Plus de cent ans plus tard, la branche maternelle reviendra à Molières avec les Hébral et les Garrigues. (Caussade, mariages 1802-1804, 6 E 037/13, vue 11 ; naissances 1809, vue 30.)"], ["Le restaurant de Pauline", "D'après le récit dicté par Lucette, Pauline Gaugirand vient de Saint-Antonin, où elle aimait danser la valse ; son père y était clerc de notaire. À Molières, elle commence par des ménages, puis tient une petite buvette à côté d'une grange à foin (à l'emplacement de l'actuelle médiathèque). Une veille de foire, ses garçons, qui avaient laissé leur chambre aux clients, dorment dans la paille ; le feu y prend en pleine nuit et ils s'en sortent de justesse. Elle ouvre ensuite un vrai restaurant, qu'elle finit par acheter, face au foirail. Elle y loge les ouvriers qui bâtissent l'église (1894-1898) ; les maçons paient leur pension en construisant le caveau de la famille Hébral. Les jours de foire (la Sainte-Foi le 6 octobre, et le premier vendredi du mois), on y sert veau en sauce, civet de lièvre, pot-au-feu, « cantal » et café arrosé, et les marchands de bêtes y concluent leurs affaires. Pauline, coquette, porte ce jour-là tablier blanc et coiffe de dentelle. Elle ne sait ni lire ni écrire mais rend la monnaie sans erreur. Elle tient la maison jusqu'en 1930. (Document de famille, non vérifié dans les actes.)"],
+["Le facteur de Crimée", "Toujours selon Lucette, son arrière-grand-père Jean Louis Hébral, fils de bergers pauvres des causses de Caylus, aurait fait la guerre de Crimée et le siège de Sébastopol (1854-1855) : quatorze ans sous l'uniforme, sept pour lui et sept comme remplaçant d'un autre, qui l'aurait payé 3 700 francs or. Il en tire un emploi réservé de facteur, d'abord à Boudou, puis à Molières, avec une tournée à pied vers Labarthe tous les jours sauf le 14 Juillet, en blouse bleue et souliers ferrés. Bonapartiste, il préfère l'Empire à la République. Le récit le fait mourir en 1898 d'une attaque, sur sa jardinière, en revenant de Lafrançaise, le cheval continuant seul sa route ; l'acte de décès, lui, est dressé à Lafrançaise le 21 septembre 1897. Le service militaire reste à vérifier (registres matricules ou de recrutement). (Document de famille.)"],
+["Toute une vie à Molières", "Pauline Lucette Hébral naît à Molières en 1913 et y meurt en 2011, à 98 ans. Sa mère Germaine y était morte en 1976."]]}, "claire": {"fratries": [["Grands-parents", [["Pierre Malanca", "Quatre frères et sœur : Patrice (1915), Maximilien (1916), Gratienne (1919) et Ange (1921), mort à Toulon."], ["Yvette Balestère", "Une sœur probable, Lilia Micheline Balestère (1926)."], ["Micheline Flament", "Un frère, René Marcel Gaston Flament (1922)."], ["Georges Rey", "Pas encore recherchés."]]], ["Arrière-grands-parents", [["Jean Malanca", "Un frère, Patrice Malanca (1892), lui aussi fils d'Ange et de Marie Poli. On le croyait cousin."]]]], "anecdotes": [["Deux cochers aux deux bouts de l'arbre", "Ange Malanca, né à Corte, est cocher à Alger. À Paris, Jean Pierre Selze est palefrenier, puis cocher lui aussi. Deux arrière-arrière-grands-pères de Claire menaient donc des chevaux, l'un en Algérie, l'autre à Paris."], ["De la Corse à l'Algérie", "Les Malanca partent de Corte, au cœur de la Corse, pour Alger. Jean y naît en 1890, à Mustapha, et épouse en 1914 Gratienne Tetefort, venue du Gard."], ["Les Balestère d'Alicante", "La famille d'Yvette viendrait de Benichembla, un village de l'arrière-pays d'Alicante, ce qui reste à confirmer. Son père est né à Chéraga, village de colonisation près d'Alger où se sont installées beaucoup de familles venues de cette région ; sa mère est une Calabuig, un nom typiquement valencien. Les deux côtés d'Yvette pointent donc vers la même région d'Espagne."], ["Le meunier de Montbernard", "Pierre Rey est meunier à Montbernard, en Haute-Garonne, au milieu du XIXe siècle. Son fils Paul Fulgence devient cultivateur et s'installe à L'Isle-en-Dodon."], ["Le jardinier et la couturière", "Côté parisien, Pierre Flament est jardinier, né à Verberie dans l'Oise. La mère de Jeanne Selze, Marie Louise Duffaut, est couturière."], ["Paris et le Comminges, déjà liés en 1899", "À la naissance de Jeanne Selze à Paris en 1899, une Joséphine Bénac, voisine de la famille, est témoin. Or la mère de Georges Rey est une Bénac de L'Isle-en-Dodon. Les deux branches de Maryse se croisaient peut-être bien avant le mariage de Georges et Micheline."], ["Retour au pays", "Micheline, née à Paris en 1920, finit sa vie à L'Isle-en-Dodon en 2016, dans le village des Rey."]]}};
+const lbl={[A]:"Acte lu",[I]:"Fichier Insee",[F]:"Selon la famille",[H]:"Hypothèse"};
+const col={[A]:"var(--acte)",[I]:"var(--insee)",[F]:"var(--fam)",[H]:"var(--hypo)"};
+const gn=["Personne","Parents","Grands-parents","Arrière-grands-parents","Arr.-arrière-grands-parents","Génération 6","Génération 7","Génération 8"];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+const chart=id=>{
+const t=trees[id],G=t.gens,R=2**(G-1);
+document.getElementById("ttl").textContent=t.title;
+const cols=`repeat(${G},minmax(${G>4?170:190}px,1fr))`;
+const gens=document.getElementById("gens");gens.style.gridTemplateColumns=cols;
+gens.innerHTML=gn.slice(0,G).map(g=>`<div>${g}</div>`).join("");
+const tree=document.getElementById("tree");tree.style.gridTemplateColumns=cols;tree.style.minWidth=(G*184)+"px";tree.style.rowGap=G>6?"2px":"6px";
+let h="";
+for(let g=0;g<G;g++){const n=2**g,span=R/n;for(let i=0;i<n;i++){const s=n+i,p=t.people[s],pos=`grid-column:${g+1};grid-row:${i*span+1}/span ${span}`;
+h+=p?`<div data-s="${s}" class="p${g?"":" root"}${p[2]===H?" hypo":""}" style="${pos};--c:${col[p[2]]}" title="${lbl[p[2]]}"><b>${esc(p[0])}</b><small>${esc(p[1])}</small><small>${lbl[p[2]]}</small></div>`:g>5?"":`<div data-s="${s}" class="p vide" style="${pos}">${g>2?"?":"À trouver"}</div>`}}
+tree.innerHTML=h;sel=0;links();
+};
+let sel=0;
+const links=()=>{
+const tree=document.getElementById("tree");tree.querySelector("svg.lk")?.remove();
+const tb=tree.getBoundingClientRect(),box=s=>tree.querySelector(`.p:not(.vide)[data-s="${s}"]`);
+const onP=new Set();if(sel){for(let s=sel;s>=1;s>>=1)onP.add(s)}
+let d="",dOn="";
+tree.querySelectorAll(".p:not(.vide)[data-s]").forEach(el=>{const s=+el.dataset.s,par=[box(2*s),box(2*s+1)].filter(Boolean);if(!par.length)return;
+const r=el.getBoundingClientRect(),x0=r.right-tb.left,y0=r.top+r.height/2-tb.top,xm=x0+7;
+let seg=`M${x0} ${y0}H${xm}`;const ys=[y0];
+par.forEach(e=>{const q=e.getBoundingClientRect(),y=q.top+q.height/2-tb.top;ys.push(y);const ps=`M${xm} ${y}H${q.left-tb.left}`;if(onP.has(+e.dataset.s))dOn+=`M${xm} ${y0}V${y}`+ps;else seg+=ps});
+seg+=`M${xm} ${Math.min(...ys)}V${Math.max(...ys)}`;d+=seg;if(onP.has(s)&&s!==sel)dOn+=`M${x0} ${y0}H${xm}`});
+const sv=document.createElementNS("http://www.w3.org/2000/svg","svg");sv.setAttribute("class","lk");sv.setAttribute("width",tree.scrollWidth);sv.setAttribute("height",tree.scrollHeight);sv.setAttribute("aria-hidden","true");
+sv.innerHTML=`<path d="${d}"/><path class="on" d="${dOn}"/>`;tree.prepend(sv);
+tree.querySelectorAll(".p").forEach(e=>e.classList.toggle("on",onP.has(+e.dataset.s)&&!e.classList.contains("vide")));
+};
+document.getElementById("tree").addEventListener("click",e=>{const c=e.target.closest(".p:not(.vide)[data-s]");if(!c)return;const s=+c.dataset.s;sel=sel===s?0:s;links()});
+addEventListener("resize",links);document.fonts&&document.fonts.ready.then(links);
+
+const ill=()=>{
+const side={julien:[40,700],claire:[700,1360]},rows=[[862],[740],[618],[500,452],[352,290],[190,150]],lw=[150,118,100,84,78,18],fs=[17,15,14,13,12,10];
+const nodes={};
+for(const [k,[x0,x1]] of Object.entries(side))for(let g=0;g<6;g++){const n=2**g;for(let i=0;i<n;i++){const s=n+i,r=rows[g];nodes[k+s]={x:x0+(i+.5)*(x1-x0)/n,y:r[i%r.length],g,s,k,p:trees[k].people[s]}}}
+let seed=11;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+let leaves="";const greens=["#4f9150","#6aaa5c","#83bd6a","#3f7f47","#9ccc7c"];
+for(let i=0;i<190;i++){const a=rnd()*Math.PI*2,r=Math.sqrt(rnd()),x=700+Math.cos(a)*r*700,y=440+Math.sin(a)*r*360;if(y>780)continue;leaves+=`<circle cx="${x|0}" cy="${y|0}" r="${(38+rnd()*48)|0}" fill="${greens[i%5]}" opacity=".9"/>`}
+let br="";
+for(const n of Object.values(nodes)){if(!n.g)continue;const c=nodes[n.k+(n.s>>1)],w=[0,15,10,6,3.5,2][n.g],m=(c.y+n.y)/2;
+br+=`<path d="M${c.x|0} ${c.y-12} C${c.x|0} ${m+10|0} ${n.x|0} ${m+20|0} ${n.x|0} ${n.y+12}" stroke="#7a5236" stroke-width="${w}" fill="none" stroke-linecap="round"/>`}
+const J=nodes.julien1,C=nodes.claire1;
+const trunk=`<path d="M620 1000 C660 960 668 930 672 880 L728 880 C732 930 740 960 780 1000Z" fill="#7a5236"/><path d="M690 900 C640 870 520 880 ${J.x|0} ${J.y+16} M710 900 C760 870 880 880 ${C.x|0} ${C.y+16}" stroke="#7a5236" stroke-width="24" fill="none" stroke-linecap="round"/><path d="M684 990 C690 950 692 920 690 890" stroke="#5c3d27" stroke-width="5" fill="none" opacity=".5"/>`;
+const lab=n=>{if(n.g===5){const p=n.p;if(!p)return `<circle cx="${n.x}" cy="${n.y}" r="5" fill="#f8efd8" stroke="#b49a6c" opacity=".8"/>`;const h=96,hy=p[2]===H?' stroke-dasharray="4 3"':"";return `<g class="sc"><title>${esc(p[0]+" — "+p[1]+" — "+lbl[p[2]])}</title><rect x="${n.x-9}" y="${n.y-h/2}" width="18" height="${h}" rx="3" fill="#f8efd8" stroke="#b49a6c"${hy}/><circle cx="${n.x}" cy="${n.y+h/2-7}" r="3.5" fill="${col[p[2]]}"/><text class="n" font-size="10" transform="translate(${n.x+3.5} ${n.y-4}) rotate(-90)">${esc(p[0].replace(/\s*\(.*?\)/,""))}</text></g>`}
+const w=lw[n.g],h=n.g<3?54:44,x=n.x-w/2,y=n.y-h/2,p=n.p,hy=p&&p[2]===H?' stroke-dasharray="4 3"':"";
+let o=`<g class="sc"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" fill="#f8efd8" stroke="#b49a6c"${hy}/><ellipse cx="${x}" cy="${n.y}" rx="5" ry="${h/2}" fill="#e7d6ab" stroke="#b49a6c"/><ellipse cx="${x+w}" cy="${n.y}" rx="5" ry="${h/2}" fill="#e7d6ab" stroke="#b49a6c"/>`;
+if(!p)return o+`<text class="q" x="${n.x}" y="${n.y+5}">?</text></g>`;
+const pt=p[0].replace(/\s*\(.*?\)/,"").split(" "),fn=pt[0],ln=pt.length>1?pt[pt.length-1]:"",seg=p[1].split(" · "),yy=c=>{const x=seg.find(t=>t.startsWith(c)&&!t.includes("avant")),m=x&&x.match(/\b(1[789]\d\d|20\d\d)\b/);return m?m[1]:""},yb=yy("°"),yd=yy("†"),yr=[yb&&"° "+yb,yd&&"† "+yd].filter(Boolean).join("  "),f=fs[n.g];
+o+=`<circle cx="${x+9}" cy="${y+9}" r="4" fill="${col[p[2]]}"/><title>${esc(p[0]+" — "+p[1]+" — "+lbl[p[2]])}</title>`;
+o+=`<text class="n" x="${n.x}" y="${n.y-h/2+f+3}" font-size="${f}">${esc(fn)}</text><text class="n" x="${n.x}" y="${n.y-h/2+2*f+4}" font-size="${f}">${esc(ln)}</text><text x="${n.x}" y="${n.y-h/2+3*f+4}" font-size="${f-2}">${esc(yr)}</text></g>`;return o};
+const svg=document.getElementById("illsvg");
+svg.innerHTML=`<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7cc2ec"/><stop offset="1" stop-color="#d6eefa"/></linearGradient><linearGradient id="hill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9d77a"/><stop offset="1" stop-color="#b9cf6a"/></linearGradient></defs>
+<rect width="1400" height="1000" fill="url(#sky)"/>
+<path d="M0 860 C200 800 380 840 560 820 C780 795 1000 830 1180 800 C1280 785 1350 800 1400 810 V1000 H0Z" fill="#dfe7f0" opacity=".7"/>
+<path d="M0 900 C260 850 480 900 700 880 C930 860 1150 900 1400 870 V1000 H0Z" fill="url(#hill)"/>
+<ellipse cx="700" cy="995" rx="260" ry="26" fill="#8fae52" opacity=".6"/>
+${leaves}${trunk}${br}${Object.values(nodes).map(lab).join("")}
+<g class="sc"><rect x="540" y="930" width="320" height="52" rx="4" fill="#f8efd8" stroke="#b49a6c"/><ellipse cx="540" cy="956" rx="8" ry="26" fill="#e7d6ab" stroke="#b49a6c"/><ellipse cx="860" cy="956" rx="8" ry="26" fill="#e7d6ab" stroke="#b49a6c"/><text class="n" x="700" y="966" font-size="28" style="font-family:Fraunces,Georgia,serif">Julien &amp; Claire</text></g>`;
+const wr=document.getElementById("illwrap");wr.scrollLeft=(wr.scrollWidth-wr.clientWidth)/2;};
+
+const chapters=ids=>{const two=ids.length>1,fam={julien:"Famille de Julien et Catherine",claire:"Famille de Claire"};
+const fr=ids.map(k=>`<div class="fam">${two?`<h3>${fam[k]}</h3>`:""}${chap[k].fratries.map(([g,l])=>`<h4>${esc(g)}</h4><dl>${l.map(([n,t])=>`<dt>${esc(n)}</dt><dd>${esc(t)}</dd>`).join("")}</dl>`).join("")}</div>`).join("");
+const MAT=new Set(["Le facteur rural","L'aubergiste de Molières","Germaine, gagiste à Montauban","Le cantonnier de 71 ans","Toute une vie à Molières","Le moulin de Saint-Marcel","Deux veufs se remarient","Les Prévot de Jol","Un Pélissié venu de Molières","Le restaurant de Pauline","Le facteur de Crimée","Les Carcuat et le cantonnier « Metello »","Un tableau d'ascendance retrouvé"]);
+const card=([h,t])=>`<article><h4>${esc(h)}</h4><p>${esc(t)}</p></article>`;
+const an=ids.map(k=>{const a=chap[k].anecdotes,groups=k==="julien"?[["Côté paternel · Terset, Rougé, Cayolle, Tournier",a.filter(x=>!MAT.has(x[0]))],["Côté maternel · Garrigues, Prévot, Hébral, Carcuat",a.filter(x=>MAT.has(x[0]))]]:[["",a]];return `<div class="fam">${two?`<h3>${fam[k]}</h3>`:""}${groups.map(([g,l])=>`${g?`<h4>${esc(g)}</h4>`:""}<div class="cards">${l.map(card).join("")}</div>`).join("")}</div>`}).join("");
+document.getElementById("chap").innerHTML=`<h2>Frères et sœurs</h2><p class="intro">Les fratries des parents, grands-parents et arrière-grands-parents, telles qu'on les connaît aujourd'hui.</p><div class="cols${two?" two":""}">${fr}</div><h2>Anecdotes et vieux métiers</h2><p class="intro">Ce que racontent les actes, au-delà des dates.</p>${an}`;};
+
+const draw=()=>{
+const hs=location.hash.slice(1),id=hs==="claire"?"claire":"julien";
+document.querySelectorAll("#tabs a").forEach(a=>a.getAttribute("href")==="#"+id?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
+chart(id);chapters([id]);};
+addEventListener("hashchange",draw);draw();
+}
+</script>
+</body>
+</html>
