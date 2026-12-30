@@ -1,24 +1,7 @@
 {
- "derniere_maj": "2026-12-23T07:11:03+01:00",
+ "derniere_maj": "2026-12-30T07:10:37+01:00",
  "lot_initial": "2026-12-06",
  "concerts": [
-  {
-   "id": "2026-12-27-freddie-hall-menton",
-   "date": "2026-12-27",
-   "heure": null,
-   "titre": "Ray Charles et Aretha Franklin Tribute",
-   "artistes": [
-    "freddie-hall"
-   ],
-   "salle": "eglise-du-sacre-coeur-menton",
-   "genres": [
-    "Soul",
-    "Gospel",
-    "Hommage"
-   ],
-   "billetterie": "https://www.jds.fr/concerts/freddie-hall-ray-charles-et-aretha-franklin-tribute-1849244_A",
-   "ajoute_le": "2026-12-23"
-  },
   {
    "id": "2027-01-01-stefano-venezia-saint-jean-cap-ferrat",
    "date": "2027-01-01",
@@ -95,6 +78,23 @@
    ],
    "billetterie": "https://www.anthea-antibes.fr",
    "ajoute_le": "2026-12-09"
+  },
+  {
+   "id": "2027-01-09-west-park-band-nice",
+   "date": "2027-01-09",
+   "heure": "19:00",
+   "titre": null,
+   "artistes": [
+    "west-park-band"
+   ],
+   "salle": "theatre-de-la-tour",
+   "genres": [
+    "Rock",
+    "Blues",
+    "Hommage"
+   ],
+   "billetterie": "https://animanice.notre-billetterie.fr/billets?kld=delatour&site=delatour&spec=570",
+   "ajoute_le": "2026-12-30"
   },
   {
    "id": "2027-01-09-luz-casal-cannes",
@@ -962,7 +962,7 @@
    "genres": [
     "Reggae"
    ],
-   "billetterie": "https://www.songkick.com/concerts/43474881-joe-yorke-at-frigo-16",
+   "billetterie": "https://le109.nice.fr/programmation/joe-yorke",
    "ajoute_le": "2026-12-09"
   },
   {
@@ -1551,6 +1551,22 @@
    "ajoute_le": "2026-12-06"
   },
   {
+   "id": "2027-04-02-choco-brauwn-nice",
+   "date": "2027-04-02",
+   "heure": null,
+   "titre": "Sorella Festival (2–4 avril)",
+   "artistes": [
+    "choco-brauwn",
+    "leys",
+    "louise-petrouchka",
+    "creamy-g"
+   ],
+   "salle": "le-109",
+   "genres": [],
+   "billetterie": "https://widget.weezevent.com/ticket/4092d721-f062-48a8-8860-385a92f3b7f7?locale=fr-FR",
+   "ajoute_le": "2026-12-30"
+  },
+  {
    "id": "2027-04-03-dire-straits-reload-menton",
    "date": "2027-04-03",
    "heure": "20:00",
@@ -1565,6 +1581,41 @@
    ],
    "billetterie": "https://www.spectab.fr/spectacles/nice/concert-dire-straits-reload-casino-barriere-menton.html",
    "ajoute_le": "2026-12-16"
+  },
+  {
+   "id": "2027-04-03-boticka-nice",
+   "date": "2027-04-03",
+   "heure": null,
+   "titre": "Sorella Festival (2–4 avril)",
+   "artistes": [
+    "boticka",
+    "claude-emmanuelle",
+    "dj-schnake",
+    "lessss",
+    "toera",
+    "urumi"
+   ],
+   "salle": "le-109",
+   "genres": [
+    "Électro"
+   ],
+   "billetterie": "https://widget.weezevent.com/ticket/4092d721-f062-48a8-8860-385a92f3b7f7?locale=fr-FR",
+   "ajoute_le": "2026-12-30"
+  },
+  {
+   "id": "2027-04-04-eec-loops-nice",
+   "date": "2027-04-04",
+   "heure": null,
+   "titre": "Sorella Festival (2–4 avril)",
+   "artistes": [
+    "eec-loops",
+    "shannon",
+    "no2theg"
+   ],
+   "salle": "le-109",
+   "genres": [],
+   "billetterie": "https://widget.weezevent.com/ticket/4092d721-f062-48a8-8860-385a92f3b7f7?locale=fr-FR",
+   "ajoute_le": "2026-12-30"
   },
   {
    "id": "2027-04-09-magma-nice",
@@ -2284,6 +2335,19 @@
    "ajoute_le": "2026-12-23"
   },
   {
+   "id": "2027-06-19-4rain-nice",
+   "date": "2027-06-19",
+   "heure": "19:00",
+   "titre": null,
+   "artistes": [
+    "4rain"
+   ],
+   "salle": "stockfish",
+   "genres": [],
+   "billetterie": "https://songkick.com/concerts/43584450-4rain-at-stockfish",
+   "ajoute_le": "2026-12-30"
+  },
+  {
    "id": "2027-06-20-eva-nice",
    "date": "2027-06-20",
    "heure": "19:00",
@@ -2500,6 +2564,25 @@
    ],
    "billetterie": "https://www.garorock.com",
    "ajoute_le": "2026-12-06"
+  },
+  {
+   "id": "2027-06-27-10cc-tilloloy",
+   "date": "2027-06-27",
+   "heure": null,
+   "titre": "Rétro C Trop (25–27 juin)",
+   "artistes": [
+    "10cc",
+    "the-animals",
+    "cock-robin"
+   ],
+   "salle": "chateau-de-tilloloy",
+   "genres": [
+    "Rock",
+    "Pop",
+    "Blues"
+   ],
+   "billetterie": "https://www.retroctrop.fr/rubrique-Billetterie-186.html",
+   "ajoute_le": "2026-12-30"
   },
   {
    "id": "2027-06-29-placebo-nimes",
@@ -3153,6 +3236,22 @@
    ],
    "billetterie": "https://www.festivaldenimes.com",
    "ajoute_le": "2026-12-16"
+  },
+  {
+   "id": "2027-07-12-scorpions-paris",
+   "date": "2027-07-12",
+   "heure": null,
+   "titre": null,
+   "artistes": [
+    "scorpions"
+   ],
+   "salle": "accor-arena",
+   "genres": [
+    "Rock",
+    "Metal"
+   ],
+   "billetterie": "https://www.ticketmaster.fr/fr/manifestation/scorpions-billet/idmanif/677364/idseance/4451289",
+   "ajoute_le": "2026-12-30"
   },
   {
    "id": "2027-07-13-sting-clermont-ferrand",
@@ -6459,15 +6558,6 @@
    ],
    "bio": null
   },
-  "freddie-hall": {
-   "nom": "Freddie Hall",
-   "genres": [
-    "Soul",
-    "Gospel",
-    "Hommage"
-   ],
-   "bio": null
-  },
   "stefano-venezia": {
    "nom": "Stefano Venezia",
    "genres": [
@@ -7049,6 +7139,111 @@
     "Metal"
    ],
    "bio": null
+  },
+  "the-animals": {
+   "nom": "The Animals",
+   "genres": [
+    "Rock",
+    "Blues"
+   ],
+   "bio": "Groupe de rock britannique des années 1960, connu pour « The House of the Rising Sun »."
+  },
+  "10cc": {
+   "nom": "10cc",
+   "genres": [
+    "Rock",
+    "Pop"
+   ],
+   "bio": "Groupe de rock britannique des années 1970, auteur de « I'm Not in Love »."
+  },
+  "cock-robin": {
+   "nom": "Cock Robin",
+   "genres": [
+    "Rock",
+    "Pop"
+   ],
+   "bio": "Groupe pop rock américain des années 1980, révélé par « When Your Heart Is Weak »."
+  },
+  "west-park-band": {
+   "nom": "West Park Band",
+   "genres": [
+    "Rock",
+    "Blues",
+    "Hommage"
+   ],
+   "bio": "Groupe niçois qui reprend les classiques rock et blues des années 1960 à 1980."
+  },
+  "4rain": {
+   "nom": "4Rain",
+   "genres": [],
+   "bio": null
+  },
+  "choco-brauwn": {
+   "nom": "Choco Brauwn",
+   "genres": [],
+   "bio": null
+  },
+  "leys": {
+   "nom": "Leys",
+   "genres": [],
+   "bio": null
+  },
+  "louise-petrouchka": {
+   "nom": "Louise Petrouchka",
+   "genres": [],
+   "bio": null
+  },
+  "creamy-g": {
+   "nom": "Creamy G",
+   "genres": [],
+   "bio": null
+  },
+  "boticka": {
+   "nom": "Boticka",
+   "genres": [],
+   "bio": null
+  },
+  "claude-emmanuelle": {
+   "nom": "Claude-Emmanuelle",
+   "genres": [],
+   "bio": null
+  },
+  "dj-schnake": {
+   "nom": "DJ Schnake",
+   "genres": [
+    "Électro"
+   ],
+   "bio": null
+  },
+  "lessss": {
+   "nom": "Lessss",
+   "genres": [],
+   "bio": null
+  },
+  "toera": {
+   "nom": "Toera",
+   "genres": [],
+   "bio": null
+  },
+  "urumi": {
+   "nom": "Urumi",
+   "genres": [],
+   "bio": null
+  },
+  "eec-loops": {
+   "nom": "EEC Loops",
+   "genres": [],
+   "bio": null
+  },
+  "shannon": {
+   "nom": "Shannon",
+   "genres": [],
+   "bio": null
+  },
+  "no2theg": {
+   "nom": "No2theg",
+   "genres": [],
+   "bio": null
   }
  },
  "salles": {
@@ -7405,12 +7600,6 @@
    "ville": "Saint-Julien-en-Genevois",
    "dept": "74",
    "site": "https://www.guitare-en-scene.com/"
-  },
-  "eglise-du-sacre-coeur-menton": {
-   "nom": "Église du Sacré-Cœur",
-   "ville": "Menton",
-   "dept": "06",
-   "site": null
   },
   "salle-charlie-chaplin": {
    "nom": "Salle Charlie Chaplin",
